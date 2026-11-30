@@ -4,5 +4,7 @@
 /mappings.png
 /recordings.png
 /robustness_detail.json
+/low_force_detail.json
+/low_force_recordings.png
 /*.log
 /*.npz

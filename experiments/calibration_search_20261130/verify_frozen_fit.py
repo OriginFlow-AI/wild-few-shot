@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 import calibration_search as search
+import low_force_models
 import numpy as np
 
 
@@ -39,9 +40,15 @@ def main():
             expected = search.fit(data, name)(query)
             np.testing.assert_allclose(actual, expected, rtol=0, atol=1e-10)
             max_error = max(max_error, float(np.max(np.abs(actual - expected))))
+            patch = portable.fit_low_force_patch(data[0], data[1], model)
+            patched = portable.predict_monotone_spline(query, patch)
+            candidate = 'force4_low1_preserve' if layout == 'force' else 'quantile8_low1_preserve'
+            expected_patch, _ = low_force_models.fit(data, candidate)
+            np.testing.assert_allclose(patched, expected_patch(query), rtol=0, atol=1e-10)
+            max_error = max(max_error, float(np.max(np.abs(patched-expected_patch(query)))))
         count += 1
     assert count == 327, count
-    print(json.dumps(dict(source_finger_fits=count, candidates=2,
+    print(json.dumps(dict(source_finger_fits=count, candidates=4,
                           max_absolute_error_N=max_error)))
 
 
