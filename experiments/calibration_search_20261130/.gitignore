@@ -6,5 +6,6 @@
 /robustness_detail.json
 /low_force_detail.json
 /low_force_recordings.png
+/extrapolation_detail.json
 /*.log
 /*.npz
