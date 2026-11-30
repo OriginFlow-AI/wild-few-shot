@@ -1,0 +1,22 @@
+{
+  "base_commit": "ab9297bfd149bcbc322234bc39773d6979702157",
+  "snapshot": "20261123T073810Z",
+  "reference_sha256": "46437ceb87128023c4e05f5cf1d6408c47e51195a1595d3adaff727363a84b03",
+  "results_sha256": "593a1fc0f59cd59724b3a9ba6028d899882c0a3297e474336e1f4346a63144e7",
+  "python": "3.12.3",
+  "numpy": "2.5.2",
+  "scipy": "1.18.0",
+  "matplotlib": "3.11.1",
+  "archived_scripts": {
+    "calibration_search.py": "91d69902685c1fb2ed3cf6ecb8f3f2880c060873d5d13b3c393f5932a35d6e99",
+    "report_calibration_search.py": "91058ec907f5b4a6c129eeb67141d75673baae8dbab3d95a6818b11669200aa1"
+  },
+  "server_dependencies": {
+    "/pub_data/zjl/task103_ring_rq_scaling/explorer/data.py": "74b5d746419bef991dc7062a86b1b7fd6c97b8bd54721b5dd5877d6924829dee",
+    "/pub_data/zjl/task103_ring_rq_scaling/explorer/analyze.py": "3b99282636ced742a18c6e8e5d4238a2aa8484096ec37d86247b4a3abb7f6735",
+    "/pub_data/zjl/task103_ring_rq_scaling/explorer/smooth_calibration.py": "598a5479b31ca5e133e19111adbda84716220606fde9f480152eafa562e77619",
+    "/pub_data/zjl/task103_ring_rq_scaling/code/ring_rq/task103_data.py": "0e06131e4d2848be73d0f4f83103567f035b4fc916cefa8f0289920b91537bcb",
+    "/pub_data/zjl/task103_ring_rq_scaling/code/bsq_press_routing.py": "b56aa55dca991c5d6caf92bb07a6653d2ae25b9256f38174ae68965e0a54ab87",
+    "/pub_data/zjl/task103_full/code/calibration/cmcu_calibration/calibration.py": "ca070a595ea0851e95e6dd65a420db96c98dcaa7cd286d8cf2cfa77e79ab4d60"
+  }
+}

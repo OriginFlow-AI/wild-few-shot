@@ -1,0 +1,7 @@
+# Recreate detailed artifacts only inside the private experiment workspace.
+/results.json
+/report.html
+/mappings.png
+/recordings.png
+/*.log
+/*.npz
