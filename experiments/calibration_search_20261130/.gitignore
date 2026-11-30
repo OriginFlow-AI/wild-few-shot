@@ -3,5 +3,6 @@
 /report.html
 /mappings.png
 /recordings.png
+/robustness_detail.json
 /*.log
 /*.npz
