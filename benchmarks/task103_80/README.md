@@ -226,6 +226,8 @@ global step跨epoch累计，不在轮首归零。例如80人档首轮在50、100
 
 动态曲线分别位于本机同步页[标准epoch](http://127.0.0.1:8765/standard-epoch/)和[新旧标定对照](http://127.0.0.1:8765/q8-low1/)，需要现有SSH连接和本地8765服务。页面展示固定8人Val的MAE／Corr，实心点为完成结果、空心点为训练中的临时最优；当前仅seed42，图中 `n=1` 表示已完成1个seed。
 
+两页另提供 `mix-test-5`／`mix-test-7` 的分项CMCU Val图表，以及独立BSQ后验评测（`#independent-bsq`）。BSQ参考沿用已发布explorer B的判指和共同掩码：固定8人、52录制、2,234窗，两项分别84,151和110,170个手指点；test5为确认单指，test7为确认拇指—对指，标量BSQ作为两接触指的共同参考，含各自确认的静息。BSQ主图/表按人、按指等权宏平均，详情另列点汇总、静息、非静息≤1N、1–5N、≥5N及拇指/对指结果。它们使用整体CMCU Val选定的同一权重，BSQ不参与此次选模。CPU推理入口在已发布80人随机初始化v1模型的8窗上核对，最大差4.77e-6 N，不新增训练或读取Test波形。评分、冻结参考与审计在 `.1:/pub_data/zjl/task103_standard_epoch_bsq_20261201/`，按模型SHA和参考SHA配对，已完成模型自动进入CPU评分队列。
+
 ## 8. v2训练入口：随机初始化默认，一期初始化可选
 
 [`prepare_train_v2.py`](prepare_train_v2.py) 建立80人／seed42的独立新run，默认 `--initialization scratch --calibration q8-low1`。模型、优化器和损失沿用本benchmark，训练循环使用 [`training_v2/`](training_v2/) 中与第7节一致的标准epoch实现。准备命令只复制源码、绑定标签并写入配置，norm／RQ拟合和正式训练由后续显式命令执行。
