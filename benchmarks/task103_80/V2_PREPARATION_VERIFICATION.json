@@ -1,0 +1,43 @@
+{
+  "status": "PASS_PREPARATION_ONLY",
+  "cases": [
+    {
+      "case": "scratch_q8",
+      "status": "PASS",
+      "initialization": "scratch",
+      "calibration": "q8-low1",
+      "Val_windows": 40538
+    },
+    {
+      "case": "phase1_q8",
+      "status": "PASS",
+      "initialization": "pretrained_phase1",
+      "calibration": "q8-low1",
+      "Val_windows": 40538
+    },
+    {
+      "case": "scratch_historical",
+      "status": "PASS",
+      "initialization": "scratch",
+      "calibration": "historical",
+      "Val_windows": 40538
+    },
+    {
+      "case": "edited_model_scratch_q8",
+      "status": "PASS",
+      "initialization": "scratch",
+      "calibration": "q8-low1",
+      "Val_windows": 40538
+    }
+  ],
+  "prepare_entry_sha256": "8b191d5a19c2f1c232becea59cc70387128303cc48ff981024074e4f81efe87e",
+  "default_scratch_and_optional_phase1_verified": true,
+  "both_calibration_choices_verified": true,
+  "edited_model_source_accepted_and_bound": true,
+  "all_window_indices_and_heldout_metadata_identical": true,
+  "new_Train_normalization_equals_canonical": true,
+  "Val_windows": 40538,
+  "GPU_asset_fitting_performed": false,
+  "model_training_performed": false,
+  "Test_waveform_reads": 0
+}

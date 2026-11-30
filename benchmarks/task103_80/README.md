@@ -1,8 +1,10 @@
-# Task103 80 人 benchmark v1
+# Task103 80 人 benchmark
 
-固定 baseline：`task103-80-scratch-calibrated-seed42-v1`。随机初始化 Encoder、Decoder 和输出头，仅训练 Task103 phase2；RQ 和归一化由本实验 Train 拟合后冻结。标签是冻结快照中的 BSQ 标定 CMCU N。沿用原查表标定，不使用后续“八段＋低力”方法，也不加载一期模型。
+**当前默认训练配方（v2，标定暂定）**：随机初始化 Encoder、Decoder 和输出头，使用“八段＋1 N低力单独拟合”Train标签、标准epoch和每50步／轮尾选模。可选一期EP6主干初始化。新标定先作为默认，待当前两条标定对照曲线完成后，再根据效果确定最终标定方案。入口及完整命令见[第8节](#8-v2训练入口随机初始化默认一期初始化可选)。
 
-当前进行中的“一期初始化＋标准 epoch”scaling curve 及后续新标定对照见[第7节](#7-当前训练修改与后续标定对照2026-11-30)。第1–6节和仓库模型资产继续对应上述冻结 v1。
+**已发布的冻结 v1**：`task103-80-scratch-calibrated-seed42-v1`。随机初始化，仅训练 Task103 phase2；RQ 和归一化由本实验 Train 拟合后冻结。标签是原查表 BSQ 标定 CMCU N。仓库现有 `baseline/model.pt`、norm和RQ均属于这份旧标定v1；v2配方尚无新发布权重。
+
+当前进行中的“一期初始化＋标准 epoch”scaling curve 用于标定对照，见[第7节](#7-当前训练修改与后续标定对照2026-11-30)。benchmark默认采用随机初始化，标定对照实验采用一期初始化。第1–6节和仓库模型资产对应上述冻结 v1。
 
 ## 1. 服务器与精确划分
 
@@ -151,7 +153,7 @@ W100与独立2秒使用不同上下文，不能将本页MAE/Corr称为W100指标
 
 ### 7.1 实验范围与初始化
 
-当前在 `.1` 独立重跑 **一期初始化＋原查表标定** 的 scaling curve，训练人数为冻结嵌套的 **10／20／40／80／160 人**，固定8人Val和8人Test。按最新安排，**暂时仅运行 seed42，共5组**；seed43、44留待以后补充。当前五组全部完成并通过审计后，再运行“八段＋低力单独拟合”标定的同样五组，两条曲线合计10组。历史多seed结果保留。
+当前在 `.1` 独立重跑 **一期初始化＋原查表标定** 的 scaling curve，训练人数为冻结嵌套的 **10／20／40／80／160 人**，固定8人Val和8人Test。按最新安排，**暂时仅运行 seed42，共5组**；seed43、44留待以后补充。当前五组全部完成并通过审计后，再运行“八段＋低力单独拟合”标定的同样五组，两条曲线合计10组。历史多seed结果保留。这两条曲线继续使用一期EP6初始化，完成后据其结果决定benchmark最终标定方案；benchmark目前暂定新标定，默认模型初始化为随机。
 
 所有人数档共用原 Ring-RQ 一期最优 **EP6** 父权重，只迁移 Encoder／Decoder backbone，使用新 Task103 输出头与对应人数档的norm／RQ，重新建立下游优化器、调度器和Train面板的辅助损失梯度标定。它与本页v1的随机初始化属于不同实验配置。
 
@@ -223,3 +225,46 @@ global step跨epoch累计，不在轮首归零。例如80人档首轮在50、100
 **状态快照：2026-11-30 23:17，北京时间。** 当前原查表标定组完成10／20／40人三档，80人正在第8个标准epoch，160人待运行；新标定组尚未开训。暂停中的Task83全动作实验仍保留原保存点。阶段best与已完成结果分开展示，最终结果以各组完成收据和SHA为准。
 
 动态曲线分别位于本机同步页[标准epoch](http://127.0.0.1:8765/standard-epoch/)和[新旧标定对照](http://127.0.0.1:8765/q8-low1/)，需要现有SSH连接和本地8765服务。页面展示固定8人Val的MAE／Corr，实心点为完成结果、空心点为训练中的临时最优；当前仅seed42，图中 `n=1` 表示已完成1个seed。
+
+## 8. v2训练入口：随机初始化默认，一期初始化可选
+
+[`prepare_train_v2.py`](prepare_train_v2.py) 建立80人／seed42的独立新run，默认 `--initialization scratch --calibration q8-low1`。模型、优化器和损失沿用本benchmark，训练循环使用 [`training_v2/`](training_v2/) 中与第7节一致的标准epoch实现。准备命令只复制源码、绑定标签并写入配置，norm／RQ拟合和正式训练由后续显式命令执行。
+
+| 初始化方式 | 适用情况 | 权重处理 |
+|---|---|---|
+| `scratch`（默认） | benchmark基线；修改模型结构后从头训练 | Encoder、Decoder、输出头均随机初始化，不读取一期权重 |
+| `pretrained_phase1`（可选） | 对齐当前标定对照；比较一期初始化效果 | 仅载入第7.1节EP6的Encoder／Decoder主干，重置输出头，使用本run的Train-only norm／RQ |
+
+一期初始化要求主干张量名称、形状与EP6兼容。修改主干宽度、层数等结构后，通常应选 `scratch`；可选一期方式在不兼容时明确报错，不静默跳过张量。两种方式都重新建立下游AdamW和调度器，并按实际模型重新校准λ。当前原标定／新标定两条scaling curve仍使用一期初始化，未改成随机初始化。
+
+默认新标定的已审计缓存位于 `.1:/pub_data/zjl/task103_standard_epoch_q8_low1_20261130`。如需在最终比较后改回原查表标签，使用 `--calibration historical`，其他标准epoch配置不变。两种标签选项共用原固定Val参考和封存Test，新标定仅改变Train标签。
+
+在 `.1` 创建新的随机初始化实验：
+
+```sh
+B="$PWD/benchmarks/task103_80"
+PY=/data/lr_data/task103_ap304_recalibration_20261105/env/bin/python
+NEW=/pub_data/zjl/benchmark_task103_80/runs/scratch_q8_low1_seed42_v2
+
+# 可先修改 B/code/model.py、B/code/source/ring_model.py 等模型实现。
+"$PY" "$B/prepare_train_v2.py" --run "$NEW"
+"$PY" "$NEW/prepare_task103.py" norm --run "$NEW"
+"$PY" "$NEW/prepare_task103.py" rq --run "$NEW" --device cuda:0
+"$PY" -u "$NEW/controller.py" all
+```
+
+可选一期初始化的准备命令如下，之后同样显式拟合该run的norm／RQ并执行controller：
+
+```sh
+NEW=/pub_data/zjl/benchmark_task103_80/runs/phase1_q8_low1_seed42_v2
+"$PY" "$B/prepare_train_v2.py" --run "$NEW" \
+  --initialization pretrained_phase1
+```
+
+默认父权重及SHA为第7.1节所列EP6。自定义父权重须同时指定 `--pretrained /absolute/checkpoint.pt --pretrained-sha256 SHA256`，并满足相同主干接口。原查表标准epoch配方可用新的输出目录和 `--calibration historical` 准备。
+
+**模型修改与校验边界**：v2准备入口校验冻结人员／窗口和标签来源，允许复制已修改的模型源码；实际复制的全部Python源码SHA记录在 `BENCHMARK.json`，每个新run仍须通过八卡资格检查后才能正式训练。通过资格检查后修改源码须另建run、重新资格检查，不能沿用旧的ADMISSION或恢复权重。`verify.py` 继续严格核验已发布v1包，修改其源码后出现哈希不符属于预期；新模型训练应使用v2入口。可训练模型仍需遵守16通道EMG输入和五指原生力／损失接口。
+
+本次发布提供训练配方和可选初始化入口，未额外启动benchmark训练，也未用旧标定v1模型冒充新标定权重。标定默认值仍为暂定，当前对照实验完成后再确定最终采用哪一种。
+
+[V2_PREPARATION_VERIFICATION.json](V2_PREPARATION_VERIFICATION.json)记录了随机＋新标定、一期＋新标定、随机＋原标定及修改模型源码后准备新run四项实际检查；新Train归一化与已审计缓存的同档参数逐项一致。此检查只验证准备流程，未执行新benchmark的GPU RQ拟合或正式模型训练，也未读取Test波形。

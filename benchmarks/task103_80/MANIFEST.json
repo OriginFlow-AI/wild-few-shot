@@ -29,8 +29,8 @@
   },
   "files": {
     "README.md": {
-      "bytes": 17682,
-      "sha256": "d39cee944c313cd774c5aeddb1e20c9d5a272b21bb474de11a11998807a6c1fd"
+      "bytes": 22185,
+      "sha256": "d0e2b53a2e2adba03b2dbe0e408c93a90207996d4f6994c9de5f0aa5e2e81e72"
     },
     "VERIFICATION.json": {
       "bytes": 758,
@@ -339,6 +339,51 @@
     "__init__.py": {
       "bytes": 54,
       "sha256": "437574c04c8b81c077429c350218cb5ea69d66c58757f6e47cad37792353ca7f"
+    },
+    "prepare_train_v2.py": {
+      "bytes": 7418,
+      "sha256": "8b191d5a19c2f1c232becea59cc70387128303cc48ff981024074e4f81efe87e"
+    },
+    "training_v2/fast_batches.py": {
+      "bytes": 1672,
+      "sha256": "d9217c9527e364ab1a6f0f84bca6947a26daf3156235e71d742b6049cf31a375"
+    },
+    "training_v2/train.py": {
+      "bytes": 13566,
+      "sha256": "4661121aec0d958ee715208e2c4fff54e9338fc5b890b8768083126243b7905d"
+    },
+    "training_v2/standard_training.py": {
+      "bytes": 11478,
+      "sha256": "19316f0f52da964fe5d895e3a29c826d696601f8474677b1987cfa4eb0851f43"
+    },
+    "training_v2/standard_sampling.py": {
+      "bytes": 2232,
+      "sha256": "e8484f6ed38e0ee15f98a239c7587bf417b00cb4c7d1d5aa9704b3110b09bb88"
+    },
+    "V2_PREPARATION_VERIFICATION.json": {
+      "bytes": 1213,
+      "sha256": "4600ec766c84b33d603f2e01a6038bde4febb3f35d03877e0435c72ff50f29da"
     }
+  },
+  "training_recipe_v2": {
+    "entry": "prepare_train_v2.py",
+    "default_initialization": "scratch",
+    "initializations": [
+      "scratch",
+      "pretrained_phase1"
+    ],
+    "default_calibration": "q8-low1",
+    "calibration_options": [
+      "q8-low1",
+      "historical"
+    ],
+    "calibration_provisional": true,
+    "final_calibration_decision": "after the current phase1-initialized historical/q8-low1 comparison finishes",
+    "epoch": "all eligible Train windows once without replacement",
+    "validation_interval_steps": 50,
+    "validation_at_epoch_end": true,
+    "seed": 42,
+    "train_people": 80,
+    "published_v2_checkpoint": null
   }
 }
