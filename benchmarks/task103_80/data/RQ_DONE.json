@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "Train_only": true,
+  "Test_read": false,
+  "best_normalized_RMSE": 0.003796211926454978,
+  "normalization_sha256": "9b71c45253b5746ce77ce60b106a075ae7857d4e74d5412113a358e4fad24b6a",
+  "sha256": "881cfdf4d8d6c1e0f125bbfaedde7148bd6354ac9e98439374d17a2dcb831729",
+  "invalid_force_points_used": 0
+}

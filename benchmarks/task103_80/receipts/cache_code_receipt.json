@@ -1,0 +1,26 @@
+{
+  "calibration_commit": "cbecbfcffee3fde82d00d34f31dd11a9fca9aff7",
+  "calibration_config": {
+    "routing": "ad_delta",
+    "slope_scope": "recording",
+    "sliding_scope": "off",
+    "basic_qc": false,
+    "max_age_s": 3600
+  },
+  "cache_version": "task103-full-signals-v1",
+  "files": {
+    "cache_full.py": "24ceb4b92ccad025a64c2789806c0894035ef311ac73927de79342841c8b3918",
+    "calibration/cmcu_calibration/__init__.py": "8d11ef5da531f0f0e8d41ea198ad8e672bd912fe716c69c0c67f61400f298724",
+    "calibration/cmcu_calibration/__main__.py": "75ffbfbfeccfd1ea336fb962ed3cc44afb714dec80e57587e016986cbbb09ef2",
+    "calibration/cmcu_calibration/calibration.py": "ca070a595ea0851e95e6dd65a420db96c98dcaa7cd286d8cf2cfa77e79ab4d60",
+    "calibration/cmcu_calibration/io.py": "5ee83b923d82e6b24fe1e5285d1038e38043472654a83c945a7a02b3ea627aa4",
+    "calibration/cmcu_calibration/pipeline.py": "151701b61da6f56c304465f451e297b40c09e3c11ffda3af2085b0ef02509fc7",
+    "calibration/cmcu_calibration/quality.py": "0286d0bf7c6d92bbdef50abf65567ebf539f7bdc98ebca158fdcf585e9d31d60",
+    "calibration/cmcu_calibration/routing.py": "b56aa55dca991c5d6caf92bb07a6653d2ae25b9256f38174ae68965e0a54ab87",
+    "calibration/cmcu_calibration/sliding.py": "dd4783eb1ee57d5448d8d83d960985bce4f18691b51effb3be090b568c77c6eb",
+    "calibration/tests/test_calibration.py": "8fb2ca661132279376cbd7008695f9d5caadbc16d7337d26d608a63a34858453",
+    "calibration/tests/test_real_data.py": "80b69dc28109b7867e7ba82e2169806cdce5f5452364a0ee2c32c0be9e44ab0a",
+    "signal/mcap_io.py": "a62ed3773faeb7651738011619437633c8b91842afe812147e82d9b4bf4cb584",
+    "signal/preprocessing.py": "d6d5e53e722846e010300ae434180a24f03d03751b438a495b83e06baf29ba68"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "status": "CREATED_NOT_TRAINING",
+  "config": {
+    "snapshot": "/pub_data/zjl/task103_full/snapshots/20261123T073810Z",
+    "snapshot_dataset_sha256": "4bbfeb150538426dece1b3979afb06b3c3044b081581be320d6a829f9260fa9a",
+    "source_windows_sha256": "a274a08dbb8becbff9352d497f49acea8b47555557f6e6e6ef830b9b194245da",
+    "split_sha256": "d5c748ec862f3f1527b9ccd85ce3d99a2022ac616d9d62bef8668f2ea1ab44cf",
+    "train_people": 80,
+    "arm": "calibrated",
+    "seed": 42,
+    "target_grid": "native89",
+    "label_transform": "identity; explicit materialized Task103 labels; old ex45 LUT disabled",
+    "sampling": "source stage/person/hand balancing over frozen eligible cache starts; not the historical every-integer-start population",
+    "calibration_policy": "cbecbfcffee3fde82d00d34f31dd11a9fca9aff7; paired common validity",
+    "Test_waveform_reads": 0,
+    "design": "four_curve",
+    "initialization": "scratch",
+    "pretrained_mode": "backbone",
+    "pretrained_checkpoint": null,
+    "pretrained_sha256": null
+  },
+  "counts": {
+    "train": {
+      "people": 80,
+      "hands": 6488,
+      "windows": 386995
+    },
+    "val": {
+      "people": 8,
+      "hands": 688,
+      "windows": 41225
+    },
+    "test": {
+      "people": 8,
+      "hands": 940,
+      "windows": 55542
+    }
+  }
+}

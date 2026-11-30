@@ -1,0 +1,6838 @@
+{
+  "Train_only": true,
+  "windows": [
+    {
+      "index": 12,
+      "id": "bf4bd889eddcdb8f440f_left",
+      "start": 100000
+    },
+    {
+      "index": 249,
+      "id": "b55815fb52821b25f91c_right",
+      "start": 4000
+    },
+    {
+      "index": 275,
+      "id": "eaec9c3a4ef77ca3d750_right",
+      "start": 200000
+    },
+    {
+      "index": 360,
+      "id": "85498a25b7f3d464b07f_left",
+      "start": 192000
+    },
+    {
+      "index": 128,
+      "id": "8cc1479042c6b6cf66b2_left",
+      "start": 64000
+    },
+    {
+      "index": 129,
+      "id": "8cc1479042c6b6cf66b2_right",
+      "start": 232000
+    },
+    {
+      "index": 274,
+      "id": "eaec9c3a4ef77ca3d750_left",
+      "start": 44000
+    },
+    {
+      "index": 230,
+      "id": "183aa92befe2bf7c5a07_left",
+      "start": 160000
+    },
+    {
+      "index": 13,
+      "id": "bf4bd889eddcdb8f440f_right",
+      "start": 24000
+    },
+    {
+      "index": 169,
+      "id": "241222b21f6a864d6a6b_right",
+      "start": 212000
+    },
+    {
+      "index": 214,
+      "id": "1cc58d93480d47e656ce_left",
+      "start": 104000
+    },
+    {
+      "index": 36,
+      "id": "5d7fb651f7127cf8242e_left",
+      "start": 160000
+    },
+    {
+      "index": 401,
+      "id": "52096aae9bb7f728fd9e_right",
+      "start": 20000
+    },
+    {
+      "index": 248,
+      "id": "b55815fb52821b25f91c_left",
+      "start": 180000
+    },
+    {
+      "index": 231,
+      "id": "183aa92befe2bf7c5a07_right",
+      "start": 140000
+    },
+    {
+      "index": 400,
+      "id": "52096aae9bb7f728fd9e_left",
+      "start": 208000
+    },
+    {
+      "index": 37,
+      "id": "5d7fb651f7127cf8242e_right",
+      "start": 52000
+    },
+    {
+      "index": 168,
+      "id": "241222b21f6a864d6a6b_left",
+      "start": 184000
+    },
+    {
+      "index": 361,
+      "id": "85498a25b7f3d464b07f_right",
+      "start": 52000
+    },
+    {
+      "index": 215,
+      "id": "1cc58d93480d47e656ce_right",
+      "start": 48000
+    },
+    {
+      "index": 931,
+      "id": "ee02816e4890e84a44f5_right",
+      "start": 196000
+    },
+    {
+      "index": 1257,
+      "id": "3ed66cf1421aa4b219dc_right",
+      "start": 128000
+    },
+    {
+      "index": 405,
+      "id": "c2c0781204dbb04f8c08_right",
+      "start": 228000
+    },
+    {
+      "index": 1041,
+      "id": "27c5a3049bcb310c93e0_right",
+      "start": 28000
+    },
+    {
+      "index": 1385,
+      "id": "60c4d392583e10341a36_right",
+      "start": 180000
+    },
+    {
+      "index": 850,
+      "id": "f7fae266875ff4e0e848_left",
+      "start": 104000
+    },
+    {
+      "index": 402,
+      "id": "bb0485aae6ed8a632891_left",
+      "start": 16000
+    },
+    {
+      "index": 772,
+      "id": "70d887e5c6c8eb08b22a_left",
+      "start": 160000
+    },
+    {
+      "index": 885,
+      "id": "f6d1c2d3c5e5e9095f2e_right",
+      "start": 8000
+    },
+    {
+      "index": 183,
+      "id": "6ab51ec5b4547014b2a4_right",
+      "start": 48000
+    },
+    {
+      "index": 1129,
+      "id": "8849c5ba632568a837dd_right",
+      "start": 36000
+    },
+    {
+      "index": 818,
+      "id": "584cc3d6450b588303a3_left",
+      "start": 112000
+    },
+    {
+      "index": 590,
+      "id": "3ce40f8e102a16ccafaf_left",
+      "start": 96000
+    },
+    {
+      "index": 404,
+      "id": "c2c0781204dbb04f8c08_left",
+      "start": 160000
+    },
+    {
+      "index": 454,
+      "id": "d5e0c8a0562ea536d66f_left",
+      "start": 220000
+    },
+    {
+      "index": 1271,
+      "id": "a93c48075f1ece16f42b_right",
+      "start": 108000
+    },
+    {
+      "index": 362,
+      "id": "2cc509da3a52e33c8d85_left",
+      "start": 4000
+    },
+    {
+      "index": 251,
+      "id": "6c2cf33f5e5a73010400_right",
+      "start": 60000
+    },
+    {
+      "index": 607,
+      "id": "301eb8f2f939fd49ca76_right",
+      "start": 16000
+    },
+    {
+      "index": 1113,
+      "id": "fccaf39999715b1343af_right",
+      "start": 160000
+    },
+    {
+      "index": 1010,
+      "id": "b5f988b21777cea7ed74_left",
+      "start": 72000
+    },
+    {
+      "index": 217,
+      "id": "5c8622db04b7799573ed_right",
+      "start": 200000
+    },
+    {
+      "index": 995,
+      "id": "ae9a30f4d57d8d22a93b_right",
+      "start": 120000
+    },
+    {
+      "index": 520,
+      "id": "666970d6491ade0d2926_left",
+      "start": 56000
+    },
+    {
+      "index": 1152,
+      "id": "39a79d1c212d74baec6e_left",
+      "start": 100000
+    },
+    {
+      "index": 108,
+      "id": "df2571d1e57d8c351096_left",
+      "start": 236010
+    },
+    {
+      "index": 950,
+      "id": "0cbaf178b1222cc90ffd_left",
+      "start": 84000
+    },
+    {
+      "index": 591,
+      "id": "3ce40f8e102a16ccafaf_right",
+      "start": 212000
+    },
+    {
+      "index": 1384,
+      "id": "60c4d392583e10341a36_left",
+      "start": 172000
+    },
+    {
+      "index": 1068,
+      "id": "91064067b840c48e57fc_left",
+      "start": 200000
+    },
+    {
+      "index": 552,
+      "id": "8d44a02aadf99baef8ac_left",
+      "start": 220000
+    },
+    {
+      "index": 363,
+      "id": "2cc509da3a52e33c8d85_right",
+      "start": 136000
+    },
+    {
+      "index": 1211,
+      "id": "290d632fed2a9675d274_right",
+      "start": 64000
+    },
+    {
+      "index": 1112,
+      "id": "fccaf39999715b1343af_left",
+      "start": 100000
+    },
+    {
+      "index": 40,
+      "id": "78e53d643bc30d739cc1_left",
+      "start": 168000
+    },
+    {
+      "index": 403,
+      "id": "bb0485aae6ed8a632891_right",
+      "start": 80000
+    },
+    {
+      "index": 85,
+      "id": "e02c0a7708ef2402956e_right",
+      "start": 148000
+    },
+    {
+      "index": 41,
+      "id": "78e53d643bc30d739cc1_right",
+      "start": 108000
+    },
+    {
+      "index": 216,
+      "id": "5c8622db04b7799573ed_left",
+      "start": 128000
+    },
+    {
+      "index": 926,
+      "id": "a59090b31fc38c407d77_left",
+      "start": 80000
+    },
+    {
+      "index": 553,
+      "id": "8d44a02aadf99baef8ac_right",
+      "start": 116000
+    },
+    {
+      "index": 250,
+      "id": "6c2cf33f5e5a73010400_left",
+      "start": 220000
+    },
+    {
+      "index": 892,
+      "id": "408760143bb470eed60b_left",
+      "start": 100000
+    },
+    {
+      "index": 1128,
+      "id": "8849c5ba632568a837dd_left",
+      "start": 152000
+    },
+    {
+      "index": 690,
+      "id": "bc68a9575651691a252d_left",
+      "start": 100000
+    },
+    {
+      "index": 994,
+      "id": "ae9a30f4d57d8d22a93b_left",
+      "start": 64000
+    },
+    {
+      "index": 1011,
+      "id": "b5f988b21777cea7ed74_right",
+      "start": 104000
+    },
+    {
+      "index": 472,
+      "id": "ed80ab2553dafe5c93ea_left",
+      "start": 160000
+    },
+    {
+      "index": 465,
+      "id": "12964330be437e02330a_right",
+      "start": 12000
+    },
+    {
+      "index": 723,
+      "id": "1a4a3e40c3aea39121f1_right",
+      "start": 120000
+    },
+    {
+      "index": 109,
+      "id": "df2571d1e57d8c351096_right",
+      "start": 96000
+    },
+    {
+      "index": 927,
+      "id": "a59090b31fc38c407d77_right",
+      "start": 224000
+    },
+    {
+      "index": 61,
+      "id": "759775f8978e5727440c_right",
+      "start": 20000
+    },
+    {
+      "index": 1069,
+      "id": "91064067b840c48e57fc_right",
+      "start": 200000
+    },
+    {
+      "index": 1267,
+      "id": "121b9fd959f06945614b_right",
+      "start": 140000
+    },
+    {
+      "index": 951,
+      "id": "0cbaf178b1222cc90ffd_right",
+      "start": 224000
+    },
+    {
+      "index": 455,
+      "id": "d5e0c8a0562ea536d66f_right",
+      "start": 234369
+    },
+    {
+      "index": 521,
+      "id": "666970d6491ade0d2926_right",
+      "start": 56000
+    },
+    {
+      "index": 182,
+      "id": "6ab51ec5b4547014b2a4_left",
+      "start": 40000
+    },
+    {
+      "index": 277,
+      "id": "bc0b115e24c905b42afc_right",
+      "start": 108000
+    },
+    {
+      "index": 851,
+      "id": "f7fae266875ff4e0e848_right",
+      "start": 92000
+    },
+    {
+      "index": 84,
+      "id": "e02c0a7708ef2402956e_left",
+      "start": 92000
+    },
+    {
+      "index": 1266,
+      "id": "121b9fd959f06945614b_left",
+      "start": 152000
+    },
+    {
+      "index": 1291,
+      "id": "a11e993e8d500fc12827_right",
+      "start": 188000
+    },
+    {
+      "index": 1256,
+      "id": "3ed66cf1421aa4b219dc_left",
+      "start": 184000
+    },
+    {
+      "index": 1247,
+      "id": "777bd7eb2398f997602a_right",
+      "start": 96000
+    },
+    {
+      "index": 773,
+      "id": "70d887e5c6c8eb08b22a_right",
+      "start": 8000
+    },
+    {
+      "index": 60,
+      "id": "759775f8978e5727440c_left",
+      "start": 168000
+    },
+    {
+      "index": 691,
+      "id": "bc68a9575651691a252d_right",
+      "start": 124000
+    },
+    {
+      "index": 464,
+      "id": "12964330be437e02330a_left",
+      "start": 116000
+    },
+    {
+      "index": 432,
+      "id": "316a7b174f67a0408c90_left",
+      "start": 12000
+    },
+    {
+      "index": 884,
+      "id": "f6d1c2d3c5e5e9095f2e_left",
+      "start": 164000
+    },
+    {
+      "index": 276,
+      "id": "bc0b115e24c905b42afc_left",
+      "start": 92000
+    },
+    {
+      "index": 1040,
+      "id": "27c5a3049bcb310c93e0_left",
+      "start": 188000
+    },
+    {
+      "index": 496,
+      "id": "4f88b428cb8637d4f14d_left",
+      "start": 52000
+    },
+    {
+      "index": 473,
+      "id": "ed80ab2553dafe5c93ea_right",
+      "start": 216000
+    },
+    {
+      "index": 1290,
+      "id": "a11e993e8d500fc12827_left",
+      "start": 208000
+    },
+    {
+      "index": 173,
+      "id": "2d3eeefdf10fb0277a27_right",
+      "start": 192000
+    },
+    {
+      "index": 1246,
+      "id": "777bd7eb2398f997602a_left",
+      "start": 132000
+    },
+    {
+      "index": 497,
+      "id": "4f88b428cb8637d4f14d_right",
+      "start": 124000
+    },
+    {
+      "index": 1279,
+      "id": "ed8ba1263a6db7d2353a_right",
+      "start": 52000
+    },
+    {
+      "index": 1362,
+      "id": "f67ee6e633d7a8771e52_left",
+      "start": 64000
+    },
+    {
+      "index": 819,
+      "id": "584cc3d6450b588303a3_right",
+      "start": 152000
+    },
+    {
+      "index": 1153,
+      "id": "39a79d1c212d74baec6e_right",
+      "start": 224000
+    },
+    {
+      "index": 571,
+      "id": "8dd4dad1d52708bf0dd1_right",
+      "start": 144000
+    },
+    {
+      "index": 1270,
+      "id": "a93c48075f1ece16f42b_left",
+      "start": 20000
+    },
+    {
+      "index": 893,
+      "id": "408760143bb470eed60b_right",
+      "start": 160000
+    },
+    {
+      "index": 697,
+      "id": "3e64bbc9b2248fce3e8b_right",
+      "start": 168000
+    },
+    {
+      "index": 433,
+      "id": "316a7b174f67a0408c90_right",
+      "start": 68000
+    },
+    {
+      "index": 172,
+      "id": "2d3eeefdf10fb0277a27_left",
+      "start": 8000
+    },
+    {
+      "index": 570,
+      "id": "8dd4dad1d52708bf0dd1_left",
+      "start": 68000
+    },
+    {
+      "index": 743,
+      "id": "9972cff6f3f02277e48f_right",
+      "start": 40000
+    },
+    {
+      "index": 1210,
+      "id": "290d632fed2a9675d274_left",
+      "start": 92000
+    },
+    {
+      "index": 778,
+      "id": "16268c02decadf8ecc07_left",
+      "start": 224000
+    },
+    {
+      "index": 805,
+      "id": "d83d7dfbf62f9ddb0b00_right",
+      "start": 72000
+    },
+    {
+      "index": 722,
+      "id": "1a4a3e40c3aea39121f1_left",
+      "start": 120000
+    },
+    {
+      "index": 175,
+      "id": "aa69c21cf2672ee01dd4_right",
+      "start": 160000
+    },
+    {
+      "index": 1730,
+      "id": "161a19ad8514eaecdcf2_left",
+      "start": 92000
+    },
+    {
+      "index": 1600,
+      "id": "fcf0c97eb3b5a33b883c_left",
+      "start": 52000
+    },
+    {
+      "index": 1960,
+      "id": "0f1dd7eb3ae7d027c5c8_left",
+      "start": 44000
+    },
+    {
+      "index": 2357,
+      "id": "e3b8fe5e6fc26e398635_right",
+      "start": 92000
+    },
+    {
+      "index": 1281,
+      "id": "8049c510b668aef8c872_right",
+      "start": 236000
+    },
+    {
+      "index": 2695,
+      "id": "80c33220707335d02f33_right",
+      "start": 56000
+    },
+    {
+      "index": 2209,
+      "id": "4df201492f9766182c1b_right",
+      "start": 224000
+    },
+    {
+      "index": 6099,
+      "id": "091ce8ce69cc92b91c8e_right",
+      "start": 4000
+    },
+    {
+      "index": 3830,
+      "id": "4fa1bc1cffce197ad25e_left",
+      "start": 216000
+    },
+    {
+      "index": 3671,
+      "id": "8a3408c4ddaa39f5e3eb_right",
+      "start": 76000
+    },
+    {
+      "index": 2612,
+      "id": "0359ab034a956ad3acc0_left",
+      "start": 44000
+    },
+    {
+      "index": 2594,
+      "id": "2dd34c06f4afebbe606c_left",
+      "start": 208000
+    },
+    {
+      "index": 1601,
+      "id": "fcf0c97eb3b5a33b883c_right",
+      "start": 176000
+    },
+    {
+      "index": 62,
+      "id": "4142a1e1bb612732e035_left",
+      "start": 12000
+    },
+    {
+      "index": 532,
+      "id": "8fbadbc6cd90d7f4a250_left",
+      "start": 224000
+    },
+    {
+      "index": 5297,
+      "id": "30c98a3fd46c822aeb88_right",
+      "start": 116000
+    },
+    {
+      "index": 3971,
+      "id": "44f302c0633362a3976a_right",
+      "start": 40000
+    },
+    {
+      "index": 3336,
+      "id": "260c0befa5b6d11ea668_left",
+      "start": 140000
+    },
+    {
+      "index": 3488,
+      "id": "21bb04c775d5f7c30f29_left",
+      "start": 224000
+    },
+    {
+      "index": 6469,
+      "id": "07569936f2fb416a32c2_right",
+      "start": 140000
+    },
+    {
+      "index": 3350,
+      "id": "ab6d82cbfd04969396bd_left",
+      "start": 36000
+    },
+    {
+      "index": 5300,
+      "id": "ef8ba56428ee4d1fb941_left",
+      "start": 80000
+    },
+    {
+      "index": 3297,
+      "id": "761fdcd1e7ea2436d746_right",
+      "start": 72000
+    },
+    {
+      "index": 3876,
+      "id": "f4ec04e83376a6542aef_left",
+      "start": 148000
+    },
+    {
+      "index": 2934,
+      "id": "2c75a842c7a3cc5185ee_left",
+      "start": 24000
+    },
+    {
+      "index": 3248,
+      "id": "0873f156534a9fb345f5_left",
+      "start": 92000
+    },
+    {
+      "index": 5326,
+      "id": "9b3ccd61a661d83b5b1a_left",
+      "start": 20000
+    },
+    {
+      "index": 110,
+      "id": "7e759435e112da4e288f_left",
+      "start": 64000
+    },
+    {
+      "index": 523,
+      "id": "60fd18896f8dfad71efd_right",
+      "start": 144000
+    },
+    {
+      "index": 3522,
+      "id": "4e9e61bf347fc74a776b_left",
+      "start": 48000
+    },
+    {
+      "index": 1379,
+      "id": "e5d0b64010b510884710_right",
+      "start": 184000
+    },
+    {
+      "index": 1781,
+      "id": "8af314c16e50c612fe28_right",
+      "start": 160000
+    },
+    {
+      "index": 952,
+      "id": "c12ebc03003b7bb462b6_left",
+      "start": 36000
+    },
+    {
+      "index": 692,
+      "id": "086a651aadab4ce55035_left",
+      "start": 140000
+    },
+    {
+      "index": 3813,
+      "id": "37587d69427706218cc2_right",
+      "start": 228000
+    },
+    {
+      "index": 42,
+      "id": "0f6d724290177805ed65_left",
+      "start": 136000
+    },
+    {
+      "index": 6103,
+      "id": "ca00aeef1b9af33c9294_right",
+      "start": 12000
+    },
+    {
+      "index": 4499,
+      "id": "79d82118d328d1aae126_right",
+      "start": 40000
+    },
+    {
+      "index": 5706,
+      "id": "f760db14848871039ac4_left",
+      "start": 88000
+    },
+    {
+      "index": 5173,
+      "id": "c4f82fa886ad4398e561_right",
+      "start": 36000
+    },
+    {
+      "index": 5895,
+      "id": "cb94d1a3689b528c3588_right",
+      "start": 116000
+    },
+    {
+      "index": 6353,
+      "id": "68b1c30bfb81a72cadda_right",
+      "start": 36000
+    },
+    {
+      "index": 4997,
+      "id": "000a5ef38abd193cdedf_right",
+      "start": 212000
+    },
+    {
+      "index": 5492,
+      "id": "ec10a10459e894d782f4_left",
+      "start": 32000
+    },
+    {
+      "index": 4427,
+      "id": "a907e04f393b75a0e191_right",
+      "start": 132000
+    },
+    {
+      "index": 4633,
+      "id": "068413b8ae96aef51d8c_right",
+      "start": 136000
+    },
+    {
+      "index": 1475,
+      "id": "9e3fd29c37f71a5eed66_right",
+      "start": 184000
+    },
+    {
+      "index": 4829,
+      "id": "a25b4e26b5e6c11fef77_right",
+      "start": 120000
+    },
+    {
+      "index": 1471,
+      "id": "81c1f81b6a270ae66e71_right",
+      "start": 20000
+    },
+    {
+      "index": 1131,
+      "id": "c0b2eee1a6397effb897_right",
+      "start": 84000
+    },
+    {
+      "index": 5584,
+      "id": "926df8909fe7593768cc_left",
+      "start": 172000
+    },
+    {
+      "index": 4145,
+      "id": "2f8f05a7efeb438af0a2_right",
+      "start": 148000
+    },
+    {
+      "index": 608,
+      "id": "e389fd8ce11d744c6284_left",
+      "start": 88000
+    },
+    {
+      "index": 725,
+      "id": "7770d6b814763b190b9d_right",
+      "start": 212000
+    },
+    {
+      "index": 2257,
+      "id": "8c16a34874976555dcf7_right",
+      "start": 220000
+    },
+    {
+      "index": 1115,
+      "id": "cf0d0fdee3402d7bb47c_right",
+      "start": 104000
+    },
+    {
+      "index": 4023,
+      "id": "016cdde6a14fab54147e_right",
+      "start": 236009
+    },
+    {
+      "index": 4483,
+      "id": "46e0fc2b899bb5d7a58e_right",
+      "start": 124000
+    },
+    {
+      "index": 2904,
+      "id": "a8a6b3b30df82c425b1a_left",
+      "start": 164000
+    },
+    {
+      "index": 3183,
+      "id": "39717b53aa1f614c4c04_right",
+      "start": 64000
+    },
+    {
+      "index": 3926,
+      "id": "f94469a969a1a18509f3_left",
+      "start": 12000
+    },
+    {
+      "index": 2288,
+      "id": "595343c1eaeb58271bbe_left",
+      "start": 124000
+    },
+    {
+      "index": 5121,
+      "id": "fb3c3981a232e757f1cf_right",
+      "start": 220000
+    },
+    {
+      "index": 3296,
+      "id": "761fdcd1e7ea2436d746_left",
+      "start": 140000
+    },
+    {
+      "index": 1833,
+      "id": "2bb89181ff904be07926_right",
+      "start": 232000
+    },
+    {
+      "index": 474,
+      "id": "8e7ff6ee93697067ce84_left",
+      "start": 92000
+    },
+    {
+      "index": 2369,
+      "id": "c39036251667688696a9_right",
+      "start": 232000
+    },
+    {
+      "index": 434,
+      "id": "175c40225fa985b8a8da_left",
+      "start": 100000
+    },
+    {
+      "index": 1972,
+      "id": "1f3649dd65b293366430_left",
+      "start": 120000
+    },
+    {
+      "index": 3814,
+      "id": "29a9fadf298b21d7b6e6_left",
+      "start": 68000
+    },
+    {
+      "index": 5198,
+      "id": "36df78c9972a68af904d_left",
+      "start": 144000
+    },
+    {
+      "index": 3760,
+      "id": "a5a8e50e3ef563a8d2fb_left",
+      "start": 164000
+    },
+    {
+      "index": 219,
+      "id": "401f43faff0a5a2a9a31_right",
+      "start": 196000
+    },
+    {
+      "index": 4915,
+      "id": "2518478c746094aa1b3d_right",
+      "start": 24000
+    },
+    {
+      "index": 456,
+      "id": "58037efe15f7dbfa2430_left",
+      "start": 220000
+    },
+    {
+      "index": 4216,
+      "id": "16b3427ef20c65fc3b3f_left",
+      "start": 120000
+    },
+    {
+      "index": 5624,
+      "id": "5b4db2013f13850e95f4_left",
+      "start": 136000
+    },
+    {
+      "index": 279,
+      "id": "8cef1dcb02a8a7749e1c_right",
+      "start": 60000
+    },
+    {
+      "index": 6326,
+      "id": "0ee550ad9e910c33f6b5_left",
+      "start": 164000
+    },
+    {
+      "index": 4337,
+      "id": "26bc24f51ca359a49188_right",
+      "start": 76000
+    },
+    {
+      "index": 4632,
+      "id": "068413b8ae96aef51d8c_left",
+      "start": 232000
+    },
+    {
+      "index": 4280,
+      "id": "8be7e65a09a7317a4c9d_left",
+      "start": 156000
+    },
+    {
+      "index": 4544,
+      "id": "a5727aa8bca507b8c2ef_right",
+      "start": 184000
+    },
+    {
+      "index": 4543,
+      "id": "a5727aa8bca507b8c2ef_left",
+      "start": 172000
+    },
+    {
+      "index": 5182,
+      "id": "f41f7f725175b66611c4_left",
+      "start": 104000
+    },
+    {
+      "index": 2406,
+      "id": "7111250bc818c580da5f_left",
+      "start": 116000
+    },
+    {
+      "index": 5432,
+      "id": "b33b6991517ab0fc0a1a_left",
+      "start": 232000
+    },
+    {
+      "index": 6050,
+      "id": "e00468f1b1ea3cbcffe8_left",
+      "start": 32000
+    },
+    {
+      "index": 5628,
+      "id": "cdf2f5993a7cd7012e0a_left",
+      "start": 96000
+    },
+    {
+      "index": 4564,
+      "id": "eee525ce2be2c261aaa0_right",
+      "start": 24000
+    },
+    {
+      "index": 894,
+      "id": "1c267f272f3c8c94c947_left",
+      "start": 216000
+    },
+    {
+      "index": 953,
+      "id": "c12ebc03003b7bb462b6_right",
+      "start": 184000
+    },
+    {
+      "index": 3043,
+      "id": "8504cf9d4f55c5a0afb9_right",
+      "start": 64000
+    },
+    {
+      "index": 744,
+      "id": "d138b17b94a9b3638f0e_left",
+      "start": 60000
+    },
+    {
+      "index": 3127,
+      "id": "075754dbe4a46babff94_right",
+      "start": 236009
+    },
+    {
+      "index": 4424,
+      "id": "9f2735c99dde552ca6a7_left",
+      "start": 92000
+    },
+    {
+      "index": 6017,
+      "id": "811fa00d19b34618cd5a_right",
+      "start": 156000
+    },
+    {
+      "index": 1951,
+      "id": "8e367841ef1ad5a9b785_right",
+      "start": 156000
+    },
+    {
+      "index": 3964,
+      "id": "eba2749ea6cb5f961fdc_left",
+      "start": 12000
+    },
+    {
+      "index": 5847,
+      "id": "56349b6fd5f77eec2cc6_right",
+      "start": 156000
+    },
+    {
+      "index": 409,
+      "id": "80185afb1b0fa85d852f_right",
+      "start": 52000
+    },
+    {
+      "index": 4872,
+      "id": "5a3ed48f4f3ffd573591_left",
+      "start": 160000
+    },
+    {
+      "index": 2884,
+      "id": "e1e3c36c2d9d63f77952_left",
+      "start": 176000
+    },
+    {
+      "index": 6298,
+      "id": "760b9751a9b9dfa82397_left",
+      "start": 48000
+    },
+    {
+      "index": 954,
+      "id": "f3e0ec0648abac12f3fe_left",
+      "start": 152000
+    },
+    {
+      "index": 3353,
+      "id": "a2d748c62a16d03fb582_right",
+      "start": 220000
+    },
+    {
+      "index": 4500,
+      "id": "8ae05ade3a165f85f99b_left",
+      "start": 20000
+    },
+    {
+      "index": 5298,
+      "id": "b5dc31e3992a9c329ec3_left",
+      "start": 136000
+    },
+    {
+      "index": 6462,
+      "id": "fbbc8a5c38702818b872_left",
+      "start": 68000
+    },
+    {
+      "index": 4830,
+      "id": "55b63bf12f2c76577a05_left",
+      "start": 180000
+    },
+    {
+      "index": 3390,
+      "id": "858a84da75283e8a3c31_left",
+      "start": 132000
+    },
+    {
+      "index": 1295,
+      "id": "581a03d5375ccbbebb7a_right",
+      "start": 228000
+    },
+    {
+      "index": 1380,
+      "id": "b3a65e0dd6ee2ceca771_left",
+      "start": 4000
+    },
+    {
+      "index": 3817,
+      "id": "7101b1d009be231f0f52_right",
+      "start": 192000
+    },
+    {
+      "index": 4338,
+      "id": "a79316050ee69c0700b2_left",
+      "start": 92000
+    },
+    {
+      "index": 2334,
+      "id": "d62ad6e86de3e741bb4d_left",
+      "start": 48000
+    },
+    {
+      "index": 2443,
+      "id": "a040a834a73bec612701_right",
+      "start": 168000
+    },
+    {
+      "index": 998,
+      "id": "c2cbb1e287e41e7267b8_left",
+      "start": 104000
+    },
+    {
+      "index": 6390,
+      "id": "d1c0aabf7d87f960d6d1_left",
+      "start": 188000
+    },
+    {
+      "index": 4379,
+      "id": "15802c7cd25ad6bf072d_right",
+      "start": 136000
+    },
+    {
+      "index": 3416,
+      "id": "2aec22ffbf0db22e6559_left",
+      "start": 8000
+    },
+    {
+      "index": 3738,
+      "id": "4419e2cae533f53095ab_left",
+      "start": 120000
+    },
+    {
+      "index": 1963,
+      "id": "e841c3dcadb2e87f4b68_right",
+      "start": 136000
+    },
+    {
+      "index": 5075,
+      "id": "1d43ef9d0297d971fab4_right",
+      "start": 144000
+    },
+    {
+      "index": 5494,
+      "id": "bb5a220df9d5f6cbffa6_left",
+      "start": 100000
+    },
+    {
+      "index": 5846,
+      "id": "56349b6fd5f77eec2cc6_left",
+      "start": 88000
+    },
+    {
+      "index": 6177,
+      "id": "a8a0660d22def11c2044_right",
+      "start": 24000
+    },
+    {
+      "index": 2929,
+      "id": "47e5e396f9d894298f90_right",
+      "start": 8000
+    },
+    {
+      "index": 2529,
+      "id": "4265aef576a3c6ec8383_right",
+      "start": 160000
+    },
+    {
+      "index": 3442,
+      "id": "951ec7c16d4aa4df84c9_left",
+      "start": 184000
+    },
+    {
+      "index": 6176,
+      "id": "a8a0660d22def11c2044_left",
+      "start": 120000
+    },
+    {
+      "index": 6299,
+      "id": "760b9751a9b9dfa82397_right",
+      "start": 180000
+    },
+    {
+      "index": 2936,
+      "id": "4ac437a36d14de4db5f7_left",
+      "start": 164000
+    },
+    {
+      "index": 3932,
+      "id": "2719a4e0bf8192aa3524_left",
+      "start": 156000
+    },
+    {
+      "index": 933,
+      "id": "dbb6a01cd9cad38dbba9_right",
+      "start": 88000
+    },
+    {
+      "index": 4043,
+      "id": "897e7c403eb5fb734a7e_right",
+      "start": 144000
+    },
+    {
+      "index": 3443,
+      "id": "951ec7c16d4aa4df84c9_right",
+      "start": 196000
+    },
+    {
+      "index": 2928,
+      "id": "47e5e396f9d894298f90_left",
+      "start": 60000
+    },
+    {
+      "index": 2504,
+      "id": "fce49cecad0641cf10de_left",
+      "start": 4000
+    },
+    {
+      "index": 5542,
+      "id": "fd729a36c880756e527a_left",
+      "start": 160000
+    },
+    {
+      "index": 3417,
+      "id": "2aec22ffbf0db22e6559_right",
+      "start": 16000
+    },
+    {
+      "index": 5445,
+      "id": "05817bed6350bceb52bd_right",
+      "start": 108000
+    },
+    {
+      "index": 727,
+      "id": "e847672b6c354832f6ac_right",
+      "start": 156000
+    },
+    {
+      "index": 5329,
+      "id": "18130ec2cbc7b277a15b_right",
+      "start": 56000
+    },
+    {
+      "index": 3139,
+      "id": "01d6a74087b58a8828d8_right",
+      "start": 12000
+    },
+    {
+      "index": 4147,
+      "id": "679d3d8dae546435a605_right",
+      "start": 116000
+    },
+    {
+      "index": 3553,
+      "id": "6d1561a7e30f406504e2_right",
+      "start": 208000
+    },
+    {
+      "index": 747,
+      "id": "6b33ef9b60d99ba6c65f_right",
+      "start": 176000
+    },
+    {
+      "index": 1622,
+      "id": "919f8c94066570ab0fc3_left",
+      "start": 176000
+    },
+    {
+      "index": 5700,
+      "id": "f0dad75095f2c577f6ee_left",
+      "start": 204000
+    },
+    {
+      "index": 3491,
+      "id": "0c687b701a111a402d9b_right",
+      "start": 88000
+    },
+    {
+      "index": 1072,
+      "id": "746fc899568414555c1c_left",
+      "start": 156000
+    },
+    {
+      "index": 1858,
+      "id": "388cedd08426e391ab52_left",
+      "start": 236000
+    },
+    {
+      "index": 5270,
+      "id": "5f203e4ac76e73661e40_left",
+      "start": 204000
+    },
+    {
+      "index": 6463,
+      "id": "fbbc8a5c38702818b872_right",
+      "start": 236000
+    },
+    {
+      "index": 5303,
+      "id": "25b70f1613a32f64cbe9_right",
+      "start": 164000
+    },
+    {
+      "index": 4668,
+      "id": "8fec4e1e8a0135235e22_left",
+      "start": 104000
+    },
+    {
+      "index": 4967,
+      "id": "de9fb295e5b0d32152ff_right",
+      "start": 136000
+    },
+    {
+      "index": 2311,
+      "id": "421d58e1746abff5e5d1_right",
+      "start": 152000
+    },
+    {
+      "index": 2804,
+      "id": "7322c6a25e8a97512219_left",
+      "start": 32000
+    },
+    {
+      "index": 3463,
+      "id": "e820cff2b0ccbf28c9ba_right",
+      "start": 224000
+    },
+    {
+      "index": 1794,
+      "id": "f2f902b7cc4506e815e4_left",
+      "start": 44000
+    },
+    {
+      "index": 4324,
+      "id": "22dac7c5a3fb2a1ce69b_left",
+      "start": 164000
+    },
+    {
+      "index": 4616,
+      "id": "d28caf0e02e27e26e10f_left",
+      "start": 20000
+    },
+    {
+      "index": 750,
+      "id": "b32008832d926b6e5111_left",
+      "start": 64000
+    },
+    {
+      "index": 2335,
+      "id": "d62ad6e86de3e741bb4d_right",
+      "start": 220000
+    },
+    {
+      "index": 3128,
+      "id": "0b8b545d90f982395960_left",
+      "start": 52000
+    },
+    {
+      "index": 5630,
+      "id": "aec543ac9e33d5cc1574_left",
+      "start": 36000
+    },
+    {
+      "index": 4502,
+      "id": "b1f384b8705274d2b8ef_left",
+      "start": 72000
+    },
+    {
+      "index": 2087,
+      "id": "3a2a80a2d3fb631c597e_right",
+      "start": 180000
+    },
+    {
+      "index": 1448,
+      "id": "e879efc70fb2accdb3bc_left",
+      "start": 60000
+    },
+    {
+      "index": 1857,
+      "id": "603b8a58e80d33f3b52f_right",
+      "start": 176000
+    },
+    {
+      "index": 3636,
+      "id": "1aec569e23cd78cc560c_left",
+      "start": 112000
+    },
+    {
+      "index": 3705,
+      "id": "8b3db2d2531e45fd580a_right",
+      "start": 164000
+    },
+    {
+      "index": 4283,
+      "id": "b55e950f326a5510b559_right",
+      "start": 40000
+    },
+    {
+      "index": 932,
+      "id": "dbb6a01cd9cad38dbba9_left",
+      "start": 24000
+    },
+    {
+      "index": 4807,
+      "id": "53f35944bf019ff5d9c7_right",
+      "start": 196000
+    },
+    {
+      "index": 1049,
+      "id": "6c6d507eee740d6fe0bc_right",
+      "start": 116000
+    },
+    {
+      "index": 1214,
+      "id": "1ee5aeba152d232d2eb7_left",
+      "start": 92000
+    },
+    {
+      "index": 4999,
+      "id": "d4ac225b3c2bff5a7684_right",
+      "start": 208000
+    },
+    {
+      "index": 5940,
+      "id": "3d076ced559d117de2bc_left",
+      "start": 108000
+    },
+    {
+      "index": 5299,
+      "id": "b5dc31e3992a9c329ec3_right",
+      "start": 220000
+    },
+    {
+      "index": 2032,
+      "id": "2cb4e9215303e8fbf605_left",
+      "start": 220000
+    },
+    {
+      "index": 1088,
+      "id": "52425bc4c0d114e68ab3_left",
+      "start": 168000
+    },
+    {
+      "index": 4484,
+      "id": "2f5ba4b46d50bb123f95_left",
+      "start": 144000
+    },
+    {
+      "index": 896,
+      "id": "f44a1157620544ca4e2e_left",
+      "start": 4000
+    },
+    {
+      "index": 2481,
+      "id": "23b13ee318d1b337950d_right",
+      "start": 212000
+    },
+    {
+      "index": 4061,
+      "id": "bab4e5bb66ba9460f3fd_right",
+      "start": 188000
+    },
+    {
+      "index": 1274,
+      "id": "9dec270f773aa4b62c5d_left",
+      "start": 64000
+    },
+    {
+      "index": 5444,
+      "id": "05817bed6350bceb52bd_left",
+      "start": 44000
+    },
+    {
+      "index": 656,
+      "id": "0086cd898a45f76b9b5a_left",
+      "start": 100000
+    },
+    {
+      "index": 5694,
+      "id": "c3dc36481109aa27ce0a_left",
+      "start": 204000
+    },
+    {
+      "index": 5852,
+      "id": "8fe364af00ec80411db4_left",
+      "start": 216000
+    },
+    {
+      "index": 5942,
+      "id": "77fa0b27a4261b630125_left",
+      "start": 68000
+    },
+    {
+      "index": 3910,
+      "id": "a0202a32bfced358ed4f_left",
+      "start": 128000
+    },
+    {
+      "index": 88,
+      "id": "756d081e79da42d3e4e6_left",
+      "start": 168000
+    },
+    {
+      "index": 5932,
+      "id": "69dffefe65d4a5ff6840_left",
+      "start": 112000
+    },
+    {
+      "index": 5828,
+      "id": "eea3e091183efbb7d910_left",
+      "start": 120000
+    },
+    {
+      "index": 1253,
+      "id": "75e4e95aefa6bdd4d8c9_right",
+      "start": 64000
+    },
+    {
+      "index": 6211,
+      "id": "cb2bc8558e4270341c1c_right",
+      "start": 112000
+    },
+    {
+      "index": 1861,
+      "id": "6bed703b149278008bfa_right",
+      "start": 120000
+    },
+    {
+      "index": 2908,
+      "id": "f1268cbe7a7c87972a10_left",
+      "start": 28000
+    },
+    {
+      "index": 5273,
+      "id": "98010753e0f6a1288940_right",
+      "start": 60000
+    },
+    {
+      "index": 6054,
+      "id": "449b9e5c1b3787faa120_left",
+      "start": 120000
+    },
+    {
+      "index": 2855,
+      "id": "789ebf73b447389428b3_right",
+      "start": 88000
+    },
+    {
+      "index": 2561,
+      "id": "00af7637e38c36f393d8_right",
+      "start": 216000
+    },
+    {
+      "index": 2639,
+      "id": "fffde1cb4c18551a6677_right",
+      "start": 16000
+    },
+    {
+      "index": 5066,
+      "id": "680553d085a0edc53662_left",
+      "start": 156000
+    },
+    {
+      "index": 2982,
+      "id": "2b810761d2b3f967aaf8_left",
+      "start": 116000
+    },
+    {
+      "index": 1821,
+      "id": "7ce73689bdfa0874bcde_right",
+      "start": 220000
+    },
+    {
+      "index": 6179,
+      "id": "71a8b83e659c4bcd6aa0_right",
+      "start": 180000
+    },
+    {
+      "index": 6107,
+      "id": "392ce3b511e4054054b3_right",
+      "start": 236000
+    },
+    {
+      "index": 3930,
+      "id": "3855f88c7a939d14c351_left",
+      "start": 4000
+    },
+    {
+      "index": 3789,
+      "id": "59fd7acb312143b6a661_right",
+      "start": 184000
+    },
+    {
+      "index": 2313,
+      "id": "ef4f92a6a74e3cd900ee_right",
+      "start": 224000
+    },
+    {
+      "index": 4062,
+      "id": "8aa78ea3df402398a4cf_left",
+      "start": 172000
+    },
+    {
+      "index": 3124,
+      "id": "c04ef9021eb615c47df4_left",
+      "start": 224000
+    },
+    {
+      "index": 2444,
+      "id": "eb57bc0f50320a427a90_left",
+      "start": 12000
+    },
+    {
+      "index": 6200,
+      "id": "0bb6d186a18774a6c591_left",
+      "start": 156000
+    },
+    {
+      "index": 753,
+      "id": "c4a5f7d14a4eeb967ad7_right",
+      "start": 232000
+    },
+    {
+      "index": 748,
+      "id": "c1c320baa32a60790a6b_left",
+      "start": 164000
+    },
+    {
+      "index": 3340,
+      "id": "dce752339324de0c660f_left",
+      "start": 20000
+    },
+    {
+      "index": 2461,
+      "id": "23b83e88c1fbe0e734c9_right",
+      "start": 28000
+    },
+    {
+      "index": 4918,
+      "id": "93e4b2f17bcdefaf2909_left",
+      "start": 204000
+    },
+    {
+      "index": 2364,
+      "id": "a6a407ab64746ce71626_left",
+      "start": 8000
+    },
+    {
+      "index": 1208,
+      "id": "7be472c47aea61cf1b9f_left",
+      "start": 192000
+    },
+    {
+      "index": 439,
+      "id": "3aa67564f41b25962c58_right",
+      "start": 68000
+    },
+    {
+      "index": 1899,
+      "id": "8c6aa4d76244eea5c00c_right",
+      "start": 80000
+    },
+    {
+      "index": 3471,
+      "id": "c25bb758ed7e5fcad96d_right",
+      "start": 132000
+    },
+    {
+      "index": 5815,
+      "id": "adaa01bdcb9dbb2c2811_right",
+      "start": 100000
+    },
+    {
+      "index": 5067,
+      "id": "680553d085a0edc53662_right",
+      "start": 236010
+    },
+    {
+      "index": 1564,
+      "id": "0b57a401c9daa5684720_left",
+      "start": 76000
+    },
+    {
+      "index": 4154,
+      "id": "33fc5b3326b4e81e0917_left",
+      "start": 92000
+    },
+    {
+      "index": 220,
+      "id": "768026580dcebb0cc9b9_left",
+      "start": 144000
+    },
+    {
+      "index": 6282,
+      "id": "aeebb9e9b76ffd6aa498_left",
+      "start": 4000
+    },
+    {
+      "index": 4735,
+      "id": "c8b72050dc6ba027e72a_right",
+      "start": 172000
+    },
+    {
+      "index": 4809,
+      "id": "0fa35eee081d494168c4_right",
+      "start": 176000
+    },
+    {
+      "index": 4304,
+      "id": "1afd7ae99dc8e15cf9db_left",
+      "start": 168000
+    },
+    {
+      "index": 5710,
+      "id": "a3be9c3d4200a5de273c_left",
+      "start": 156000
+    },
+    {
+      "index": 5415,
+      "id": "5fc41bbd0e1db5067aef_right",
+      "start": 192000
+    },
+    {
+      "index": 1479,
+      "id": "5dd895c40899ca376e51_right",
+      "start": 232000
+    },
+    {
+      "index": 2773,
+      "id": "d4d54a700674884d10bf_right",
+      "start": 4000
+    },
+    {
+      "index": 254,
+      "id": "a1db367156e985dbe992_left",
+      "start": 76000
+    },
+    {
+      "index": 5848,
+      "id": "d9b157be2323f99abc8d_left",
+      "start": 112000
+    },
+    {
+      "index": 1091,
+      "id": "84a253a14422a3283fa2_right",
+      "start": 28000
+    },
+    {
+      "index": 2337,
+      "id": "14003100f56c337d6111_right",
+      "start": 172000
+    },
+    {
+      "index": 1699,
+      "id": "65da037ceecab923449f_right",
+      "start": 76000
+    },
+    {
+      "index": 1443,
+      "id": "cd63422d4a42d9c04d62_right",
+      "start": 120000
+    },
+    {
+      "index": 5243,
+      "id": "77809a4beb027bd7ef14_right",
+      "start": 220000
+    },
+    {
+      "index": 5414,
+      "id": "5fc41bbd0e1db5067aef_left",
+      "start": 232000
+    },
+    {
+      "index": 2638,
+      "id": "fffde1cb4c18551a6677_left",
+      "start": 72000
+    },
+    {
+      "index": 2445,
+      "id": "eb57bc0f50320a427a90_right",
+      "start": 200000
+    },
+    {
+      "index": 6357,
+      "id": "874b9b184c0395054f67_right",
+      "start": 228000
+    },
+    {
+      "index": 612,
+      "id": "819469db5fa5269d833c_left",
+      "start": 152000
+    },
+    {
+      "index": 6370,
+      "id": "b3447421c5a37846202d_left",
+      "start": 220000
+    },
+    {
+      "index": 3354,
+      "id": "2853cb39cf92aa96104d_left",
+      "start": 180000
+    },
+    {
+      "index": 956,
+      "id": "762481d0d9e0b5c0086b_left",
+      "start": 76000
+    },
+    {
+      "index": 6471,
+      "id": "5ab40e5cb4125378a32f_right",
+      "start": 128000
+    },
+    {
+      "index": 2482,
+      "id": "eee0f4f8ecf50e5212bb_left",
+      "start": 132000
+    },
+    {
+      "index": 1784,
+      "id": "19c68c127299c1c27249_left",
+      "start": 112000
+    },
+    {
+      "index": 3765,
+      "id": "bafb9534003a83236e01_right",
+      "start": 112000
+    },
+    {
+      "index": 5520,
+      "id": "5086ae1f0fbbd93a8e95_left",
+      "start": 44000
+    },
+    {
+      "index": 2105,
+      "id": "087b57ca55111268e6a4_right",
+      "start": 196000
+    },
+    {
+      "index": 4952,
+      "id": "59981e5b6baf236e77cf_left",
+      "start": 228000
+    },
+    {
+      "index": 1880,
+      "id": "fc9e84fe562d25e8accb_left",
+      "start": 196000
+    },
+    {
+      "index": 5088,
+      "id": "d46d2234033793991b85_left",
+      "start": 188000
+    },
+    {
+      "index": 672,
+      "id": "658b2e001183dbd7bfb1_left",
+      "start": 156000
+    },
+    {
+      "index": 1451,
+      "id": "ffe966c72d8bac5869d2_right",
+      "start": 24000
+    },
+    {
+      "index": 6,
+      "id": "2aa74b7888e64596d334_left",
+      "start": 8000
+    },
+    {
+      "index": 4618,
+      "id": "e39d7208294fd30eccd2_left",
+      "start": 200000
+    },
+    {
+      "index": 1964,
+      "id": "6d4594e38d6d8c776c12_left",
+      "start": 76000
+    },
+    {
+      "index": 6465,
+      "id": "fed51b03f4472abdbf8a_right",
+      "start": 16000
+    },
+    {
+      "index": 3300,
+      "id": "a960ca1de41421b61c15_left",
+      "start": 108000
+    },
+    {
+      "index": 1796,
+      "id": "266523910998107ac2a4_left",
+      "start": 220000
+    },
+    {
+      "index": 2460,
+      "id": "23b83e88c1fbe0e734c9_left",
+      "start": 84000
+    },
+    {
+      "index": 6019,
+      "id": "f7114a560115a1e95c0b_right",
+      "start": 180000
+    },
+    {
+      "index": 7,
+      "id": "2aa74b7888e64596d334_right",
+      "start": 140000
+    },
+    {
+      "index": 5588,
+      "id": "b0b63c238c4acff148a4_left",
+      "start": 100000
+    },
+    {
+      "index": 1625,
+      "id": "60232d268d60426dd4d2_right",
+      "start": 80000
+    },
+    {
+      "index": 810,
+      "id": "510f6e2268fb7971a5bb_left",
+      "start": 236000
+    },
+    {
+      "index": 2806,
+      "id": "e443dee544f2df09132d_left",
+      "start": 128000
+    },
+    {
+      "index": 811,
+      "id": "510f6e2268fb7971a5bb_right",
+      "start": 224000
+    },
+    {
+      "index": 4009,
+      "id": "edbd819effc1158acd2d_right",
+      "start": 124000
+    },
+    {
+      "index": 2360,
+      "id": "5913b28304ab4f63f5e4_left",
+      "start": 100000
+    },
+    {
+      "index": 2035,
+      "id": "f8e3ee8ca3f8fd1c4f03_right",
+      "start": 104000
+    },
+    {
+      "index": 3341,
+      "id": "dce752339324de0c660f_right",
+      "start": 8000
+    },
+    {
+      "index": 3966,
+      "id": "ee42873b5149ef0730ee_left",
+      "start": 188000
+    },
+    {
+      "index": 6150,
+      "id": "4a699cc9c77a9a189224_left",
+      "start": 24000
+    },
+    {
+      "index": 3843,
+      "id": "253878c138f20f04661b_right",
+      "start": 136000
+    },
+    {
+      "index": 4817,
+      "id": "9a3f919699006c434939_right",
+      "start": 104000
+    },
+    {
+      "index": 831,
+      "id": "a4716400b2f3ab8f6a97_right",
+      "start": 16000
+    },
+    {
+      "index": 3064,
+      "id": "134e3bb9cc1712cab917_left",
+      "start": 80000
+    },
+    {
+      "index": 4601,
+      "id": "a7f1ce7c697f7a4d9914_right",
+      "start": 172000
+    },
+    {
+      "index": 1423,
+      "id": "0e0f9ec22cb20f466a17_right",
+      "start": 96000
+    },
+    {
+      "index": 830,
+      "id": "a4716400b2f3ab8f6a97_left",
+      "start": 140000
+    },
+    {
+      "index": 6482,
+      "id": "39524faa9a1aaffc9dc1_left",
+      "start": 64000
+    },
+    {
+      "index": 4689,
+      "id": "ecb79ffa86ebc03378ea_right",
+      "start": 104000
+    },
+    {
+      "index": 5986,
+      "id": "d4190a95a30810686447_left",
+      "start": 164000
+    },
+    {
+      "index": 4884,
+      "id": "a8c3faeee48460d3f9b5_left",
+      "start": 204000
+    },
+    {
+      "index": 3733,
+      "id": "715431a3653adafd2ebd_right",
+      "start": 208000
+    },
+    {
+      "index": 3100,
+      "id": "3298ae256f8efb38e9e4_left",
+      "start": 12000
+    },
+    {
+      "index": 1323,
+      "id": "4dbdc5d4bd0fe915bb63_right",
+      "start": 64000
+    },
+    {
+      "index": 1289,
+      "id": "fe9584e5cab9141fc45c_right",
+      "start": 80000
+    },
+    {
+      "index": 4002,
+      "id": "a4545ed1f79ed6c55550_left",
+      "start": 52000
+    },
+    {
+      "index": 6404,
+      "id": "4562b9c1f8bcc3d5c656_left",
+      "start": 100000
+    },
+    {
+      "index": 5189,
+      "id": "ea589738fb703c3d43ae_right",
+      "start": 40000
+    },
+    {
+      "index": 2961,
+      "id": "dbfc798d91776da7d542_right",
+      "start": 108000
+    },
+    {
+      "index": 1928,
+      "id": "a329cbb060d74f3dbf89_left",
+      "start": 148000
+    },
+    {
+      "index": 5354,
+      "id": "d457893735f001b0c715_left",
+      "start": 56000
+    },
+    {
+      "index": 3950,
+      "id": "5d13380af9a3ab8a4942_left",
+      "start": 184000
+    },
+    {
+      "index": 3801,
+      "id": "b429f963e71c0397b34f_right",
+      "start": 180000
+    },
+    {
+      "index": 5870,
+      "id": "7756e7e889907ae6f248_left",
+      "start": 20000
+    },
+    {
+      "index": 1186,
+      "id": "b8a23bfa427a62358cbf_left",
+      "start": 204000
+    },
+    {
+      "index": 4511,
+      "id": "4599fcda8f6071e703a5_right",
+      "start": 32000
+    },
+    {
+      "index": 6127,
+      "id": "ca1ea3e6cbbd2cecc048_right",
+      "start": 100000
+    },
+    {
+      "index": 4927,
+      "id": "25500d0c7ff134b92a9c_right",
+      "start": 176000
+    },
+    {
+      "index": 2129,
+      "id": "33aaafe56068fb7d4981_right",
+      "start": 120000
+    },
+    {
+      "index": 2244,
+      "id": "e6acc2b044063770342e_left",
+      "start": 224000
+    },
+    {
+      "index": 94,
+      "id": "47da656ee4556ca4fed7_left",
+      "start": 236000
+    },
+    {
+      "index": 3117,
+      "id": "f780a594b35cd79ac5a9_right",
+      "start": 64000
+    },
+    {
+      "index": 5515,
+      "id": "72621f5f3635b1b71546_right",
+      "start": 208000
+    },
+    {
+      "index": 5361,
+      "id": "e30c24fb27d91fa874d6_right",
+      "start": 32000
+    },
+    {
+      "index": 1261,
+      "id": "1b4c8f637046c5fcb146_right",
+      "start": 236000
+    },
+    {
+      "index": 4523,
+      "id": "dbd9f5b33b54c9679436_right",
+      "start": 188000
+    },
+    {
+      "index": 3511,
+      "id": "1ef23535c575966e1b00_right",
+      "start": 72000
+    },
+    {
+      "index": 4348,
+      "id": "7f0369d9dfc1b6ca4cba_left",
+      "start": 140000
+    },
+    {
+      "index": 6236,
+      "id": "e666196c87562be5d2e7_left",
+      "start": 60000
+    },
+    {
+      "index": 1580,
+      "id": "a344e440ec1224838b3c_left",
+      "start": 76000
+    },
+    {
+      "index": 3578,
+      "id": "f33c68f48abd2cc44ff3_left",
+      "start": 144000
+    },
+    {
+      "index": 1968,
+      "id": "32eedf7bc4342d7a103c_left",
+      "start": 60000
+    },
+    {
+      "index": 3259,
+      "id": "30954ad92af2354a1c00_right",
+      "start": 136000
+    },
+    {
+      "index": 5231,
+      "id": "37dfe36016fdc5cae309_right",
+      "start": 16000
+    },
+    {
+      "index": 4221,
+      "id": "871550474f3cee8d3af7_right",
+      "start": 172000
+    },
+    {
+      "index": 3192,
+      "id": "bff062d439c8fcf24b78_left",
+      "start": 84000
+    },
+    {
+      "index": 4209,
+      "id": "949b6ad95ffcf14cf6ca_right",
+      "start": 84000
+    },
+    {
+      "index": 2491,
+      "id": "940daedd31f3cbe1047b_right",
+      "start": 132000
+    },
+    {
+      "index": 1351,
+      "id": "c89209fedca70c081e6c_right",
+      "start": 140000
+    },
+    {
+      "index": 6253,
+      "id": "b7e5118c9b0d17859035_right",
+      "start": 132000
+    },
+    {
+      "index": 5211,
+      "id": "6cbeb82c00e0836ede2e_right",
+      "start": 32000
+    },
+    {
+      "index": 1725,
+      "id": "caa1f1eeb73eb3268565_right",
+      "start": 84000
+    },
+    {
+      "index": 5355,
+      "id": "d457893735f001b0c715_right",
+      "start": 196000
+    },
+    {
+      "index": 4349,
+      "id": "7f0369d9dfc1b6ca4cba_right",
+      "start": 12000
+    },
+    {
+      "index": 1929,
+      "id": "a329cbb060d74f3dbf89_right",
+      "start": 180000
+    },
+    {
+      "index": 1057,
+      "id": "95754b2dcc3f55888498_right",
+      "start": 4000
+    },
+    {
+      "index": 461,
+      "id": "f818f389945718a6c0b4_right",
+      "start": 84000
+    },
+    {
+      "index": 3595,
+      "id": "e43634ef47c961fb3ded_right",
+      "start": 76000
+    },
+    {
+      "index": 4003,
+      "id": "a4545ed1f79ed6c55550_right",
+      "start": 76000
+    },
+    {
+      "index": 95,
+      "id": "47da656ee4556ca4fed7_right",
+      "start": 88000
+    },
+    {
+      "index": 4458,
+      "id": "3e42303c107878f34665_left",
+      "start": 68000
+    },
+    {
+      "index": 2542,
+      "id": "e933c33b7979b2409c70_left",
+      "start": 144000
+    },
+    {
+      "index": 1709,
+      "id": "304e0acd873874555088_right",
+      "start": 152000
+    },
+    {
+      "index": 1364,
+      "id": "6a1f1323928d33f6724c_left",
+      "start": 128000
+    },
+    {
+      "index": 2002,
+      "id": "06440e1c6043aca43d4f_left",
+      "start": 208000
+    },
+    {
+      "index": 1673,
+      "id": "88930f02033c7cc36408_right",
+      "start": 172000
+    },
+    {
+      "index": 5503,
+      "id": "2c2c6c3a016884f01ddc_right",
+      "start": 230430
+    },
+    {
+      "index": 5375,
+      "id": "cf29230edf72604e90a0_right",
+      "start": 104000
+    },
+    {
+      "index": 1635,
+      "id": "ba55e0bacd0cc5cf4e07_right",
+      "start": 72000
+    },
+    {
+      "index": 2893,
+      "id": "2d243ec9f16697d577c1_right",
+      "start": 136000
+    },
+    {
+      "index": 3450,
+      "id": "02e3eaf99b4e8a5867e9_left",
+      "start": 28000
+    },
+    {
+      "index": 709,
+      "id": "6c34f2584f54d72b9763_right",
+      "start": 156000
+    },
+    {
+      "index": 2709,
+      "id": "45626163862bd50658d2_right",
+      "start": 152000
+    },
+    {
+      "index": 6307,
+      "id": "e5a0ee70401f23500abc_right",
+      "start": 228000
+    },
+    {
+      "index": 2344,
+      "id": "9ab25b1f8be3014503c8_left",
+      "start": 84000
+    },
+    {
+      "index": 2154,
+      "id": "5954320f144b2d890f10_left",
+      "start": 84000
+    },
+    {
+      "index": 1026,
+      "id": "79639a5cb2cccadf9a4c_left",
+      "start": 96000
+    },
+    {
+      "index": 3715,
+      "id": "bbb73511a32e003d9d60_right",
+      "start": 116000
+    },
+    {
+      "index": 670,
+      "id": "d17d188fd8cb63a336f3_left",
+      "start": 136000
+    },
+    {
+      "index": 634,
+      "id": "f1110f4a2f50f4e12a72_left",
+      "start": 24000
+    },
+    {
+      "index": 419,
+      "id": "51e754c970ea9c63ba11_right",
+      "start": 84000
+    },
+    {
+      "index": 6086,
+      "id": "2caa76893f94e4d70a3d_left",
+      "start": 8000
+    },
+    {
+      "index": 3746,
+      "id": "d6ed3789aac77f2a1156_left",
+      "start": 52000
+    },
+    {
+      "index": 2466,
+      "id": "d661114537b40f0e10fa_left",
+      "start": 132000
+    },
+    {
+      "index": 2019,
+      "id": "c7725e114d1269344b5e_right",
+      "start": 156000
+    },
+    {
+      "index": 5838,
+      "id": "25b066a1289098b267d3_left",
+      "start": 168000
+    },
+    {
+      "index": 5127,
+      "id": "b0f79bffc3a76a6d1937_right",
+      "start": 80000
+    },
+    {
+      "index": 4782,
+      "id": "9f86c11bd8544c409a18_left",
+      "start": 128000
+    },
+    {
+      "index": 4091,
+      "id": "2353d0a14b043ee3adb9_right",
+      "start": 120000
+    },
+    {
+      "index": 3688,
+      "id": "03c4d1117db96694fde6_left",
+      "start": 236000
+    },
+    {
+      "index": 4642,
+      "id": "930c62008d3771b8a189_left",
+      "start": 84000
+    },
+    {
+      "index": 4989,
+      "id": "a73a5158aefbaeec7c8c_right",
+      "start": 132000
+    },
+    {
+      "index": 2279,
+      "id": "87a109fb6c924bec7fef_right",
+      "start": 212000
+    },
+    {
+      "index": 3887,
+      "id": "63a02b85842d8e3b4a75_right",
+      "start": 212000
+    },
+    {
+      "index": 3427,
+      "id": "18b7badeb7edfcaa9429_right",
+      "start": 68000
+    },
+    {
+      "index": 4907,
+      "id": "5e0134ae89e532d95bc6_right",
+      "start": 220000
+    },
+    {
+      "index": 2579,
+      "id": "9dd0e13d9b9575647be1_right",
+      "start": 120000
+    },
+    {
+      "index": 5166,
+      "id": "beb92b2fc51a6a0a0551_left",
+      "start": 16000
+    },
+    {
+      "index": 2201,
+      "id": "d06be4a819fa6e573e78_right",
+      "start": 76000
+    },
+    {
+      "index": 973,
+      "id": "a9e52812ba3b13b41dfe_right",
+      "start": 236009
+    },
+    {
+      "index": 3516,
+      "id": "5ec8263bbe1f846caf2f_left",
+      "start": 52000
+    },
+    {
+      "index": 5040,
+      "id": "2b3d4c42a56c3270ee26_left",
+      "start": 60000
+    },
+    {
+      "index": 1836,
+      "id": "c9b9752e5adf1554f323_left",
+      "start": 28000
+    },
+    {
+      "index": 1743,
+      "id": "d1956eca366d815b9682_right",
+      "start": 64000
+    },
+    {
+      "index": 5216,
+      "id": "2ce82bbe85a5f2bf92b6_left",
+      "start": 140000
+    },
+    {
+      "index": 508,
+      "id": "cc1b65ebc20d34465121_left",
+      "start": 228000
+    },
+    {
+      "index": 3807,
+      "id": "26d2e0c3cfb5584f4921_right",
+      "start": 48000
+    },
+    {
+      "index": 5318,
+      "id": "4488f24fb5f6ac625323_left",
+      "start": 228000
+    },
+    {
+      "index": 993,
+      "id": "07339ff9ebba92df836f_right",
+      "start": 96000
+    },
+    {
+      "index": 2586,
+      "id": "c9f511f992553a5823c9_left",
+      "start": 64000
+    },
+    {
+      "index": 1775,
+      "id": "f1ef24f0e85d6cda3c13_right",
+      "start": 48000
+    },
+    {
+      "index": 5236,
+      "id": "fce0eb9e1b057f989360_left",
+      "start": 64000
+    },
+    {
+      "index": 4546,
+      "id": "59eaf6aa78a3a8d42d43_right",
+      "start": 84000
+    },
+    {
+      "index": 6243,
+      "id": "c9d4d216bf9eeda3c83d_right",
+      "start": 124000
+    },
+    {
+      "index": 2587,
+      "id": "c9f511f992553a5823c9_right",
+      "start": 168000
+    },
+    {
+      "index": 766,
+      "id": "7057d839dd0cf9be5a22_left",
+      "start": 36000
+    },
+    {
+      "index": 5883,
+      "id": "22743f7d16bd6ce6f049_right",
+      "start": 116000
+    },
+    {
+      "index": 1837,
+      "id": "c9b9752e5adf1554f323_right",
+      "start": 212000
+    },
+    {
+      "index": 3909,
+      "id": "c1a51787db6578d76154_right",
+      "start": 120000
+    },
+    {
+      "index": 4729,
+      "id": "3260e4c84a475cbc8c3a_right",
+      "start": 20000
+    },
+    {
+      "index": 836,
+      "id": "1b719f594bac28f6e402_left",
+      "start": 204000
+    },
+    {
+      "index": 5665,
+      "id": "69c5dbcc1335e8c95d0e_right",
+      "start": 168000
+    },
+    {
+      "index": 2251,
+      "id": "4a906bc11c380d9ae448_right",
+      "start": 100000
+    },
+    {
+      "index": 3846,
+      "id": "6965ef72173193cf87c4_left",
+      "start": 68000
+    },
+    {
+      "index": 1778,
+      "id": "5d00ebb2f75cbb6d6015_left",
+      "start": 40000
+    },
+    {
+      "index": 4903,
+      "id": "25e3e70fd4b08eca3b4f_right",
+      "start": 208000
+    },
+    {
+      "index": 1490,
+      "id": "79b6251027ee2da06401_left",
+      "start": 44000
+    },
+    {
+      "index": 4557,
+      "id": "88cc18d39de62813f8ea_left",
+      "start": 116000
+    },
+    {
+      "index": 1514,
+      "id": "75d1551b0707236bcb34_left",
+      "start": 120000
+    },
+    {
+      "index": 1202,
+      "id": "a43bedf55a585e1d2f49_left",
+      "start": 76000
+    },
+    {
+      "index": 1390,
+      "id": "ffe0e2eccb5e623c716f_left",
+      "start": 128000
+    },
+    {
+      "index": 2342,
+      "id": "36f76d811ac84a4475b1_left",
+      "start": 228000
+    },
+    {
+      "index": 5557,
+      "id": "1364d55daee04e44c730_right",
+      "start": 76000
+    },
+    {
+      "index": 3370,
+      "id": "c831e0bb3ccd54d15f32_left",
+      "start": 100000
+    },
+    {
+      "index": 4255,
+      "id": "71d35bf80ab9ca02d3ad_right",
+      "start": 236010
+    },
+    {
+      "index": 451,
+      "id": "6d4be53c52fe1c965b25_right",
+      "start": 196000
+    },
+    {
+      "index": 4266,
+      "id": "4ad21a962f8c14e0bbf8_left",
+      "start": 236000
+    },
+    {
+      "index": 3646,
+      "id": "65aca609966a7c38d6a4_left",
+      "start": 96000
+    },
+    {
+      "index": 2920,
+      "id": "12de0611b248ee77b4ca_left",
+      "start": 148000
+    },
+    {
+      "index": 4625,
+      "id": "3450704f0e85b8715d74_right",
+      "start": 48000
+    },
+    {
+      "index": 6272,
+      "id": "0fa1eaaf22e41ce87724_left",
+      "start": 208000
+    },
+    {
+      "index": 4561,
+      "id": "f25ca424973015542624_left",
+      "start": 184000
+    },
+    {
+      "index": 5263,
+      "id": "5c850b6087648a483ac1_right",
+      "start": 236000
+    },
+    {
+      "index": 3987,
+      "id": "76b70cd67bc6d794b165_right",
+      "start": 116000
+    },
+    {
+      "index": 3546,
+      "id": "5c76667d5295caa82bbb_left",
+      "start": 236000
+    },
+    {
+      "index": 1133,
+      "id": "566923b2ff5b560ea28f_right",
+      "start": 72000
+    },
+    {
+      "index": 6032,
+      "id": "0523684d3474e068795f_left",
+      "start": 28000
+    },
+    {
+      "index": 3908,
+      "id": "c1a51787db6578d76154_left",
+      "start": 216000
+    },
+    {
+      "index": 376,
+      "id": "5f8a4216fe5b1309ebcc_left",
+      "start": 12000
+    },
+    {
+      "index": 2160,
+      "id": "59e91685d8c4a41edb19_left",
+      "start": 92000
+    },
+    {
+      "index": 1894,
+      "id": "3b7a1f46d5f23268f6d2_left",
+      "start": 8000
+    },
+    {
+      "index": 4578,
+      "id": "33a09f852b188adbea18_right",
+      "start": 56000
+    },
+    {
+      "index": 1428,
+      "id": "f67a779258f725ad58de_left",
+      "start": 96000
+    },
+    {
+      "index": 5664,
+      "id": "69c5dbcc1335e8c95d0e_left",
+      "start": 44000
+    },
+    {
+      "index": 1773,
+      "id": "921a865b1470860d36be_right",
+      "start": 76000
+    },
+    {
+      "index": 2578,
+      "id": "9dd0e13d9b9575647be1_left",
+      "start": 96000
+    },
+    {
+      "index": 2796,
+      "id": "17c6aec13bcdff0a63eb_left",
+      "start": 116000
+    },
+    {
+      "index": 6066,
+      "id": "9b142587b3db18cee408_left",
+      "start": 156000
+    },
+    {
+      "index": 1391,
+      "id": "ffe0e2eccb5e623c716f_right",
+      "start": 144000
+    },
+    {
+      "index": 6439,
+      "id": "fba73a1c774844243d56_right",
+      "start": 168000
+    },
+    {
+      "index": 1772,
+      "id": "921a865b1470860d36be_left",
+      "start": 184000
+    },
+    {
+      "index": 3371,
+      "id": "c831e0bb3ccd54d15f32_right",
+      "start": 36000
+    },
+    {
+      "index": 4789,
+      "id": "70d41ed0276e1137818b_right",
+      "start": 184000
+    },
+    {
+      "index": 1099,
+      "id": "bdf92bf2945d38f2f257_right",
+      "start": 140000
+    },
+    {
+      "index": 4664,
+      "id": "209185508f144b98e1ca_left",
+      "start": 128000
+    },
+    {
+      "index": 799,
+      "id": "8e64c9ab6d480af09c9b_right",
+      "start": 80000
+    },
+    {
+      "index": 2125,
+      "id": "06413f1a0cd7436177af_right",
+      "start": 12000
+    },
+    {
+      "index": 2867,
+      "id": "f35930c45aa9e8327754_right",
+      "start": 220000
+    },
+    {
+      "index": 3241,
+      "id": "38c03186da641f4f7ef2_right",
+      "start": 128000
+    },
+    {
+      "index": 6345,
+      "id": "b26d91fc28aebfc844e3_right",
+      "start": 36000
+    },
+    {
+      "index": 798,
+      "id": "8e64c9ab6d480af09c9b_left",
+      "start": 200000
+    },
+    {
+      "index": 3547,
+      "id": "5c76667d5295caa82bbb_right",
+      "start": 48000
+    },
+    {
+      "index": 1328,
+      "id": "8a4f224a91e4766a2941_left",
+      "start": 56000
+    },
+    {
+      "index": 1873,
+      "id": "8c12105da6e9a53286cb_right",
+      "start": 144000
+    },
+    {
+      "index": 6092,
+      "id": "25509e9551f7aa58c677_left",
+      "start": 20000
+    },
+    {
+      "index": 2351,
+      "id": "5bb7fec3f0edac49ed73_right",
+      "start": 180000
+    },
+    {
+      "index": 5620,
+      "id": "7bad3ff4615e3699c8c3_left",
+      "start": 236000
+    },
+    {
+      "index": 2193,
+      "id": "4496a8106bba4a9e0347_right",
+      "start": 72000
+    },
+    {
+      "index": 5796,
+      "id": "ed382b163529e0f526e0_left",
+      "start": 32000
+    },
+    {
+      "index": 6438,
+      "id": "fba73a1c774844243d56_left",
+      "start": 200000
+    },
+    {
+      "index": 1180,
+      "id": "d62ec37c65e2d6c8257e_left",
+      "start": 184000
+    },
+    {
+      "index": 1641,
+      "id": "02d39c664cb033564962_right",
+      "start": 52000
+    },
+    {
+      "index": 6038,
+      "id": "d6c6076827dfb3b12c84_left",
+      "start": 220000
+    },
+    {
+      "index": 2976,
+      "id": "9b7ce82585df81f02ab2_left",
+      "start": 60000
+    },
+    {
+      "index": 2497,
+      "id": "b73d81f8bf0ce48a6d5f_right",
+      "start": 12000
+    },
+    {
+      "index": 3312,
+      "id": "f55bb66e081252209f84_left",
+      "start": 140000
+    },
+    {
+      "index": 1956,
+      "id": "672bf4d3373b5c519d6e_left",
+      "start": 48000
+    },
+    {
+      "index": 5670,
+      "id": "b70c7697a500328db3d6_left",
+      "start": 224000
+    },
+    {
+      "index": 5057,
+      "id": "fcf08e7b57bab308267e_right",
+      "start": 4000
+    },
+    {
+      "index": 2898,
+      "id": "e7e22e00c57aed8101b9_left",
+      "start": 96000
+    },
+    {
+      "index": 5621,
+      "id": "7bad3ff4615e3699c8c3_right",
+      "start": 120000
+    },
+    {
+      "index": 4065,
+      "id": "7ca5e8e9e65e9e75e96a_right",
+      "start": 112000
+    },
+    {
+      "index": 3205,
+      "id": "3893e32346f33d150947_right",
+      "start": 56000
+    },
+    {
+      "index": 6248,
+      "id": "0adcf6bb843a59734d21_left",
+      "start": 160000
+    },
+    {
+      "index": 2775,
+      "id": "4cf0288a21e101d636f4_right",
+      "start": 64000
+    },
+    {
+      "index": 5590,
+      "id": "a621823c1a0c6189a8a1_left",
+      "start": 224000
+    },
+    {
+      "index": 5023,
+      "id": "d5c0a2caf4903d4f1018_right",
+      "start": 64000
+    },
+    {
+      "index": 6218,
+      "id": "8e7bceed660ba6c8e570_left",
+      "start": 136000
+    },
+    {
+      "index": 1318,
+      "id": "de3b1cdcd39b6dd04a0b_left",
+      "start": 148000
+    },
+    {
+      "index": 1757,
+      "id": "f433b7d33eb7b3e10288_right",
+      "start": 184000
+    },
+    {
+      "index": 2463,
+      "id": "abc4833d92012f53dda7_right",
+      "start": 216000
+    },
+    {
+      "index": 4639,
+      "id": "318bb670e5f26d255d3a_right",
+      "start": 188000
+    },
+    {
+      "index": 2517,
+      "id": "ae02e5ac87d499b1ef9b_right",
+      "start": 224000
+    },
+    {
+      "index": 5438,
+      "id": "905bfbf12515cef38659_left",
+      "start": 64000
+    },
+    {
+      "index": 2366,
+      "id": "b547835905a7f09855fe_left",
+      "start": 228000
+    },
+    {
+      "index": 380,
+      "id": "6bc7de55452a47f31ec4_left",
+      "start": 224000
+    },
+    {
+      "index": 4554,
+      "id": "164636e3921747b67f99_right",
+      "start": 216000
+    },
+    {
+      "index": 6180,
+      "id": "97ddbe9a8868b753cf80_left",
+      "start": 36000
+    },
+    {
+      "index": 3504,
+      "id": "9be2a14ded00435af077_left",
+      "start": 80000
+    },
+    {
+      "index": 2148,
+      "id": "735c276342dde7981ece_left",
+      "start": 32000
+    },
+    {
+      "index": 6416,
+      "id": "3dd25f6ab79d720c6bc1_left",
+      "start": 184000
+    },
+    {
+      "index": 6284,
+      "id": "aee26fa77ae70f8597d3_left",
+      "start": 144000
+    },
+    {
+      "index": 868,
+      "id": "fa403917cdd9eafd09f5_left",
+      "start": 4000
+    },
+    {
+      "index": 4701,
+      "id": "aedd9a2ab41c910c7726_right",
+      "start": 44000
+    },
+    {
+      "index": 1269,
+      "id": "de49cf9c2708e30baa74_right",
+      "start": 160000
+    },
+    {
+      "index": 5945,
+      "id": "aac44f640aa2ca040f70_right",
+      "start": 152000
+    },
+    {
+      "index": 3767,
+      "id": "6d44ccf431871167b81c_right",
+      "start": 100000
+    },
+    {
+      "index": 6395,
+      "id": "b6df02dc2f27e53ebec9_right",
+      "start": 108000
+    },
+    {
+      "index": 5382,
+      "id": "96a936113251151e7bf0_left",
+      "start": 68000
+    },
+    {
+      "index": 1570,
+      "id": "8d6680c85171d7af8cb2_left",
+      "start": 168000
+    },
+    {
+      "index": 6181,
+      "id": "97ddbe9a8868b753cf80_right",
+      "start": 136000
+    },
+    {
+      "index": 2338,
+      "id": "f6b3e3a0cbdf64900d5f_left",
+      "start": 192000
+    },
+    {
+      "index": 6472,
+      "id": "811ac286018c6d9b73a4_left",
+      "start": 144000
+    },
+    {
+      "index": 2718,
+      "id": "0012a14ca642889019b0_left",
+      "start": 16000
+    },
+    {
+      "index": 2951,
+      "id": "36d69777b848c7218392_right",
+      "start": 108000
+    },
+    {
+      "index": 6417,
+      "id": "3dd25f6ab79d720c6bc1_right",
+      "start": 20000
+    },
+    {
+      "index": 3882,
+      "id": "85e2a035e40305bae20b_left",
+      "start": 172000
+    },
+    {
+      "index": 3883,
+      "id": "85e2a035e40305bae20b_right",
+      "start": 92000
+    },
+    {
+      "index": 1077,
+      "id": "befc79867260d3cd5b47_right",
+      "start": 140000
+    },
+    {
+      "index": 2036,
+      "id": "a9a70a2cbd986e605cee_left",
+      "start": 60000
+    },
+    {
+      "index": 3494,
+      "id": "acd38b08cd7eb1d5267f_left",
+      "start": 84000
+    },
+    {
+      "index": 440,
+      "id": "175ee457eabeab85d803_left",
+      "start": 172000
+    },
+    {
+      "index": 4151,
+      "id": "848d38c32b23c56646c1_right",
+      "start": 56000
+    },
+    {
+      "index": 5013,
+      "id": "e18197078a34ed83fa9e_right",
+      "start": 120000
+    },
+    {
+      "index": 2174,
+      "id": "a3bfee1f51e4d9ae9529_left",
+      "start": 148000
+    },
+    {
+      "index": 2719,
+      "id": "0012a14ca642889019b0_right",
+      "start": 228000
+    },
+    {
+      "index": 2107,
+      "id": "f92b6648f1440d831f18_right",
+      "start": 88000
+    },
+    {
+      "index": 288,
+      "id": "bee2280311e944fe0c4f_left",
+      "start": 108000
+    },
+    {
+      "index": 4488,
+      "id": "6e411bb4447dde290c85_left",
+      "start": 224000
+    },
+    {
+      "index": 6333,
+      "id": "0960699a0851ac7a3822_right",
+      "start": 164000
+    },
+    {
+      "index": 3998,
+      "id": "ef2808759f5fc748a850_left",
+      "start": 152000
+    },
+    {
+      "index": 944,
+      "id": "3c0ec10855f1b5b178f6_left",
+      "start": 44000
+    },
+    {
+      "index": 2485,
+      "id": "d6fa6476ef7f3ca18cb4_right",
+      "start": 4000
+    },
+    {
+      "index": 755,
+      "id": "d516646137b474d42953_right",
+      "start": 24000
+    },
+    {
+      "index": 3794,
+      "id": "5239525dc3d8972ded1e_left",
+      "start": 108000
+    },
+    {
+      "index": 2940,
+      "id": "52aec39348c868f8865e_left",
+      "start": 120000
+    },
+    {
+      "index": 2532,
+      "id": "7b907cb8ecca50cf09c2_left",
+      "start": 60000
+    },
+    {
+      "index": 3977,
+      "id": "3c5415e3d1b93e5269f0_right",
+      "start": 184000
+    },
+    {
+      "index": 1093,
+      "id": "77c612fe11580f7d35b9_right",
+      "start": 100000
+    },
+    {
+      "index": 1508,
+      "id": "9016a8eee1890857508a_left",
+      "start": 64000
+    },
+    {
+      "index": 859,
+      "id": "b11df8f20cef2daf3c11_right",
+      "start": 16000
+    },
+    {
+      "index": 2013,
+      "id": "a17ec911d5ceecda3682_right",
+      "start": 128000
+    },
+    {
+      "index": 5245,
+      "id": "db605c6e9649c1d0b6c1_right",
+      "start": 100000
+    },
+    {
+      "index": 3357,
+      "id": "b609451e1690c3863ebb_right",
+      "start": 228000
+    },
+    {
+      "index": 1254,
+      "id": "2ace44254c27d53d0a10_left",
+      "start": 20000
+    },
+    {
+      "index": 1023,
+      "id": "32734ae99f44badbd6b9_right",
+      "start": 108000
+    },
+    {
+      "index": 6057,
+      "id": "58f6d4dffe8255d81f4c_right",
+      "start": 12000
+    },
+    {
+      "index": 3766,
+      "id": "6d44ccf431871167b81c_left",
+      "start": 92000
+    },
+    {
+      "index": 858,
+      "id": "b11df8f20cef2daf3c11_left",
+      "start": 12000
+    },
+    {
+      "index": 4532,
+      "id": "610fdbc0ae3c3dee1e29_left",
+      "start": 168000
+    },
+    {
+      "index": 2965,
+      "id": "22a60c111f6d5076a76e_right",
+      "start": 36000
+    },
+    {
+      "index": 539,
+      "id": "4433265bef1b2988b3c1_right",
+      "start": 104000
+    },
+    {
+      "index": 2215,
+      "id": "55e2dca417bf5a8ddd9b_right",
+      "start": 204000
+    },
+    {
+      "index": 1741,
+      "id": "4434710694cb4451a318_right",
+      "start": 116000
+    },
+    {
+      "index": 4945,
+      "id": "cfa3d43c3e58b91ca63c_right",
+      "start": 44000
+    },
+    {
+      "index": 1736,
+      "id": "e98d4b02964ba2995169_left",
+      "start": 104000
+    },
+    {
+      "index": 6467,
+      "id": "bb1f8ea20fecd95c0b85_right",
+      "start": 144000
+    },
+    {
+      "index": 1737,
+      "id": "e98d4b02964ba2995169_right",
+      "start": 24000
+    },
+    {
+      "index": 5712,
+      "id": "d3322a1f99833b827345_left",
+      "start": 56000
+    },
+    {
+      "index": 1319,
+      "id": "de3b1cdcd39b6dd04a0b_right",
+      "start": 20000
+    },
+    {
+      "index": 3940,
+      "id": "a02ca5cc4512597f5082_left",
+      "start": 112000
+    },
+    {
+      "index": 3060,
+      "id": "27128764da72a24f8988_left",
+      "start": 148000
+    },
+    {
+      "index": 530,
+      "id": "33d8c057a7dd5b97e76e_left",
+      "start": 64000
+    },
+    {
+      "index": 3231,
+      "id": "19de1f6daa713554b97c_right",
+      "start": 84000
+    },
+    {
+      "index": 4382,
+      "id": "8af23ce8b9b34b023384_left",
+      "start": 56000
+    },
+    {
+      "index": 901,
+      "id": "845e668284bb87388743_right",
+      "start": 168000
+    },
+    {
+      "index": 2263,
+      "id": "a03fa98487864b1b3c61_right",
+      "start": 104000
+    },
+    {
+      "index": 4860,
+      "id": "1d8613f2f64ee039921b_left",
+      "start": 112000
+    },
+    {
+      "index": 5738,
+      "id": "122af6577d98de0c9a5e_left",
+      "start": 104000
+    },
+    {
+      "index": 1117,
+      "id": "5b09d2e9f535ee830eb3_right",
+      "start": 168000
+    },
+    {
+      "index": 6303,
+      "id": "6e078f0ed7ac34480fa0_right",
+      "start": 60000
+    },
+    {
+      "index": 4298,
+      "id": "3058754c086df7282b48_left",
+      "start": 96000
+    },
+    {
+      "index": 5654,
+      "id": "6e64fdd0a70e706b220c_left",
+      "start": 148000
+    },
+    {
+      "index": 3941,
+      "id": "a02ca5cc4512597f5082_right",
+      "start": 88000
+    },
+    {
+      "index": 4444,
+      "id": "d71d38b0af10242b2482_left",
+      "start": 232000
+    },
+    {
+      "index": 4638,
+      "id": "318bb670e5f26d255d3a_left",
+      "start": 196000
+    },
+    {
+      "index": 2985,
+      "id": "4efa3d471f5fd3ba11dd_right",
+      "start": 52000
+    },
+    {
+      "index": 5984,
+      "id": "2b1a61a12a330dd07231_left",
+      "start": 128000
+    },
+    {
+      "index": 1666,
+      "id": "a057b4a89cb632c11ae2_left",
+      "start": 136000
+    },
+    {
+      "index": 4641,
+      "id": "e39d78304fb6c50795c1_right",
+      "start": 220000
+    },
+    {
+      "index": 3948,
+      "id": "a74740202eb0e78618a8_left",
+      "start": 200000
+    },
+    {
+      "index": 459,
+      "id": "ccac6c3a483a8b1c2a94_right",
+      "start": 112000
+    },
+    {
+      "index": 4549,
+      "id": "0ed3979dabbbb1bb1f5e_left",
+      "start": 220000
+    },
+    {
+      "index": 1287,
+      "id": "9ab931d4ce1f069b6dcc_right",
+      "start": 48000
+    },
+    {
+      "index": 416,
+      "id": "dd510802d06429aac360_left",
+      "start": 84000
+    },
+    {
+      "index": 3498,
+      "id": "5024372b73fc6396abb9_left",
+      "start": 36000
+    },
+    {
+      "index": 962,
+      "id": "4ed1efe691c18a98fd64_left",
+      "start": 52000
+    },
+    {
+      "index": 1632,
+      "id": "d96c69ac9bfe7810b9d1_left",
+      "start": 168000
+    },
+    {
+      "index": 4703,
+      "id": "51f452a140351e7d28a1_right",
+      "start": 212000
+    },
+    {
+      "index": 1977,
+      "id": "5f95e3315a686394feef_right",
+      "start": 144000
+    },
+    {
+      "index": 4975,
+      "id": "ec76eeb9e4d562dfde0a_right",
+      "start": 236000
+    },
+    {
+      "index": 1642,
+      "id": "b4dae7579c993dfb786d_left",
+      "start": 28000
+    },
+    {
+      "index": 6058,
+      "id": "f031ba1fd8d01161472c_left",
+      "start": 32000
+    },
+    {
+      "index": 4153,
+      "id": "44bc84835484362d2fb4_right",
+      "start": 180000
+    },
+    {
+      "index": 499,
+      "id": "de389147308c2332b295_right",
+      "start": 96000
+    },
+    {
+      "index": 5548,
+      "id": "129cb1a631bc83bccc31_left",
+      "start": 12000
+    },
+    {
+      "index": 5565,
+      "id": "cf5ce96f7ab2669de6a3_right",
+      "start": 192000
+    },
+    {
+      "index": 6084,
+      "id": "8263082462f2ace46aa7_left",
+      "start": 216000
+    },
+    {
+      "index": 4228,
+      "id": "cb662c18ac21fd672135_left",
+      "start": 148000
+    },
+    {
+      "index": 1118,
+      "id": "88fd2489acb80de02342_left",
+      "start": 96000
+    },
+    {
+      "index": 5599,
+      "id": "0f67c98c4ef42bb705d5_right",
+      "start": 80000
+    },
+    {
+      "index": 758,
+      "id": "ae72dd4b330d831bddf7_left",
+      "start": 136000
+    },
+    {
+      "index": 2567,
+      "id": "6a08f86608ec41c25803_right",
+      "start": 184000
+    },
+    {
+      "index": 1904,
+      "id": "25a20869f4e557df8c41_left",
+      "start": 216000
+    },
+    {
+      "index": 2739,
+      "id": "29b21299a3f487eef22d_right",
+      "start": 28000
+    },
+    {
+      "index": 1936,
+      "id": "1499a05cedee957f34ac_left",
+      "start": 24000
+    },
+    {
+      "index": 4100,
+      "id": "3309de6be7016d8cce79_left",
+      "start": 144000
+    },
+    {
+      "index": 5637,
+      "id": "fa62d7b82656a44ce467_right",
+      "start": 92000
+    },
+    {
+      "index": 5985,
+      "id": "2b1a61a12a330dd07231_right",
+      "start": 88000
+    },
+    {
+      "index": 4288,
+      "id": "c89637eae23a94523883_left",
+      "start": 184000
+    },
+    {
+      "index": 3499,
+      "id": "5024372b73fc6396abb9_right",
+      "start": 52000
+    },
+    {
+      "index": 3920,
+      "id": "79c120b25bdc4a2e09a8_left",
+      "start": 88000
+    },
+    {
+      "index": 1824,
+      "id": "91e5aea184c8a3df166f_left",
+      "start": 32000
+    },
+    {
+      "index": 5449,
+      "id": "627262ee48f83238939a_right",
+      "start": 200000
+    },
+    {
+      "index": 6125,
+      "id": "0e0dae87690564dbd25b_right",
+      "start": 168000
+    },
+    {
+      "index": 3209,
+      "id": "24029cd21675219c8945_right",
+      "start": 104000
+    },
+    {
+      "index": 4686,
+      "id": "51cb8362301349dea26c_left",
+      "start": 100000
+    },
+    {
+      "index": 5155,
+      "id": "9a61daedbb026e171917_right",
+      "start": 164000
+    },
+    {
+      "index": 2859,
+      "id": "937130d7b88654ec9584_right",
+      "start": 8000
+    },
+    {
+      "index": 3509,
+      "id": "e02a3d5b4e52d0f84e78_right",
+      "start": 148000
+    },
+    {
+      "index": 1715,
+      "id": "b7535e0b392760fafb01_right",
+      "start": 224000
+    },
+    {
+      "index": 5187,
+      "id": "2c7e741e7883a945e778_right",
+      "start": 80000
+    },
+    {
+      "index": 4599,
+      "id": "75a8ec7874004d8d5a09_right",
+      "start": 176000
+    },
+    {
+      "index": 1573,
+      "id": "eaff1458eddb926f0217_right",
+      "start": 108000
+    },
+    {
+      "index": 6085,
+      "id": "8263082462f2ace46aa7_right",
+      "start": 84000
+    },
+    {
+      "index": 2040,
+      "id": "e8bbb025c1ff8f8fee33_left",
+      "start": 160000
+    },
+    {
+      "index": 5099,
+      "id": "4d88c7e94076e2a034ae_right",
+      "start": 28000
+    },
+    {
+      "index": 4000,
+      "id": "8a628d9a265d0600e199_left",
+      "start": 196000
+    },
+    {
+      "index": 4565,
+      "id": "9a852851099b73daf885_left",
+      "start": 44000
+    },
+    {
+      "index": 3360,
+      "id": "6aa2499d89e9595a695f_left",
+      "start": 80000
+    },
+    {
+      "index": 1967,
+      "id": "cd6e87f8d78160109728_right",
+      "start": 168000
+    },
+    {
+      "index": 4152,
+      "id": "44bc84835484362d2fb4_left",
+      "start": 8000
+    },
+    {
+      "index": 902,
+      "id": "e39bc0f9737f97c84520_left",
+      "start": 176000
+    },
+    {
+      "index": 6360,
+      "id": "dfce5725eba3f7fb4ece_left",
+      "start": 120000
+    },
+    {
+      "index": 5869,
+      "id": "315f14b24c96be0279a7_right",
+      "start": 16000
+    },
+    {
+      "index": 6265,
+      "id": "fd44ab9388c185bc7645_right",
+      "start": 48000
+    },
+    {
+      "index": 3007,
+      "id": "a5f5c7ad4e5b70a1ba19_right",
+      "start": 24000
+    },
+    {
+      "index": 1377,
+      "id": "6d3a2944ab659dd36eb1_right",
+      "start": 72000
+    },
+    {
+      "index": 4446,
+      "id": "612d65eb8214fe9220ad_left",
+      "start": 4000
+    },
+    {
+      "index": 1163,
+      "id": "14e4fac0b9b78a74017c_right",
+      "start": 208000
+    },
+    {
+      "index": 2319,
+      "id": "dbdc124361a7f87056d9_right",
+      "start": 84000
+    },
+    {
+      "index": 4075,
+      "id": "4cd07e73daac1640172e_right",
+      "start": 236000
+    },
+    {
+      "index": 3921,
+      "id": "79c120b25bdc4a2e09a8_right",
+      "start": 136000
+    },
+    {
+      "index": 5049,
+      "id": "6dabc1dd412cc5e0ccc4_right",
+      "start": 136000
+    },
+    {
+      "index": 5947,
+      "id": "f52332bc9686ff3518e4_right",
+      "start": 216000
+    },
+    {
+      "index": 5228,
+      "id": "9960c05b1310af6b9a1c_left",
+      "start": 92000
+    },
+    {
+      "index": 2276,
+      "id": "1ca4fc574962885a4459_left",
+      "start": 92000
+    },
+    {
+      "index": 4815,
+      "id": "d6c5fa7d1c512eb11797_right",
+      "start": 164000
+    },
+    {
+      "index": 1531,
+      "id": "1ba051b87227ff130b03_right",
+      "start": 172000
+    },
+    {
+      "index": 5112,
+      "id": "6a4251c8d6d901d5f61b_left",
+      "start": 80000
+    },
+    {
+      "index": 6225,
+      "id": "3728a68fa4b51aea0cb0_right",
+      "start": 120000
+    },
+    {
+      "index": 6374,
+      "id": "35bfc520ae2b8e3f2877_left",
+      "start": 20000
+    },
+    {
+      "index": 6481,
+      "id": "7383b73df3023ab8f712_right",
+      "start": 228000
+    },
+    {
+      "index": 6399,
+      "id": "6623ef7885728d8753fa_right",
+      "start": 208000
+    },
+    {
+      "index": 1788,
+      "id": "c635b2a0f379ddd11617_left",
+      "start": 16000
+    },
+    {
+      "index": 3576,
+      "id": "eccfa0612629f785243f_left",
+      "start": 156000
+    },
+    {
+      "index": 861,
+      "id": "e7c52e6f34accffef14b_right",
+      "start": 88000
+    },
+    {
+      "index": 3713,
+      "id": "7ea0e85408a03831d6f4_right",
+      "start": 172000
+    },
+    {
+      "index": 3943,
+      "id": "d7e9861cf7cd2510f073_right",
+      "start": 20000
+    },
+    {
+      "index": 5858,
+      "id": "1d83b3e4ac2d0285b1f3_left",
+      "start": 68000
+    },
+    {
+      "index": 4974,
+      "id": "ec76eeb9e4d562dfde0a_left",
+      "start": 236010
+    },
+    {
+      "index": 5527,
+      "id": "9dbd449c7aa06f03d97a_right",
+      "start": 196000
+    },
+    {
+      "index": 4180,
+      "id": "4dd97be2a2fb3bb2f913_left",
+      "start": 164000
+    },
+    {
+      "index": 2126,
+      "id": "9bbc32835ed49a477a38_left",
+      "start": 188000
+    },
+    {
+      "index": 1184,
+      "id": "c97a21bce14d667154a7_left",
+      "start": 180000
+    },
+    {
+      "index": 4780,
+      "id": "62292e23077e98d59ca8_left",
+      "start": 212000
+    },
+    {
+      "index": 2721,
+      "id": "70524d84f7b9ad62104a_right",
+      "start": 224000
+    },
+    {
+      "index": 1013,
+      "id": "e513b7ca20151718fbc3_right",
+      "start": 192000
+    },
+    {
+      "index": 1706,
+      "id": "41cc991c865b58b7690c_left",
+      "start": 120000
+    },
+    {
+      "index": 4246,
+      "id": "dc822b51a18fed2216ba_left",
+      "start": 236000
+    },
+    {
+      "index": 1078,
+      "id": "d42fbd7d5e4269bd94d5_left",
+      "start": 44000
+    },
+    {
+      "index": 2537,
+      "id": "80379123f63384a96e92_right",
+      "start": 60000
+    },
+    {
+      "index": 2185,
+      "id": "1b220cdf66ce4e02a9e9_right",
+      "start": 116000
+    },
+    {
+      "index": 195,
+      "id": "e3876c1f741ccfefdc51_right",
+      "start": 44000
+    },
+    {
+      "index": 293,
+      "id": "8b5754b78a33aa0f701c_right",
+      "start": 24000
+    },
+    {
+      "index": 337,
+      "id": "2c0e5f765080b42dc5f1_right",
+      "start": 60000
+    },
+    {
+      "index": 70,
+      "id": "f9ab1c5603bd216144ee_left",
+      "start": 224000
+    },
+    {
+      "index": 3,
+      "id": "fc2c7d4a12b7a107e39a_right",
+      "start": 160000
+    },
+    {
+      "index": 148,
+      "id": "2fe3c68c33cfc77d8df1_left",
+      "start": 96000
+    },
+    {
+      "index": 382,
+      "id": "1ab8ae5f88f77f32dbaf_left",
+      "start": 24000
+    },
+    {
+      "index": 295,
+      "id": "ca542f71ed4a3df4ee88_right",
+      "start": 44000
+    },
+    {
+      "index": 102,
+      "id": "28403fcc7a51039a4034_left",
+      "start": 136000
+    },
+    {
+      "index": 232,
+      "id": "fbfb0bff01ff3f53dfac_left",
+      "start": 108000
+    },
+    {
+      "index": 233,
+      "id": "fbfb0bff01ff3f53dfac_right",
+      "start": 224000
+    },
+    {
+      "index": 149,
+      "id": "2fe3c68c33cfc77d8df1_right",
+      "start": 100000
+    },
+    {
+      "index": 103,
+      "id": "28403fcc7a51039a4034_right",
+      "start": 188000
+    },
+    {
+      "index": 71,
+      "id": "f9ab1c5603bd216144ee_right",
+      "start": 236010
+    },
+    {
+      "index": 336,
+      "id": "2c0e5f765080b42dc5f1_left",
+      "start": 92000
+    },
+    {
+      "index": 194,
+      "id": "e3876c1f741ccfefdc51_left",
+      "start": 116000
+    },
+    {
+      "index": 223,
+      "id": "77fad92e9a2d691b6920_right",
+      "start": 168000
+    },
+    {
+      "index": 222,
+      "id": "77fad92e9a2d691b6920_left",
+      "start": 48000
+    },
+    {
+      "index": 383,
+      "id": "1ab8ae5f88f77f32dbaf_right",
+      "start": 180000
+    },
+    {
+      "index": 2,
+      "id": "fc2c7d4a12b7a107e39a_left",
+      "start": 84000
+    },
+    {
+      "index": 294,
+      "id": "ca542f71ed4a3df4ee88_left",
+      "start": 104000
+    },
+    {
+      "index": 292,
+      "id": "8b5754b78a33aa0f701c_left",
+      "start": 224000
+    },
+    {
+      "index": 5920,
+      "id": "bccf37dd8026864e78e2_left",
+      "start": 236000
+    },
+    {
+      "index": 5645,
+      "id": "bdc605de7f7ec3d9a6f8_right",
+      "start": 96000
+    },
+    {
+      "index": 622,
+      "id": "738fecaaf9ecfd7b563c_left",
+      "start": 124000
+    },
+    {
+      "index": 3308,
+      "id": "f18210d88a5ab4bf5e78_left",
+      "start": 12000
+    },
+    {
+      "index": 3924,
+      "id": "6f703f4285b953c712b4_left",
+      "start": 92000
+    },
+    {
+      "index": 3032,
+      "id": "5b99eeefdae113e2b3d2_left",
+      "start": 140000
+    },
+    {
+      "index": 5603,
+      "id": "f2e33b22f959eeb35da3_right",
+      "start": 76000
+    },
+    {
+      "index": 2057,
+      "id": "3184b9180f22fae17dc1_right",
+      "start": 176000
+    },
+    {
+      "index": 4419,
+      "id": "5b2152afc28c9b15a3b9_right",
+      "start": 176000
+    },
+    {
+      "index": 2863,
+      "id": "3f0d11ab09f5c1e2c20f_right",
+      "start": 56000
+    },
+    {
+      "index": 1233,
+      "id": "36eca16e8b9a038cf893_right",
+      "start": 48000
+    },
+    {
+      "index": 2895,
+      "id": "73037031431e908f01e1_right",
+      "start": 236000
+    },
+    {
+      "index": 1657,
+      "id": "6fdab154b4b6fd79cc23_right",
+      "start": 52000
+    },
+    {
+      "index": 3642,
+      "id": "0e395168cdc08888e455_left",
+      "start": 124000
+    },
+    {
+      "index": 2130,
+      "id": "74756eaf368c7454c649_left",
+      "start": 184000
+    },
+    {
+      "index": 3081,
+      "id": "54afa928ffe9989d8400_right",
+      "start": 172000
+    },
+    {
+      "index": 4983,
+      "id": "3e3096f7a4b320b184a3_right",
+      "start": 8000
+    },
+    {
+      "index": 4690,
+      "id": "189e4d46b54ab6dbd2d0_left",
+      "start": 172000
+    },
+    {
+      "index": 5744,
+      "id": "a6c27777db314d0268e9_left",
+      "start": 36000
+    },
+    {
+      "index": 2388,
+      "id": "49e5eab2fa5b54106259_left",
+      "start": 180000
+    },
+    {
+      "index": 3365,
+      "id": "191a36c53f350e1ca25f_right",
+      "start": 8000
+    },
+    {
+      "index": 5800,
+      "id": "637cb953a9d9b93f2ea1_left",
+      "start": 116000
+    },
+    {
+      "index": 5863,
+      "id": "f8acb928b4c45408d206_right",
+      "start": 144000
+    },
+    {
+      "index": 5780,
+      "id": "b4e996abe72b3df7f0e3_left",
+      "start": 84000
+    },
+    {
+      "index": 5031,
+      "id": "b2318a5abe31c7bb6628_right",
+      "start": 200000
+    },
+    {
+      "index": 3946,
+      "id": "5b37347c29e1d5084606_left",
+      "start": 28000
+    },
+    {
+      "index": 4941,
+      "id": "004c678ac724c1392dc2_right",
+      "start": 112000
+    },
+    {
+      "index": 3904,
+      "id": "429efbc5143df5ab28ce_left",
+      "start": 168000
+    },
+    {
+      "index": 2188,
+      "id": "ebdf1f1af5e44a47505d_left",
+      "start": 236009
+    },
+    {
+      "index": 6255,
+      "id": "79909d9c4be891ba54ef_right",
+      "start": 140000
+    },
+    {
+      "index": 6435,
+      "id": "b05cb9f6be687e8059a0_right",
+      "start": 20000
+    },
+    {
+      "index": 2507,
+      "id": "5d59817780ad36544670_right",
+      "start": 64000
+    },
+    {
+      "index": 4573,
+      "id": "954deef65be756b45a84_left",
+      "start": 76000
+    },
+    {
+      "index": 2377,
+      "id": "9cb17e940a9deca33330_right",
+      "start": 40000
+    },
+    {
+      "index": 1104,
+      "id": "5107fef152e33a5c8c6c_left",
+      "start": 48000
+    },
+    {
+      "index": 260,
+      "id": "31bfdcb17e7df821f7f2_left",
+      "start": 112000
+    },
+    {
+      "index": 875,
+      "id": "11cf2f65da9776d1736f_right",
+      "start": 32000
+    },
+    {
+      "index": 6434,
+      "id": "b05cb9f6be687e8059a0_left",
+      "start": 208000
+    },
+    {
+      "index": 2894,
+      "id": "73037031431e908f01e1_left",
+      "start": 96000
+    },
+    {
+      "index": 4990,
+      "id": "82909c04eee66116a42a_left",
+      "start": 68000
+    },
+    {
+      "index": 6341,
+      "id": "c33f9ce6eb16c022cdd4_right",
+      "start": 152000
+    },
+    {
+      "index": 5718,
+      "id": "cb437cf3dba4365af613_left",
+      "start": 28000
+    },
+    {
+      "index": 2073,
+      "id": "52502893fc604ff7b4ca_right",
+      "start": 4000
+    },
+    {
+      "index": 1792,
+      "id": "c09251cfb5961972f91c_left",
+      "start": 52000
+    },
+    {
+      "index": 5103,
+      "id": "fd22c09dcd6f72af20f3_right",
+      "start": 148000
+    },
+    {
+      "index": 1143,
+      "id": "b8aca1ad3aab115c5735_right",
+      "start": 112000
+    },
+    {
+      "index": 4706,
+      "id": "74d6b13cc4b74a560800_left",
+      "start": 148000
+    },
+    {
+      "index": 5339,
+      "id": "76ba35066a96f5fa1dbb_right",
+      "start": 12000
+    },
+    {
+      "index": 3503,
+      "id": "c0074020e5d5723f929c_right",
+      "start": 16000
+    },
+    {
+      "index": 2600,
+      "id": "11f28d3814336fb01668_left",
+      "start": 104000
+    },
+    {
+      "index": 2021,
+      "id": "696d73e8dd7a8ecd5a28_right",
+      "start": 228000
+    },
+    {
+      "index": 5117,
+      "id": "69fed67d13e9b8c76bae_right",
+      "start": 124000
+    },
+    {
+      "index": 487,
+      "id": "1ab00500fd1f37fd09f1_right",
+      "start": 124000
+    },
+    {
+      "index": 4899,
+      "id": "82a909ff6af74be7ec6c_right",
+      "start": 156000
+    },
+    {
+      "index": 2247,
+      "id": "fc1fdcad656bc43a4576_right",
+      "start": 236010
+    },
+    {
+      "index": 4093,
+      "id": "bd2098ff6b1a8f3c3791_right",
+      "start": 52000
+    },
+    {
+      "index": 3149,
+      "id": "6aa05250752fbf347266_right",
+      "start": 64000
+    },
+    {
+      "index": 5070,
+      "id": "2b29313a0ce89c432ace_left",
+      "start": 196000
+    },
+    {
+      "index": 420,
+      "id": "713ba76ab9963b59e13a_left",
+      "start": 4000
+    },
+    {
+      "index": 5102,
+      "id": "fd22c09dcd6f72af20f3_left",
+      "start": 88000
+    },
+    {
+      "index": 1339,
+      "id": "e8ae5ddd014e914541e0_right",
+      "start": 112000
+    },
+    {
+      "index": 1039,
+      "id": "ec313429740a1710a0ba_right",
+      "start": 48000
+    },
+    {
+      "index": 4291,
+      "id": "3f66ffe1f2e713ac48ba_right",
+      "start": 20000
+    },
+    {
+      "index": 4541,
+      "id": "a850e606218642cdb746_left",
+      "start": 4000
+    },
+    {
+      "index": 2056,
+      "id": "3184b9180f22fae17dc1_left",
+      "start": 68000
+    },
+    {
+      "index": 4031,
+      "id": "0b52e2a7c5859ad2d253_right",
+      "start": 20000
+    },
+    {
+      "index": 1637,
+      "id": "43c1a8ae4012ac9c460d_right",
+      "start": 4000
+    },
+    {
+      "index": 5338,
+      "id": "76ba35066a96f5fa1dbb_left",
+      "start": 44000
+    },
+    {
+      "index": 710,
+      "id": "63446960981a84e1e54a_left",
+      "start": 120000
+    },
+    {
+      "index": 4793,
+      "id": "ac97f6a85cb53aeefa7b_right",
+      "start": 96000
+    },
+    {
+      "index": 3537,
+      "id": "0641d9b21e62c462b6d3_right",
+      "start": 4000
+    },
+    {
+      "index": 446,
+      "id": "a9c9f0546f9bffb7410f_left",
+      "start": 136000
+    },
+    {
+      "index": 5129,
+      "id": "7a9adaea1c4679efa4d7_right",
+      "start": 192000
+    },
+    {
+      "index": 5660,
+      "id": "c50fb494a742447dfe43_left",
+      "start": 12000
+    },
+    {
+      "index": 4707,
+      "id": "74d6b13cc4b74a560800_right",
+      "start": 172000
+    },
+    {
+      "index": 5687,
+      "id": "15be4c32a269dc050581_right",
+      "start": 164000
+    },
+    {
+      "index": 1675,
+      "id": "c56ecd8d987e7f5a6890_right",
+      "start": 228000
+    },
+    {
+      "index": 5834,
+      "id": "0c8b81866fb4fcbffd66_left",
+      "start": 8000
+    },
+    {
+      "index": 5841,
+      "id": "ab1ca2b4d1b7645cd9f3_right",
+      "start": 212000
+    },
+    {
+      "index": 3260,
+      "id": "1f10ceaf97baa437223d_left",
+      "start": 132000
+    },
+    {
+      "index": 4542,
+      "id": "a850e606218642cdb746_right",
+      "start": 20000
+    },
+    {
+      "index": 3983,
+      "id": "9a6a912563bc92c049be_right",
+      "start": 232000
+    },
+    {
+      "index": 2545,
+      "id": "231ff270a1087a99bf16_right",
+      "start": 68000
+    },
+    {
+      "index": 5530,
+      "id": "e782b588b0eb74810901_left",
+      "start": 168000
+    },
+    {
+      "index": 6162,
+      "id": "3b4f60f086a5863b606b_left",
+      "start": 228000
+    },
+    {
+      "index": 4602,
+      "id": "742ad5efec2eda27d859_left",
+      "start": 232000
+    },
+    {
+      "index": 2246,
+      "id": "fc1fdcad656bc43a4576_left",
+      "start": 4000
+    },
+    {
+      "index": 4250,
+      "id": "7e7b1f2d301e6bb605da_left",
+      "start": 112000
+    },
+    {
+      "index": 3212,
+      "id": "ff472e3c5d251170f7b6_left",
+      "start": 234055
+    },
+    {
+      "index": 5965,
+      "id": "8d0e443a16e96684cd2c_right",
+      "start": 76000
+    },
+    {
+      "index": 3802,
+      "id": "b42dcfd6c7f79db019d8_left",
+      "start": 100000
+    },
+    {
+      "index": 1232,
+      "id": "36eca16e8b9a038cf893_left",
+      "start": 116000
+    },
+    {
+      "index": 3016,
+      "id": "62fc86bed8af7a3623b0_left",
+      "start": 32000
+    },
+    {
+      "index": 2646,
+      "id": "f77be56819cb2d8a6573_left",
+      "start": 24000
+    },
+    {
+      "index": 2668,
+      "id": "f69942cd63cef87ab0aa_left",
+      "start": 220000
+    },
+    {
+      "index": 2045,
+      "id": "ed1732f6048fd97db7df_right",
+      "start": 108000
+    },
+    {
+      "index": 2046,
+      "id": "03f89da407291552f47c_left",
+      "start": 84000
+    },
+    {
+      "index": 2340,
+      "id": "b1f3dae5856cfbae2df6_left",
+      "start": 24000
+    },
+    {
+      "index": 4869,
+      "id": "a814944442c6887921b5_right",
+      "start": 124000
+    },
+    {
+      "index": 2712,
+      "id": "9398187495999597fb3a_left",
+      "start": 104000
+    },
+    {
+      "index": 6165,
+      "id": "2f2d626ceac808687145_right",
+      "start": 128000
+    },
+    {
+      "index": 713,
+      "id": "017ef2a754ba0eefadff_right",
+      "start": 44000
+    },
+    {
+      "index": 386,
+      "id": "175462e9d247dcefac4a_left",
+      "start": 64000
+    },
+    {
+      "index": 4901,
+      "id": "56ad34f1e61bc16015cc_right",
+      "start": 20000
+    },
+    {
+      "index": 2115,
+      "id": "e3812fc16d499edae441_right",
+      "start": 208000
+    },
+    {
+      "index": 991,
+      "id": "ed181be72edfc0523564_right",
+      "start": 4000
+    },
+    {
+      "index": 2027,
+      "id": "8aab2bc15dc54920aa5b_right",
+      "start": 108000
+    },
+    {
+      "index": 1517,
+      "id": "24aa24117ab125f04418_right",
+      "start": 132000
+    },
+    {
+      "index": 6189,
+      "id": "2c1a2b898400bbc7b2e9_right",
+      "start": 52000
+    },
+    {
+      "index": 648,
+      "id": "dc7f8f8864ea6bd24ec7_left",
+      "start": 140000
+    },
+    {
+      "index": 2026,
+      "id": "8aab2bc15dc54920aa5b_left",
+      "start": 164000
+    },
+    {
+      "index": 2670,
+      "id": "2581248a086733cc4729_left",
+      "start": 132000
+    },
+    {
+      "index": 4555,
+      "id": "bf310d55da1d4e70a249_left",
+      "start": 140000
+    },
+    {
+      "index": 3151,
+      "id": "698efafbc4cae0ae6c4d_right",
+      "start": 220000
+    },
+    {
+      "index": 4560,
+      "id": "dfe520681fefe0f97098_left",
+      "start": 20000
+    },
+    {
+      "index": 5663,
+      "id": "b34c960617f1d63bd132_right",
+      "start": 188000
+    },
+    {
+      "index": 205,
+      "id": "f241059a897668859994_right",
+      "start": 124000
+    },
+    {
+      "index": 157,
+      "id": "031556c9cb24ec092eff_right",
+      "start": 172000
+    },
+    {
+      "index": 5803,
+      "id": "6679ed7acced66bb31f3_right",
+      "start": 64000
+    },
+    {
+      "index": 990,
+      "id": "ed181be72edfc0523564_left",
+      "start": 212000
+    },
+    {
+      "index": 2470,
+      "id": "b699c77f585ace259dc0_left",
+      "start": 172000
+    },
+    {
+      "index": 3898,
+      "id": "cb0db2ccd06191b16019_left",
+      "start": 20000
+    },
+    {
+      "index": 4186,
+      "id": "133a846341acac636cd7_left",
+      "start": 16000
+    },
+    {
+      "index": 3104,
+      "id": "596d430442ffb7df7e5b_left",
+      "start": 12000
+    },
+    {
+      "index": 302,
+      "id": "9c088c22fe54ee98ed97_left",
+      "start": 236010
+    },
+    {
+      "index": 3628,
+      "id": "4ef8a5d4cbd9116c772b_left",
+      "start": 96000
+    },
+    {
+      "index": 4162,
+      "id": "bf6f745c965e1a07aa60_left",
+      "start": 144000
+    },
+    {
+      "index": 2093,
+      "id": "9fffb01cb509d4f812d5_right",
+      "start": 128000
+    },
+    {
+      "index": 1488,
+      "id": "53c1c38db8ceb17be622_left",
+      "start": 236000
+    },
+    {
+      "index": 1924,
+      "id": "3800622c2fb5288501f2_left",
+      "start": 144000
+    },
+    {
+      "index": 1516,
+      "id": "24aa24117ab125f04418_left",
+      "start": 136000
+    },
+    {
+      "index": 1893,
+      "id": "1bcb05871f4b26ea4690_right",
+      "start": 208000
+    },
+    {
+      "index": 1771,
+      "id": "cb7855b6177b52be3e00_right",
+      "start": 76000
+    },
+    {
+      "index": 4315,
+      "id": "40367f14ce9382856c6d_right",
+      "start": 76000
+    },
+    {
+      "index": 144,
+      "id": "0bddaa06e3f1c91969b6_left",
+      "start": 192000
+    },
+    {
+      "index": 2626,
+      "id": "3929b6de6b83d094e977_left",
+      "start": 148000
+    },
+    {
+      "index": 1410,
+      "id": "17b22e647050ff3a8f3d_left",
+      "start": 88000
+    },
+    {
+      "index": 3282,
+      "id": "def6f132a7cacf553179_left",
+      "start": 152000
+    },
+    {
+      "index": 4353,
+      "id": "ab0bb4f1cbe7aceee4d6_right",
+      "start": 228000
+    },
+    {
+      "index": 2402,
+      "id": "2a0a33e926519321fcfb_left",
+      "start": 52000
+    },
+    {
+      "index": 4227,
+      "id": "0c32fd644b3b6f6aeef2_right",
+      "start": 92000
+    },
+    {
+      "index": 3538,
+      "id": "6a7e51e4810e78b93dc5_left",
+      "start": 72000
+    },
+    {
+      "index": 489,
+      "id": "c387b940f725208cc503_right",
+      "start": 156000
+    },
+    {
+      "index": 2006,
+      "id": "9a69575b908cd475eb25_left",
+      "start": 4000
+    },
+    {
+      "index": 2546,
+      "id": "da18ae4571c2b7aff6c4_left",
+      "start": 92000
+    },
+    {
+      "index": 6154,
+      "id": "56f0d1c5ba7fe11b546f_left",
+      "start": 108000
+    },
+    {
+      "index": 3899,
+      "id": "cb0db2ccd06191b16019_right",
+      "start": 40000
+    },
+    {
+      "index": 2992,
+      "id": "ea41583b84bcb6d00fb5_left",
+      "start": 52000
+    },
+    {
+      "index": 3605,
+      "id": "a80c562dcb4f994d4007_right",
+      "start": 96000
+    },
+    {
+      "index": 1411,
+      "id": "17b22e647050ff3a8f3d_right",
+      "start": 112000
+    },
+    {
+      "index": 4111,
+      "id": "d25cab21be45d62b920e_right",
+      "start": 144000
+    },
+    {
+      "index": 3214,
+      "id": "8f02b778a6d9c2cb166a_left",
+      "start": 92000
+    },
+    {
+      "index": 887,
+      "id": "3cb4cab619adc222485c_right",
+      "start": 64000
+    },
+    {
+      "index": 1639,
+      "id": "921ac05cf35273701fa6_right",
+      "start": 136000
+    },
+    {
+      "index": 6359,
+      "id": "0e3dd2f8a6875fb32843_right",
+      "start": 200000
+    },
+    {
+      "index": 4420,
+      "id": "cb4303d253e83acbc723_left",
+      "start": 208000
+    },
+    {
+      "index": 3662,
+      "id": "88a629e22b1db2a28adc_left",
+      "start": 196000
+    },
+    {
+      "index": 2689,
+      "id": "6903c1c6885d60ab0df4_right",
+      "start": 176000
+    },
+    {
+      "index": 5518,
+      "id": "f93fe752559461fac97b_left",
+      "start": 164000
+    },
+    {
+      "index": 639,
+      "id": "6222eae7a330f9072c7e_right",
+      "start": 172000
+    },
+    {
+      "index": 4647,
+      "id": "654f281df0b040710c91_right",
+      "start": 132000
+    },
+    {
+      "index": 2075,
+      "id": "c3a0a5c46cde1a629f1a_right",
+      "start": 132000
+    },
+    {
+      "index": 6031,
+      "id": "388b7521eaaa93758e25_right",
+      "start": 32000
+    },
+    {
+      "index": 4226,
+      "id": "0c32fd644b3b6f6aeef2_left",
+      "start": 160000
+    },
+    {
+      "index": 2509,
+      "id": "329218becb3ea833caaf_right",
+      "start": 228000
+    },
+    {
+      "index": 6119,
+      "id": "52248b832c571872f0a4_right",
+      "start": 232000
+    },
+    {
+      "index": 4889,
+      "id": "299b4fd51ba4eeeab8f5_right",
+      "start": 24000
+    },
+    {
+      "index": 685,
+      "id": "b4ec27d8eeb8eab27e19_right",
+      "start": 56000
+    },
+    {
+      "index": 2133,
+      "id": "816193cf09f6c7961af4_right",
+      "start": 116000
+    },
+    {
+      "index": 4032,
+      "id": "3470ebc3273e08c276df_left",
+      "start": 4000
+    },
+    {
+      "index": 4514,
+      "id": "7438b335999f0aa034b1_left",
+      "start": 32000
+    },
+    {
+      "index": 764,
+      "id": "d2a16e1f645152478bf8_left",
+      "start": 92000
+    },
+    {
+      "index": 3263,
+      "id": "3fd1f2dfe73abc42d8f3_right",
+      "start": 72000
+    },
+    {
+      "index": 5215,
+      "id": "4fda0d6e611bf08c94d6_right",
+      "start": 228000
+    },
+    {
+      "index": 2074,
+      "id": "c3a0a5c46cde1a629f1a_left",
+      "start": 80000
+    },
+    {
+      "index": 4947,
+      "id": "44053c690c2a974a3128_right",
+      "start": 212000
+    },
+    {
+      "index": 320,
+      "id": "f2933e74ea3f817471aa_left",
+      "start": 32000
+    },
+    {
+      "index": 1649,
+      "id": "a078979af31adc5f185a_right",
+      "start": 232240
+    },
+    {
+      "index": 1728,
+      "id": "6576cd2049ee74d11c72_left",
+      "start": 192000
+    },
+    {
+      "index": 5881,
+      "id": "0788265bb8788a9f01ab_right",
+      "start": 80000
+    },
+    {
+      "index": 6065,
+      "id": "042d1852e1195ff85ffb_right",
+      "start": 60000
+    },
+    {
+      "index": 3750,
+      "id": "9a73e5851e378c2476dd_left",
+      "start": 124000
+    },
+    {
+      "index": 2572,
+      "id": "ae1ec02e6af9ef624d12_left",
+      "start": 180000
+    },
+    {
+      "index": 5991,
+      "id": "d420fc7185ade15f6711_right",
+      "start": 8000
+    },
+    {
+      "index": 5887,
+      "id": "8e1dea79b7704386f28c_right",
+      "start": 164000
+    },
+    {
+      "index": 5605,
+      "id": "2c1adcdd376180eab1b5_right",
+      "start": 220000
+    },
+    {
+      "index": 2817,
+      "id": "1dabdd3cb7a3e44e10fb_right",
+      "start": 64000
+    },
+    {
+      "index": 2975,
+      "id": "73281d0f72afc6d33a2e_right",
+      "start": 224000
+    },
+    {
+      "index": 1191,
+      "id": "5ab9281737f102419bb1_right",
+      "start": 156000
+    },
+    {
+      "index": 3868,
+      "id": "c66943eb8e879cc3ed76_left",
+      "start": 32000
+    },
+    {
+      "index": 4110,
+      "id": "d25cab21be45d62b920e_left",
+      "start": 232000
+    },
+    {
+      "index": 3120,
+      "id": "b72289bdba8b6dd3719f_left",
+      "start": 40000
+    },
+    {
+      "index": 119,
+      "id": "2c129cc7f641b4743e93_right",
+      "start": 196000
+    },
+    {
+      "index": 53,
+      "id": "2ea43906075231e78471_right",
+      "start": 32000
+    },
+    {
+      "index": 134,
+      "id": "8954f7e0cacd53762c35_left",
+      "start": 96000
+    },
+    {
+      "index": 267,
+      "id": "e5108cef45543d12d5a8_right",
+      "start": 64000
+    },
+    {
+      "index": 138,
+      "id": "3004d8c1abf9290b4e34_left",
+      "start": 136000
+    },
+    {
+      "index": 18,
+      "id": "62609bf6f064d49e6441_left",
+      "start": 48000
+    },
+    {
+      "index": 388,
+      "id": "be97196e855485c8492a_left",
+      "start": 128000
+    },
+    {
+      "index": 158,
+      "id": "2a2dddc71707a987de5f_left",
+      "start": 184000
+    },
+    {
+      "index": 80,
+      "id": "8f2800eba0a57a4ae77d_left",
+      "start": 180000
+    },
+    {
+      "index": 305,
+      "id": "00d4a21306f6210cde89_right",
+      "start": 236000
+    },
+    {
+      "index": 118,
+      "id": "2c129cc7f641b4743e93_left",
+      "start": 60000
+    },
+    {
+      "index": 353,
+      "id": "cc3d1f678e84a31d1255_right",
+      "start": 124000
+    },
+    {
+      "index": 206,
+      "id": "175b14174f1b466c58e5_left",
+      "start": 76000
+    },
+    {
+      "index": 147,
+      "id": "f814ac620d36917d4cf9_right",
+      "start": 20000
+    },
+    {
+      "index": 159,
+      "id": "2a2dddc71707a987de5f_right",
+      "start": 80000
+    },
+    {
+      "index": 324,
+      "id": "08b306109784804f3ac5_left",
+      "start": 172000
+    },
+    {
+      "index": 146,
+      "id": "f814ac620d36917d4cf9_left",
+      "start": 184000
+    },
+    {
+      "index": 325,
+      "id": "08b306109784804f3ac5_right",
+      "start": 36000
+    },
+    {
+      "index": 266,
+      "id": "e5108cef45543d12d5a8_left",
+      "start": 28000
+    },
+    {
+      "index": 304,
+      "id": "00d4a21306f6210cde89_left",
+      "start": 188000
+    },
+    {
+      "index": 19,
+      "id": "62609bf6f064d49e6441_right",
+      "start": 96000
+    },
+    {
+      "index": 52,
+      "id": "2ea43906075231e78471_left",
+      "start": 200000
+    },
+    {
+      "index": 135,
+      "id": "8954f7e0cacd53762c35_right",
+      "start": 32000
+    },
+    {
+      "index": 139,
+      "id": "3004d8c1abf9290b4e34_right",
+      "start": 112000
+    },
+    {
+      "index": 352,
+      "id": "cc3d1f678e84a31d1255_left",
+      "start": 20000
+    },
+    {
+      "index": 81,
+      "id": "8f2800eba0a57a4ae77d_right",
+      "start": 224000
+    },
+    {
+      "index": 207,
+      "id": "175b14174f1b466c58e5_right",
+      "start": 128000
+    },
+    {
+      "index": 389,
+      "id": "be97196e855485c8492a_right",
+      "start": 172000
+    },
+    {
+      "index": 140,
+      "id": "ad3ca0db6353faef5aa6_left",
+      "start": 36000
+    },
+    {
+      "index": 57,
+      "id": "c15f8cc2dbfeda84328a_right",
+      "start": 100000
+    },
+    {
+      "index": 309,
+      "id": "b1ea908a2ff9377c03a7_right",
+      "start": 116000
+    },
+    {
+      "index": 21,
+      "id": "b0be4dfc8f7fbb575b40_right",
+      "start": 216000
+    },
+    {
+      "index": 393,
+      "id": "04391e6cb16da2dbe5f3_right",
+      "start": 148000
+    },
+    {
+      "index": 269,
+      "id": "782b9c1172edce30371b_right",
+      "start": 196000
+    },
+    {
+      "index": 141,
+      "id": "ad3ca0db6353faef5aa6_right",
+      "start": 52000
+    },
+    {
+      "index": 123,
+      "id": "5aec39b6f8473f800a24_right",
+      "start": 88000
+    },
+    {
+      "index": 335,
+      "id": "92b711586c6f97f59634_right",
+      "start": 104000
+    },
+    {
+      "index": 160,
+      "id": "040caf7ff4a126bd2596_left",
+      "start": 224000
+    },
+    {
+      "index": 268,
+      "id": "782b9c1172edce30371b_left",
+      "start": 216000
+    },
+    {
+      "index": 208,
+      "id": "3657ca49e6da23c356c3_left",
+      "start": 184000
+    },
+    {
+      "index": 113,
+      "id": "eca980e9f97e7e95c6ce_right",
+      "start": 20000
+    },
+    {
+      "index": 122,
+      "id": "5aec39b6f8473f800a24_left",
+      "start": 84000
+    },
+    {
+      "index": 56,
+      "id": "c15f8cc2dbfeda84328a_left",
+      "start": 28000
+    },
+    {
+      "index": 338,
+      "id": "819703ca2abcee33d790_left",
+      "start": 40000
+    },
+    {
+      "index": 225,
+      "id": "cb09dd222f01256ad375_right",
+      "start": 32000
+    },
+    {
+      "index": 308,
+      "id": "b1ea908a2ff9377c03a7_left",
+      "start": 140000
+    },
+    {
+      "index": 161,
+      "id": "040caf7ff4a126bd2596_right",
+      "start": 100000
+    },
+    {
+      "index": 224,
+      "id": "cb09dd222f01256ad375_left",
+      "start": 232000
+    },
+    {
+      "index": 83,
+      "id": "ecc4ba4e1683f4c49672_right",
+      "start": 76000
+    },
+    {
+      "index": 20,
+      "id": "b0be4dfc8f7fbb575b40_left",
+      "start": 76000
+    },
+    {
+      "index": 392,
+      "id": "04391e6cb16da2dbe5f3_left",
+      "start": 192000
+    },
+    {
+      "index": 209,
+      "id": "3657ca49e6da23c356c3_right",
+      "start": 220000
+    },
+    {
+      "index": 82,
+      "id": "ecc4ba4e1683f4c49672_left",
+      "start": 60000
+    },
+    {
+      "index": 112,
+      "id": "eca980e9f97e7e95c6ce_left",
+      "start": 56000
+    },
+    {
+      "index": 334,
+      "id": "92b711586c6f97f59634_left",
+      "start": 48000
+    },
+    {
+      "index": 339,
+      "id": "819703ca2abcee33d790_right",
+      "start": 68000
+    },
+    {
+      "index": 715,
+      "id": "991ab6d74221d978c7f6_right",
+      "start": 172000
+    },
+    {
+      "index": 2699,
+      "id": "c9155a54fe72a0af282b_right",
+      "start": 72000
+    },
+    {
+      "index": 5971,
+      "id": "24d8f599c1c3636482bd_right",
+      "start": 172000
+    },
+    {
+      "index": 6275,
+      "id": "cd92e98915fa8f315629_right",
+      "start": 132000
+    },
+    {
+      "index": 3072,
+      "id": "e544dbed4c2001b269e5_left",
+      "start": 156000
+    },
+    {
+      "index": 2755,
+      "id": "26e8678de61f54273472_right",
+      "start": 68000
+    },
+    {
+      "index": 1101,
+      "id": "0db35ab1e6b1a41dff77_right",
+      "start": 208000
+    },
+    {
+      "index": 587,
+      "id": "4e8c00edd10e49572ad5_right",
+      "start": 24000
+    },
+    {
+      "index": 341,
+      "id": "41d2ca5aeb1cdfdc050d_right",
+      "start": 176000
+    },
+    {
+      "index": 1853,
+      "id": "c6a6ad46ab1638688b29_right",
+      "start": 76000
+    },
+    {
+      "index": 5926,
+      "id": "acee83736b25559458e0_left",
+      "start": 204000
+    },
+    {
+      "index": 4167,
+      "id": "f058a0da6688bb4a3aa9_right",
+      "start": 20000
+    },
+    {
+      "index": 6447,
+      "id": "5c5de046f110445e62a4_right",
+      "start": 64000
+    },
+    {
+      "index": 3988,
+      "id": "9c9048b557eb4c554a94_left",
+      "start": 228000
+    },
+    {
+      "index": 5146,
+      "id": "7b27592d9f4ad7b8ecb3_left",
+      "start": 184000
+    },
+    {
+      "index": 4084,
+      "id": "097c75a6bf1b61d3d166_left",
+      "start": 132000
+    },
+    {
+      "index": 5673,
+      "id": "649da36853145225dc7c_right",
+      "start": 204000
+    },
+    {
+      "index": 5042,
+      "id": "01bca60eb52c803f30bc_left",
+      "start": 208000
+    },
+    {
+      "index": 5899,
+      "id": "abc80772507f0399ae90_right",
+      "start": 32000
+    },
+    {
+      "index": 142,
+      "id": "da15700e891a2217a621_left",
+      "start": 40000
+    },
+    {
+      "index": 1839,
+      "id": "e3f49eadaee3a9ae70ac_right",
+      "start": 124000
+    },
+    {
+      "index": 5478,
+      "id": "6509c9ba424b842a0ebb_left",
+      "start": 128000
+    },
+    {
+      "index": 4892,
+      "id": "1241b6ba1e46c2ba38c2_left",
+      "start": 96000
+    },
+    {
+      "index": 3755,
+      "id": "0053f55ea30681a23d52_right",
+      "start": 60000
+    },
+    {
+      "index": 4434,
+      "id": "49d39f37bd9deac1a638_left",
+      "start": 176000
+    },
+    {
+      "index": 4098,
+      "id": "aca1f0a1008623213e34_left",
+      "start": 188000
+    },
+    {
+      "index": 6013,
+      "id": "ff2502eec2f941e6d2b2_right",
+      "start": 96000
+    },
+    {
+      "index": 4893,
+      "id": "1241b6ba1e46c2ba38c2_right",
+      "start": 224000
+    },
+    {
+      "index": 2922,
+      "id": "ff80164635cee462e474_left",
+      "start": 32000
+    },
+    {
+      "index": 2847,
+      "id": "7853e57d72691c7017f1_right",
+      "start": 60000
+    },
+    {
+      "index": 1065,
+      "id": "3a0fd679049cc0c0c7c8_right",
+      "start": 192000
+    },
+    {
+      "index": 5890,
+      "id": "270b5c046b2e9be80180_left",
+      "start": 144000
+    },
+    {
+      "index": 1664,
+      "id": "57cd403720aab2a0178c_left",
+      "start": 88000
+    },
+    {
+      "index": 517,
+      "id": "7c5734de23c7000f468b_right",
+      "start": 160000
+    },
+    {
+      "index": 2162,
+      "id": "c38366c887576dc00272_left",
+      "start": 132000
+    },
+    {
+      "index": 1687,
+      "id": "b6b6b8e7cbaa0b6b78af_right",
+      "start": 8000
+    },
+    {
+      "index": 550,
+      "id": "07987bf34ba0aeb3b19b_left",
+      "start": 80000
+    },
+    {
+      "index": 4667,
+      "id": "5ecee0acb96fa4012211_right",
+      "start": 208000
+    },
+    {
+      "index": 4085,
+      "id": "097c75a6bf1b61d3d166_right",
+      "start": 128000
+    },
+    {
+      "index": 3266,
+      "id": "4ef5a910315080e854ea_left",
+      "start": 20000
+    },
+    {
+      "index": 5898,
+      "id": "abc80772507f0399ae90_left",
+      "start": 8000
+    },
+    {
+      "index": 2978,
+      "id": "8da15454a61b96aa77cc_left",
+      "start": 36000
+    },
+    {
+      "index": 2499,
+      "id": "2b8c69ca837c46759760_right",
+      "start": 116000
+    },
+    {
+      "index": 453,
+      "id": "b270951995b9d917a524_right",
+      "start": 232000
+    },
+    {
+      "index": 5147,
+      "id": "7b27592d9f4ad7b8ecb3_right",
+      "start": 12000
+    },
+    {
+      "index": 2437,
+      "id": "876e441b0322e07c6610_right",
+      "start": 80000
+    },
+    {
+      "index": 4790,
+      "id": "bc2ff4cec7cfacdcea65_left",
+      "start": 152000
+    },
+    {
+      "index": 5688,
+      "id": "4b356d49d67dfa3df4bd_left",
+      "start": 104000
+    },
+    {
+      "index": 3608,
+      "id": "d10a27dd821389a43d9d_left",
+      "start": 184000
+    },
+    {
+      "index": 5357,
+      "id": "60d008904a1eca1a59ea_right",
+      "start": 72000
+    },
+    {
+      "index": 1536,
+      "id": "83b36593db866aa4733b_left",
+      "start": 128000
+    },
+    {
+      "index": 4713,
+      "id": "8994b32de2aa856bfafc_right",
+      "start": 8000
+    },
+    {
+      "index": 1686,
+      "id": "b6b6b8e7cbaa0b6b78af_left",
+      "start": 56000
+    },
+    {
+      "index": 2252,
+      "id": "08723b01e31c9981dcd5_left",
+      "start": 32000
+    },
+    {
+      "index": 5293,
+      "id": "ae26550c8ac2d367ba48_right",
+      "start": 216000
+    },
+    {
+      "index": 14,
+      "id": "46df0dd9aa30d34f1e1b_left",
+      "start": 228000
+    },
+    {
+      "index": 492,
+      "id": "2ce4df9028706af36e5f_left",
+      "start": 236009
+    },
+    {
+      "index": 1398,
+      "id": "3f38b5e4a450e0a04890_left",
+      "start": 132000
+    },
+    {
+      "index": 6122,
+      "id": "845c0487449a4f30004e_left",
+      "start": 20000
+    },
+    {
+      "index": 1135,
+      "id": "7e54cfde59e5b13a29ba_right",
+      "start": 164000
+    },
+    {
+      "index": 6261,
+      "id": "88e5d7acc71d7ae8b4ef_right",
+      "start": 76000
+    },
+    {
+      "index": 6260,
+      "id": "88e5d7acc71d7ae8b4ef_left",
+      "start": 232000
+    },
+    {
+      "index": 5283,
+      "id": "374071ba5cd21ed87ced_right",
+      "start": 152000
+    },
+    {
+      "index": 5832,
+      "id": "eb8abcfe8c31227b3aab_left",
+      "start": 76000
+    },
+    {
+      "index": 5510,
+      "id": "6aaf39064aa37f01fed9_left",
+      "start": 8000
+    },
+    {
+      "index": 2498,
+      "id": "2b8c69ca837c46759760_left",
+      "start": 68000
+    },
+    {
+      "index": 1358,
+      "id": "c58bc74a4a4c2ac75fda_left",
+      "start": 4000
+    },
+    {
+      "index": 4136,
+      "id": "c63dcbdaa7ea78056405_left",
+      "start": 12000
+    },
+    {
+      "index": 768,
+      "id": "974c2578d1b33ddf4bb6_left",
+      "start": 136000
+    },
+    {
+      "index": 947,
+      "id": "477e4b17e4bc6393aa0e_right",
+      "start": 140000
+    },
+    {
+      "index": 2581,
+      "id": "e2e4a3975ac76e746513_right",
+      "start": 36000
+    },
+    {
+      "index": 1467,
+      "id": "87b70a6b0d2c3dacfe57_right",
+      "start": 228000
+    },
+    {
+      "index": 2458,
+      "id": "58c07b7d7dcd93a61130_left",
+      "start": 36000
+    },
+    {
+      "index": 586,
+      "id": "4e8c00edd10e49572ad5_left",
+      "start": 56000
+    },
+    {
+      "index": 629,
+      "id": "369af8ac34ca372b4a49_right",
+      "start": 232000
+    },
+    {
+      "index": 714,
+      "id": "991ab6d74221d978c7f6_left",
+      "start": 144000
+    },
+    {
+      "index": 4455,
+      "id": "56cc88b33d810495c717_right",
+      "start": 112000
+    },
+    {
+      "index": 1100,
+      "id": "0db35ab1e6b1a41dff77_left",
+      "start": 60000
+    },
+    {
+      "index": 5335,
+      "id": "09e3a7e8b19aa19f2d73_right",
+      "start": 208000
+    },
+    {
+      "index": 2630,
+      "id": "0be6482558ba415fb24f_left",
+      "start": 100000
+    },
+    {
+      "index": 1917,
+      "id": "49744e400938b1bf59e3_right",
+      "start": 176000
+    },
+    {
+      "index": 1588,
+      "id": "4bb568c418339d4f2238_left",
+      "start": 104000
+    },
+    {
+      "index": 1681,
+      "id": "331567c7596badc98c35_right",
+      "start": 96000
+    },
+    {
+      "index": 4908,
+      "id": "a05add97445f311e5380_left",
+      "start": 236009
+    },
+    {
+      "index": 3568,
+      "id": "e4baa945e65e6dbb1a54_left",
+      "start": 92000
+    },
+    {
+      "index": 4369,
+      "id": "c6f9d17a04d6802a8382_right",
+      "start": 236010
+    },
+    {
+      "index": 1360,
+      "id": "4a349758411cbbb01e2a_left",
+      "start": 20000
+    },
+    {
+      "index": 5292,
+      "id": "ae26550c8ac2d367ba48_left",
+      "start": 184000
+    },
+    {
+      "index": 3903,
+      "id": "c5c71a4206ce51ff1a56_right",
+      "start": 172000
+    },
+    {
+      "index": 5666,
+      "id": "358737bd214a27034a9a_left",
+      "start": 152000
+    },
+    {
+      "index": 1744,
+      "id": "02928da3523c5ed45c4b_left",
+      "start": 128000
+    },
+    {
+      "index": 6349,
+      "id": "98a79d69cc9de7b7736c_right",
+      "start": 44000
+    },
+    {
+      "index": 551,
+      "id": "07987bf34ba0aeb3b19b_right",
+      "start": 32000
+    },
+    {
+      "index": 5667,
+      "id": "358737bd214a27034a9a_right",
+      "start": 200000
+    },
+    {
+      "index": 5651,
+      "id": "e276c8add248d3b40cbc_right",
+      "start": 16000
+    },
+    {
+      "index": 3549,
+      "id": "770f9450319224420f28_right",
+      "start": 216000
+    },
+    {
+      "index": 398,
+      "id": "af5e8413003995c63b5d_left",
+      "start": 148000
+    },
+    {
+      "index": 213,
+      "id": "82453716e0d802a6a3c4_right",
+      "start": 8000
+    },
+    {
+      "index": 228,
+      "id": "09faaf0c84cd2c7dd4b9_left",
+      "start": 24000
+    },
+    {
+      "index": 342,
+      "id": "96e82281035d8ca678df_left",
+      "start": 32000
+    },
+    {
+      "index": 356,
+      "id": "91fcdae37363ec728378_left",
+      "start": 236000
+    },
+    {
+      "index": 16,
+      "id": "b6495f329e154d41c0ee_left",
+      "start": 164000
+    },
+    {
+      "index": 343,
+      "id": "96e82281035d8ca678df_right",
+      "start": 60000
+    },
+    {
+      "index": 166,
+      "id": "5c771f1587404e1d9a48_left",
+      "start": 64000
+    },
+    {
+      "index": 167,
+      "id": "5c771f1587404e1d9a48_right",
+      "start": 204000
+    },
+    {
+      "index": 273,
+      "id": "5001e87b136f98587f16_right",
+      "start": 204000
+    },
+    {
+      "index": 247,
+      "id": "82f19f9dea89394903f4_right",
+      "start": 176000
+    },
+    {
+      "index": 272,
+      "id": "5001e87b136f98587f16_left",
+      "start": 16000
+    },
+    {
+      "index": 92,
+      "id": "b629c30c5351176eb07e_left",
+      "start": 160000
+    },
+    {
+      "index": 399,
+      "id": "af5e8413003995c63b5d_right",
+      "start": 12000
+    },
+    {
+      "index": 93,
+      "id": "b629c30c5351176eb07e_right",
+      "start": 232000
+    },
+    {
+      "index": 229,
+      "id": "09faaf0c84cd2c7dd4b9_right",
+      "start": 116000
+    },
+    {
+      "index": 357,
+      "id": "91fcdae37363ec728378_right",
+      "start": 56000
+    },
+    {
+      "index": 212,
+      "id": "82453716e0d802a6a3c4_left",
+      "start": 72000
+    },
+    {
+      "index": 17,
+      "id": "b6495f329e154d41c0ee_right",
+      "start": 48000
+    },
+    {
+      "index": 246,
+      "id": "82f19f9dea89394903f4_left",
+      "start": 40000
+    },
+    {
+      "index": 4779,
+      "id": "357d5c97ed2167257ef0_right",
+      "start": 172000
+    },
+    {
+      "index": 5153,
+      "id": "b70a8c136a67792c224d_right",
+      "start": 4000
+    },
+    {
+      "index": 2953,
+      "id": "208f74124de701bdd10e_right",
+      "start": 160000
+    },
+    {
+      "index": 3294,
+      "id": "0d3480bb637a75f17e74_left",
+      "start": 124000
+    },
+    {
+      "index": 4912,
+      "id": "68d032eb8d6cf60d4f80_left",
+      "start": 92000
+    },
+    {
+      "index": 3496,
+      "id": "4867e6ebaed37783695e_left",
+      "start": 144000
+    },
+    {
+      "index": 4812,
+      "id": "b8f7db266378f61c7062_left",
+      "start": 104000
+    },
+    {
+      "index": 1599,
+      "id": "cd65445912a1c14ae59c_right",
+      "start": 84000
+    },
+    {
+      "index": 5384,
+      "id": "482c9a092816a8f22ebb_left",
+      "start": 160000
+    },
+    {
+      "index": 2967,
+      "id": "0846574868ee595b59c8_right",
+      "start": 4000
+    },
+    {
+      "index": 4854,
+      "id": "d07158f4a76c4f1ef135_left",
+      "start": 188000
+    },
+    {
+      "index": 757,
+      "id": "ecf036aea38068c891c8_right",
+      "start": 76000
+    },
+    {
+      "index": 5755,
+      "id": "f5534711b87d18aef346_right",
+      "start": 184000
+    },
+    {
+      "index": 4596,
+      "id": "56f90475ff1c82abe568_left",
+      "start": 8000
+    },
+    {
+      "index": 2207,
+      "id": "66f2e3ac8b45598878aa_right",
+      "start": 220000
+    },
+    {
+      "index": 5769,
+      "id": "1b7c1e894c290d9d7747_right",
+      "start": 52000
+    },
+    {
+      "index": 5181,
+      "id": "66ffdc5ae06e0ca0f725_right",
+      "start": 64000
+    },
+    {
+      "index": 6459,
+      "id": "ba5acce80dfc693a9444_right",
+      "start": 36000
+    },
+    {
+      "index": 6401,
+      "id": "a322bbee23edff7ee757_right",
+      "start": 60000
+    },
+    {
+      "index": 6111,
+      "id": "468d8644abcf46ef20a1_right",
+      "start": 40000
+    },
+    {
+      "index": 4855,
+      "id": "d07158f4a76c4f1ef135_right",
+      "start": 192000
+    },
+    {
+      "index": 6232,
+      "id": "cf93a47ded93062e062a_left",
+      "start": 100000
+    },
+    {
+      "index": 5578,
+      "id": "b277c8d33747450a0221_left",
+      "start": 16000
+    },
+    {
+      "index": 2317,
+      "id": "cd55adde8d33f4e65150_right",
+      "start": 172000
+    },
+    {
+      "index": 2265,
+      "id": "e68e0e1654b90992de75_right",
+      "start": 124000
+    },
+    {
+      "index": 891,
+      "id": "404b8d4237a4380442ac_right",
+      "start": 52000
+    },
+    {
+      "index": 605,
+      "id": "1e572c4bc7d685e1d2dc_right",
+      "start": 116000
+    },
+    {
+      "index": 1884,
+      "id": "805ac4c517e870d9cee7_left",
+      "start": 96000
+    },
+    {
+      "index": 3171,
+      "id": "16bb8b740c2da6c4d3b7_right",
+      "start": 196000
+    },
+    {
+      "index": 1608,
+      "id": "f3dadd09ffd8aa611df7_left",
+      "start": 12000
+    },
+    {
+      "index": 72,
+      "id": "9d07f79b15dd840465c4_left",
+      "start": 208000
+    },
+    {
+      "index": 1546,
+      "id": "8a3b48365f535a35e24f_left",
+      "start": 172000
+    },
+    {
+      "index": 1618,
+      "id": "2e2813d9e0bb217bbaff_left",
+      "start": 24000
+    },
+    {
+      "index": 3889,
+      "id": "fec7dadd731860282a9f_right",
+      "start": 132000
+    },
+    {
+      "index": 2291,
+      "id": "b9ab9c088b22e9617e56_right",
+      "start": 148000
+    },
+    {
+      "index": 4344,
+      "id": "89a86befb191bf9e65bd_left",
+      "start": 160000
+    },
+    {
+      "index": 2535,
+      "id": "0d64c0e469710455e3a6_right",
+      "start": 76000
+    },
+    {
+      "index": 1550,
+      "id": "ae680b958b0d1e59463f_left",
+      "start": 8000
+    },
+    {
+      "index": 1375,
+      "id": "06d5d39135bdf0cca255_right",
+      "start": 204000
+    },
+    {
+      "index": 1945,
+      "id": "89db6fe64715d549b332_right",
+      "start": 128000
+    },
+    {
+      "index": 1226,
+      "id": "abcea73bcd633f6a6ce5_left",
+      "start": 56000
+    },
+    {
+      "index": 38,
+      "id": "544264b9d2bc1dc00712_left",
+      "start": 64000
+    },
+    {
+      "index": 3359,
+      "id": "701cf6426a08a1a34972_right",
+      "start": 28000
+    },
+    {
+      "index": 415,
+      "id": "e68b9698c13004e21e8e_right",
+      "start": 76000
+    },
+    {
+      "index": 116,
+      "id": "012e49c9d89e34e53671_left",
+      "start": 36000
+    },
+    {
+      "index": 2593,
+      "id": "ec49fd94f14c167fe757_right",
+      "start": 36000
+    },
+    {
+      "index": 4480,
+      "id": "f49b58679bf893bb41be_left",
+      "start": 136000
+    },
+    {
+      "index": 3621,
+      "id": "9a2bec51a8ed551927ea_right",
+      "start": 8000
+    },
+    {
+      "index": 2082,
+      "id": "fff1e4ce4861c98378fa_left",
+      "start": 16000
+    },
+    {
+      "index": 2290,
+      "id": "b9ab9c088b22e9617e56_left",
+      "start": 72000
+    },
+    {
+      "index": 2274,
+      "id": "14ff527d49a65c885682_left",
+      "start": 48000
+    },
+    {
+      "index": 202,
+      "id": "5ced34bd3a15bbc31a30_left",
+      "start": 224000
+    },
+    {
+      "index": 5765,
+      "id": "6270593c9e27c9f3260a_right",
+      "start": 12000
+    },
+    {
+      "index": 563,
+      "id": "3cf81741d6f8b0fa8e74_right",
+      "start": 124000
+    },
+    {
+      "index": 3797,
+      "id": "b5a611fb48ae8e143c87_right",
+      "start": 104000
+    },
+    {
+      "index": 1473,
+      "id": "47b581e2859caefe9f26_right",
+      "start": 192000
+    },
+    {
+      "index": 2083,
+      "id": "fff1e4ce4861c98378fa_right",
+      "start": 184000
+    },
+    {
+      "index": 378,
+      "id": "a3d1eeb2bc336c336e0c_left",
+      "start": 104000
+    },
+    {
+      "index": 287,
+      "id": "467f76f27374400e13d1_right",
+      "start": 76000
+    },
+    {
+      "index": 242,
+      "id": "e18ccb149c2c041d7868_left",
+      "start": 4000
+    },
+    {
+      "index": 1436,
+      "id": "86b4c5a95b6f981db6ea_left",
+      "start": 116000
+    },
+    {
+      "index": 5185,
+      "id": "ebc9e8ef2eaf25d93747_right",
+      "start": 84000
+    },
+    {
+      "index": 76,
+      "id": "ab7ecbf3ce5a3b300346_left",
+      "start": 128000
+    },
+    {
+      "index": 890,
+      "id": "404b8d4237a4380442ac_left",
+      "start": 172000
+    },
+    {
+      "index": 3134,
+      "id": "619fe8010daafd10d50a_left",
+      "start": 184000
+    },
+    {
+      "index": 1990,
+      "id": "d08a376b65844aa97c74_left",
+      "start": 180000
+    },
+    {
+      "index": 5325,
+      "id": "1cb7b6655941dc9ec26f_right",
+      "start": 80000
+    },
+    {
+      "index": 4969,
+      "id": "759f7d0ea2021e4fe4bb_right",
+      "start": 116000
+    },
+    {
+      "index": 2554,
+      "id": "791265da64638cc2a420_left",
+      "start": 208000
+    },
+    {
+      "index": 1999,
+      "id": "155fb89829c133be7f8d_right",
+      "start": 80000
+    },
+    {
+      "index": 1346,
+      "id": "78f37fccb0806a882e43_left",
+      "start": 216000
+    },
+    {
+      "index": 2487,
+      "id": "ffa8cdbadcfcb12e6d13_right",
+      "start": 196000
+    },
+    {
+      "index": 35,
+      "id": "7de887a4d645479334b8_right",
+      "start": 92000
+    },
+    {
+      "index": 2759,
+      "id": "0b3a55249d653ed79dcc_right",
+      "start": 44000
+    },
+    {
+      "index": 2800,
+      "id": "3a14c9b45c73c5b27397_left",
+      "start": 108000
+    },
+    {
+      "index": 3497,
+      "id": "4867e6ebaed37783695e_right",
+      "start": 200000
+    },
+    {
+      "index": 2405,
+      "id": "b00768cff1dadaf90580_right",
+      "start": 100000
+    },
+    {
+      "index": 5482,
+      "id": "760de6e445488cc282a8_left",
+      "start": 228000
+    },
+    {
+      "index": 2415,
+      "id": "aa0b2902240c8b65a034_right",
+      "start": 108000
+    },
+    {
+      "index": 2486,
+      "id": "ffa8cdbadcfcb12e6d13_left",
+      "start": 216000
+    },
+    {
+      "index": 4104,
+      "id": "a3f7d18b9e86af9965c9_left",
+      "start": 232000
+    },
+    {
+      "index": 5266,
+      "id": "7155e74623fc93f525ef_left",
+      "start": 88000
+    },
+    {
+      "index": 562,
+      "id": "3cf81741d6f8b0fa8e74_left",
+      "start": 92000
+    },
+    {
+      "index": 2835,
+      "id": "af8f6f47bbfc22cb2744_right",
+      "start": 128000
+    },
+    {
+      "index": 3487,
+      "id": "7fb737b165f84bb6ec84_right",
+      "start": 32000
+    },
+    {
+      "index": 3438,
+      "id": "4e719071e33e558dafd5_left",
+      "start": 80000
+    },
+    {
+      "index": 5180,
+      "id": "66ffdc5ae06e0ca0f725_left",
+      "start": 120000
+    },
+    {
+      "index": 3423,
+      "id": "d5d84c6a093a3ec9a112_right",
+      "start": 172000
+    },
+    {
+      "index": 1619,
+      "id": "2e2813d9e0bb217bbaff_right",
+      "start": 84000
+    },
+    {
+      "index": 676,
+      "id": "8708b3fa95ee76a507e9_left",
+      "start": 108000
+    },
+    {
+      "index": 1525,
+      "id": "0b3fdb590e40cae4c1be_right",
+      "start": 4000
+    },
+    {
+      "index": 365,
+      "id": "9978e201fbbabda70e4d_right",
+      "start": 36000
+    },
+    {
+      "index": 4631,
+      "id": "e206d9f8aa2a632656ed_right",
+      "start": 28000
+    },
+    {
+      "index": 1902,
+      "id": "bbe4667661da87ce9871_left",
+      "start": 148000
+    },
+    {
+      "index": 1763,
+      "id": "8bc32ab617ff45014c6a_right",
+      "start": 40000
+    },
+    {
+      "index": 3170,
+      "id": "16bb8b740c2da6c4d3b7_left",
+      "start": 20000
+    },
+    {
+      "index": 4759,
+      "id": "bd228181c2bd5676ff24_right",
+      "start": 192000
+    },
+    {
+      "index": 3220,
+      "id": "3b73b6220467a2616c2e_left",
+      "start": 236000
+    },
+    {
+      "index": 3783,
+      "id": "af715458d0ed67f7cae1_right",
+      "start": 80000
+    },
+    {
+      "index": 5337,
+      "id": "85ac195543e1442d9b5f_right",
+      "start": 108000
+    },
+    {
+      "index": 4766,
+      "id": "e394b194e6071d949ff4_left",
+      "start": 48000
+    },
+    {
+      "index": 4020,
+      "id": "e8ee85e8c199988eb7cc_left",
+      "start": 220000
+    },
+    {
+      "index": 4699,
+      "id": "a41cbbe1938269f4c5d5_right",
+      "start": 100000
+    },
+    {
+      "index": 2700,
+      "id": "08ac0499563c23c36172_left",
+      "start": 4000
+    },
+    {
+      "index": 4505,
+      "id": "0adcc3c0ff4ce045e50e_right",
+      "start": 220000
+    },
+    {
+      "index": 6443,
+      "id": "58dbe974001948cc5863_right",
+      "start": 104000
+    },
+    {
+      "index": 2822,
+      "id": "784fcf5db6af57316ac9_left",
+      "start": 12000
+    },
+    {
+      "index": 4746,
+      "id": "d0b2ed96a5b8b3d5412c_left",
+      "start": 124000
+    },
+    {
+      "index": 1760,
+      "id": "27d835d5c19414015ef1_left",
+      "start": 112000
+    },
+    {
+      "index": 1433,
+      "id": "40caf5f0cb75382b7d8c_right",
+      "start": 128000
+    },
+    {
+      "index": 6073,
+      "id": "0ab484d54e9d458b4cf2_right",
+      "start": 220000
+    },
+    {
+      "index": 4192,
+      "id": "c36d8db3300cdf903890_left",
+      "start": 108000
+    },
+    {
+      "index": 4714,
+      "id": "ebd079929cc2ca953d49_left",
+      "start": 204000
+    },
+    {
+      "index": 5690,
+      "id": "c7c5ebd492d4b6bbf26b_left",
+      "start": 4000
+    },
+    {
+      "index": 3436,
+      "id": "ccec567124bb43040543_left",
+      "start": 8000
+    },
+    {
+      "index": 721,
+      "id": "8205e0080777b5abd15b_right",
+      "start": 132000
+    },
+    {
+      "index": 2330,
+      "id": "43f88650ce822284c9ad_left",
+      "start": 8000
+    },
+    {
+      "index": 3729,
+      "id": "5f13edd343b4862d112c_right",
+      "start": 84000
+    },
+    {
+      "index": 1206,
+      "id": "24cacb285e2da44debae_left",
+      "start": 112000
+    },
+    {
+      "index": 6171,
+      "id": "30893d3d16c7300ff426_right",
+      "start": 128000
+    },
+    {
+      "index": 2655,
+      "id": "fad39dee1be19f9103e5_right",
+      "start": 64000
+    },
+    {
+      "index": 589,
+      "id": "348b6fd01015c8cc637d_right",
+      "start": 128000
+    },
+    {
+      "index": 4605,
+      "id": "d437670ab5b78a1606b6_right",
+      "start": 204000
+    },
+    {
+      "index": 5560,
+      "id": "c16ca37593b9a1b7b3e7_left",
+      "start": 104000
+    },
+    {
+      "index": 1151,
+      "id": "670d04e19761e263fa10_right",
+      "start": 176000
+    },
+    {
+      "index": 1918,
+      "id": "761449f05236c122881e_left",
+      "start": 76000
+    },
+    {
+      "index": 5973,
+      "id": "4df9e8cdf3fe38f9d415_right",
+      "start": 212000
+    },
+    {
+      "index": 2870,
+      "id": "7b497646a6dd051afe58_left",
+      "start": 56000
+    },
+    {
+      "index": 5538,
+      "id": "d7741746362941fa62dc_left",
+      "start": 164000
+    },
+    {
+      "index": 593,
+      "id": "e2e012db154ac81930de_right",
+      "start": 44000
+    },
+    {
+      "index": 3782,
+      "id": "af715458d0ed67f7cae1_left",
+      "start": 216000
+    },
+    {
+      "index": 5610,
+      "id": "907afdf28a277f27b2b8_left",
+      "start": 212000
+    },
+    {
+      "index": 1942,
+      "id": "bb7d1e95486b532066ec_left",
+      "start": 12000
+    },
+    {
+      "index": 2500,
+      "id": "a39e371533434729486f_left",
+      "start": 12000
+    },
+    {
+      "index": 4021,
+      "id": "e8ee85e8c199988eb7cc_right",
+      "start": 200000
+    },
+    {
+      "index": 1150,
+      "id": "670d04e19761e263fa10_left",
+      "start": 108000
+    },
+    {
+      "index": 1810,
+      "id": "e9c5b100ddf623c1329e_left",
+      "start": 20000
+    },
+    {
+      "index": 4895,
+      "id": "1cc26030100224ac06fa_right",
+      "start": 104000
+    },
+    {
+      "index": 3293,
+      "id": "5f73871a1b3a8280a13d_right",
+      "start": 124000
+    },
+    {
+      "index": 4213,
+      "id": "fa6a4ceed660a2d8d847_right",
+      "start": 112000
+    },
+    {
+      "index": 1008,
+      "id": "fed7963854ee5ac9939e_left",
+      "start": 204000
+    },
+    {
+      "index": 1136,
+      "id": "8e1cdba465452ebc2a96_left",
+      "start": 24000
+    },
+    {
+      "index": 2737,
+      "id": "f545d20bca41b4972b00_right",
+      "start": 24000
+    },
+    {
+      "index": 3587,
+      "id": "7d98caab976251f57f6f_right",
+      "start": 212000
+    },
+    {
+      "index": 2331,
+      "id": "43f88650ce822284c9ad_right",
+      "start": 80000
+    },
+    {
+      "index": 3413,
+      "id": "5c584e7c14f2381f646d_right",
+      "start": 36000
+    },
+    {
+      "index": 1855,
+      "id": "309c43616d5a9bb57d25_right",
+      "start": 156000
+    },
+    {
+      "index": 1840,
+      "id": "b581357cdb823fa9b1a0_left",
+      "start": 200000
+    },
+    {
+      "index": 2477,
+      "id": "9cf25ec5eef3f7fc669c_right",
+      "start": 8000
+    },
+    {
+      "index": 1207,
+      "id": "24cacb285e2da44debae_right",
+      "start": 52000
+    },
+    {
+      "index": 2024,
+      "id": "e6336c37dc27e956e14d_left",
+      "start": 104000
+    },
+    {
+      "index": 1236,
+      "id": "305dbcf71dd03fd0d7e4_left",
+      "start": 88000
+    },
+    {
+      "index": 2757,
+      "id": "bfbf1c327c85e0199f19_right",
+      "start": 72000
+    },
+    {
+      "index": 5753,
+      "id": "23036318ce1fe7bbd40b_right",
+      "start": 172000
+    },
+    {
+      "index": 689,
+      "id": "d15b76f821cf0e3e4d9d_right",
+      "start": 120000
+    },
+    {
+      "index": 6049,
+      "id": "b249218cee475d6f2374_right",
+      "start": 140000
+    },
+    {
+      "index": 2996,
+      "id": "2ede83faa101d1c8e9b9_left",
+      "start": 196000
+    },
+    {
+      "index": 1242,
+      "id": "8415d0f76e27508e453e_left",
+      "start": 88000
+    },
+    {
+      "index": 4495,
+      "id": "3aaf4601ee28ed557565_right",
+      "start": 204000
+    },
+    {
+      "index": 588,
+      "id": "348b6fd01015c8cc637d_left",
+      "start": 4000
+    },
+    {
+      "index": 3346,
+      "id": "8e97b872743c678d61bb_left",
+      "start": 140000
+    },
+    {
+      "index": 1813,
+      "id": "bb50444dd984e6a13fa3_right",
+      "start": 112000
+    },
+    {
+      "index": 1297,
+      "id": "16c47a7fe262ef2f470f_right",
+      "start": 32000
+    },
+    {
+      "index": 4403,
+      "id": "23de29c4747b8ddae8e6_right",
+      "start": 184000
+    },
+    {
+      "index": 1174,
+      "id": "2bf428bf6bb4731cb62e_left",
+      "start": 92000
+    },
+    {
+      "index": 2197,
+      "id": "58987b42934263b18f5f_right",
+      "start": 88000
+    },
+    {
+      "index": 1811,
+      "id": "e9c5b100ddf623c1329e_right",
+      "start": 176000
+    },
+    {
+      "index": 4715,
+      "id": "ebd079929cc2ca953d49_right",
+      "start": 112000
+    },
+    {
+      "index": 4270,
+      "id": "a0cd5d88a0a668032071_left",
+      "start": 100000
+    },
+    {
+      "index": 4801,
+      "id": "37db8c11bd44e30c6061_right",
+      "start": 236000
+    },
+    {
+      "index": 4954,
+      "id": "7893ef39736c00fce892_left",
+      "start": 64000
+    },
+    {
+      "index": 2228,
+      "id": "e8e425f9ece2c4ca6a02_left",
+      "start": 168000
+    },
+    {
+      "index": 6276,
+      "id": "b14ea190524aae645b06_left",
+      "start": 56000
+    },
+    {
+      "index": 3810,
+      "id": "79517696562a4c0d2479_left",
+      "start": 208000
+    },
+    {
+      "index": 5220,
+      "id": "688c90b20988a5a90138_left",
+      "start": 188000
+    },
+    {
+      "index": 4320,
+      "id": "70380dbf590add67c18d_left",
+      "start": 236009
+    },
+    {
+      "index": 1812,
+      "id": "bb50444dd984e6a13fa3_left",
+      "start": 52000
+    },
+    {
+      "index": 4698,
+      "id": "a41cbbe1938269f4c5d5_left",
+      "start": 236009
+    },
+    {
+      "index": 494,
+      "id": "02e81de59333baa3ce94_left",
+      "start": 116000
+    },
+    {
+      "index": 1590,
+      "id": "0b7c08d386726a224505_left",
+      "start": 20000
+    },
+    {
+      "index": 1539,
+      "id": "8ee52bf379a40e93347d_right",
+      "start": 64000
+    },
+    {
+      "index": 5195,
+      "id": "0961ba907b5b379f0471_right",
+      "start": 232000
+    },
+    {
+      "index": 1400,
+      "id": "422c7c68563dbfc4a097_left",
+      "start": 76000
+    },
+    {
+      "index": 3292,
+      "id": "5f73871a1b3a8280a13d_left",
+      "start": 84000
+    },
+    {
+      "index": 2501,
+      "id": "a39e371533434729486f_right",
+      "start": 144000
+    },
+    {
+      "index": 3756,
+      "id": "8495331a471d523b711e_left",
+      "start": 204000
+    },
+    {
+      "index": 688,
+      "id": "d15b76f821cf0e3e4d9d_left",
+      "start": 232000
+    },
+    {
+      "index": 1606,
+      "id": "fc2d577250e505c41b9e_left",
+      "start": 192000
+    },
+    {
+      "index": 3347,
+      "id": "8e97b872743c678d61bb_right",
+      "start": 108000
+    },
+    {
+      "index": 1137,
+      "id": "8e1cdba465452ebc2a96_right",
+      "start": 168000
+    },
+    {
+      "index": 882,
+      "id": "82625f96c20eb7f65ebf_left",
+      "start": 116000
+    },
+    {
+      "index": 5679,
+      "id": "6bf53f6cea19eaf1dc68_right",
+      "start": 184000
+    }
+  ],
+  "target_grid": "native89",
+  "invalid_force_points_used": 0,
+  "Test_read": false
+}

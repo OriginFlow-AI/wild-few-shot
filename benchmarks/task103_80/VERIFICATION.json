@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "export_model_all_tensors_equal_source": true,
+  "CPU_reset2s_export_exact": true,
+  "reset2s_shape": [
+    1,
+    5,
+    89
+  ],
+  "online_frames": 189,
+  "first_window_max_abs_CPU_vs_CUDA_stream_N": 6.556510925292969e-07,
+  "arbitrary_packetization_bit_identical": true,
+  "stream_reset_verified": true,
+  "Train_only": true,
+  "Test_waveform_reads": 0,
+  "GPU_peak_allocated_MiB": 119.03,
+  "torch": "2.8.0+cu128",
+  "numpy": "2.5.2",
+  "data_and_source_audit": {
+    "status": "PASS",
+    "frozen_code_matches_server": true,
+    "all_Train_Val_file_bindings_match": true,
+    "source_snapshot_SHA256_verified": true,
+    "source_split_SHA256_verified": true,
+    "Val_nonoverlap_windows": 40538,
+    "Test_waveform_reads": 0
+  }
+}

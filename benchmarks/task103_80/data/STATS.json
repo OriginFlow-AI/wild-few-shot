@@ -1,0 +1,82 @@
+{
+  "train": {
+    "people": 80,
+    "recordings": 3250,
+    "hand_entries": 6488,
+    "eligible_cache_windows": 386995,
+    "stage_hand_entries": {
+      "mix-10": 20,
+      "mix-12": 104,
+      "mix-13": 555,
+      "mix-14": 505,
+      "mix-15": 515,
+      "mix-16": 589,
+      "mix-17": 519,
+      "mix-18": 487,
+      "mix-2": 587,
+      "mix-3": 22,
+      "mix-4": 569,
+      "mix-5": 551,
+      "mix-6": 28,
+      "mix-7": 28,
+      "mix-8": 509,
+      "mix-9": 20,
+      "mix-test-5": 435,
+      "mix-test-7": 445
+    }
+  },
+  "val": {
+    "people": 8,
+    "recordings": 347,
+    "hand_entries": 688,
+    "eligible_cache_windows": 41225,
+    "stage_hand_entries": {
+      "mix-10": 2,
+      "mix-12": 20,
+      "mix-13": 52,
+      "mix-14": 48,
+      "mix-15": 50,
+      "mix-16": 63,
+      "mix-17": 59,
+      "mix-18": 46,
+      "mix-2": 61,
+      "mix-3": 2,
+      "mix-4": 61,
+      "mix-5": 61,
+      "mix-6": 2,
+      "mix-7": 2,
+      "mix-8": 53,
+      "mix-9": 2,
+      "mix-test-5": 58,
+      "mix-test-7": 46
+    },
+    "fixed_nonoverlapping_windows": 40538,
+    "valid_finger_points": 17262009
+  },
+  "test": {
+    "people": 8,
+    "recordings": 470,
+    "hand_entries": 940,
+    "eligible_cache_windows": 55542,
+    "stage_hand_entries": {
+      "mix-10": 2,
+      "mix-12": 50,
+      "mix-13": 72,
+      "mix-14": 68,
+      "mix-15": 66,
+      "mix-16": 84,
+      "mix-17": 80,
+      "mix-18": 62,
+      "mix-2": 88,
+      "mix-3": 2,
+      "mix-4": 82,
+      "mix-5": 80,
+      "mix-6": 4,
+      "mix-7": 2,
+      "mix-8": 78,
+      "mix-9": 2,
+      "mix-test-5": 48,
+      "mix-test-7": 70
+    }
+  }
+}
