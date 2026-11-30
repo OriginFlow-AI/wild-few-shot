@@ -245,6 +245,9 @@ global step跨epoch累计，不在轮首归零。例如80人档首轮在50、100
 B="$PWD/benchmarks/task103_80"
 PY=/data/lr_data/task103_ap304_recalibration_20261105/env/bin/python
 NEW=/pub_data/zjl/benchmark_task103_80/runs/scratch_q8_low1_seed42_v2
+export CUBLAS_WORKSPACE_CONFIG=:4096:8
+export OMP_NUM_THREADS=4
+export OPENBLAS_NUM_THREADS=1
 
 # 可先修改 B/code/model.py、B/code/source/ring_model.py 等模型实现。
 "$PY" "$B/prepare_train_v2.py" --run "$NEW"
