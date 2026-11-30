@@ -2,6 +2,8 @@
 
 固定 baseline：`task103-80-scratch-calibrated-seed42-v1`。随机初始化 Encoder、Decoder 和输出头，仅训练 Task103 phase2；RQ 和归一化由本实验 Train 拟合后冻结。标签是冻结快照中的 BSQ 标定 CMCU N。沿用原查表标定，不使用后续“八段＋低力”方法，也不加载一期模型。
 
+当前进行中的“一期初始化＋标准 epoch”scaling curve 及后续新标定对照见[第7节](#7-当前训练修改与后续标定对照2026-11-30)。第1–6节和仓库模型资产继续对应上述冻结 v1。
+
 ## 1. 服务器与精确划分
 
 主机 **`.1 = 10.20.20.1`**，原训练使用8张 NVIDIA H200。
@@ -144,3 +146,80 @@ W100与独立2秒使用不同上下文，不能将本页MAE/Corr称为W100指标
 `python verify.py`在无PyTorch环境也可检查文件SHA、80/8/8人员互斥及清单；`.1`上加 `--server-data` 检查缓存SHA和Train/Val文件身份。
 
 [VERIFICATION.json](VERIFICATION.json)记录了原完整权重与导出模型全部张量一致、CPU独立2秒输出逐位相同，以及一条Train短段连续推理检查。20ms推送与不规则包长输出逐位一致；首2秒在线与CPU独立窗最大差约 `6.56e-7 N`。本次核验没有读取Test，也不构成完整Val重跑。原完整Val结果、history及八卡恢复资格证明保存在 `receipts/`。
+
+## 7. 当前训练修改与后续标定对照（2026-11-30）
+
+### 7.1 实验范围与初始化
+
+当前在 `.1` 独立重跑 **一期初始化＋原查表标定** 的 scaling curve，训练人数为冻结嵌套的 **10／20／40／80／160 人**，固定8人Val和8人Test。按最新安排，**暂时仅运行 seed42，共5组**；seed43、44留待以后补充。当前五组全部完成并通过审计后，再运行“八段＋低力单独拟合”标定的同样五组，两条曲线合计10组。历史多seed结果保留。
+
+所有人数档共用原 Ring-RQ 一期最优 **EP6** 父权重，只迁移 Encoder／Decoder backbone，使用新 Task103 输出头与对应人数档的norm／RQ，重新建立下游优化器、调度器和Train面板的辅助损失梯度标定。它与本页v1的随机初始化属于不同实验配置。
+
+```text
+一期父权重  /pub_data/zjl/task103_ring_rq_scaling/pretrained/phase1_ep6/best.pt
+SHA256      0ca19153c97a10e0a16338697e60e92c4801405dc933caf9e5ed59e5a9284310
+当前实验    /pub_data/zjl/task103_standard_epoch_20261130
+后续新标定  /pub_data/zjl/task103_standard_epoch_q8_low1_20261130
+```
+
+### 7.2 标准 epoch、尾批与选模
+
+主训练由原来的stage→person→hand平衡、有放回抽样，改为：**每个epoch对本档冻结Train的全部有效候选窗口全局打乱，每窗恰好使用一次**。这里的无放回针对窗口索引，缓存中原有的重叠尾窗仍属于既定训练总体。
+
+| 训练人数 | 每epoch真实窗口数 N | 每epoch global updates `ceil(N/2048)` | 最后一个update的真实窗口数 |
+|---:|---:|---:|---:|
+| 10 | 35,613 | 18 | 797 |
+| 20 | 71,789 | 36 | 109 |
+| 40 | 173,029 | 85 | 997 |
+| 80 | 386,995 | 189 | 1,971 |
+| 160 | 831,310 | 406 | 1,870 |
+
+仍使用8 rank、每rank logical micro256、global batch2048及physical micro128。**保留不足2048窗的末批**；补齐位置是全零输入和全False目标掩码，不重复真实窗口，也不进入损失或统计。各rank的损失／梯度按该批真实窗口数加权归并。epoch的真实样本预算是N，不是补齐后的 `2048 × updates`。
+
+选模规则调整如下：
+
+| 项目 | 原100-update验证周期 | 当前标准epoch实验 |
+|---|---|---|
+| Val触发 | 每100个global updates | **累计global step每逢50的倍数，以及每个epoch结束** |
+| 边界处理 | 周期末一次 | 50步边界与轮尾重合时只评估一次 |
+| 最佳权重 | 完整固定Val最小A-loss | 同一完整固定Val最小A-loss，每次评估都可更新best |
+| LR调度 | 每验证周期一次 | **每个完整epoch一次**，使用该epoch各次Val的最小A-loss |
+| 早停 | 连续10个验证周期无改善 | **连续10个完整epoch无改善**，任一评估刷新best即视为该epoch有改善 |
+| 训练上下限 | 10至100个验证周期 | 10至100个完整epoch |
+
+global step跨epoch累计，不在轮首归零。例如80人档首轮在50、100、150、189步评估，第二轮继续在200、250、300、350、378步评估。epoch之间不因“还差几步才到50”而漏掉轮尾选模。
+
+模型结构、FP32确定性计算、优化器及其参数、增强和 `L_A + λ L_ord` 沿用第3节。训练和Val继续使用89个原生监督时点、五指共同有效掩码和原生N标签，旧ex45 LUT关闭；3572点仅用于推理插值。主训练全窗口遍历与资产拟合面板分开：原查表组复用同人数档原有的Train-only norm／RQ；norm／RQ及λ校准仍采用既定Train面板。
+
+### 7.3 后续“八段＋低力单独拟合”对照
+
+采用[LOW_FORCE.md](https://github.com/OriginFlow-AI/wild-few-shot/blob/d0e926faf50f51d53932bfebe42e8e2a90795769/experiments/calibration_search_20261130/LOW_FORCE.md)的 `quantile8_low1_preserve`，实现固定在提交 `d0e926faf50f51d53932bfebe42e8e2a90795769`：
+
+1. 用同一历史标定录制、同一手指的AD与BSQ，拟合8段AD分位数三次单调样条基线。
+2. 在基线上反解1 N对应的AD边界，仅对低力区域单独拟合三次补丁，高力部分保持八段基线。未满足补丁条件时按API规则保留八段基线，源AD观测范围外仍为NaN。
+3. **只替换Train的 `calibrated_N`**。源录制沿用冻结缓存的历史绑定，先复现原LUT再拟合新模型；不使用目标录制的BSQ生成映射。
+4. 每个人数档在新Train标签上重新拟合norm／RQ，并按原流程校准λ。人员、EMG、时间、原始力、配对掩码、训练窗口及其他训练参数沿用当前标准epoch组。
+
+两组共用原固定Val的参考标签、人员、窗口和掩码，报告同一参考下的MAE和Corr；固定Test继续封存。新标定不会同时改变Val标签定义。
+
+准备已完成：160人Train的841条历史源录制、7,061个“源录制×手指”模型及7,002条目标录制；其中7,021个模型应用低力补丁，40个按规则回退到八段基线。独立审计逐一核对674,529,833个有效原生标签点，并确认所有窗口、掩码、非标定字段及Val/Test元数据一致。五档CPU归一化已完成并核对与原组相同的Train面板，RQ的GPU拟合和新训练等待当前五组完成后开始。
+
+### 7.4 运行位置、恢复与当前状态
+
+本页 `code/` 和 `prepare_train.py` 复现第1–6节的冻结v1。本节新实验由上述各自根目录下的 `code/experiment_queue.py` 执行，标准epoch实现在 `code/source/standard_sampling.py` 和 `standard_training.py`。新标定的 `code/materialize.py`、`audit.py`、`prepare_assets.py` 负责标签生成和Train-only资产准备。
+
+每组位于各自根目录的 `runs/n{人数三位数}/seed42/`，关键记录为：
+
+- `RUN_SCOPE.json`（实验根目录）：当前仅seed42、每条曲线5组，43／44暂缓。
+- `PREPARED.json`、`PROTOCOL.json`、`data/TASK103.json`：窗口预算、超参数和数据绑定。
+- `runs/phase2/HISTORY.json`、`runs/phase2/dev/step*.json.gz`：每次完整Val及其累计step。
+- `runs/phase2/epoch*_SUMMARY.json`：每轮真实窗口数、Val触发点和早停计数。
+- `runs/phase2/best.json`、`runs/phase2/RUN_DONE.json`：最佳epoch、累计step、权重SHA及最终完成状态。
+- `checks/COMPLETED_RUN_AUDIT.json`（实验根目录）：对已完成各档逐一核对完整epoch预算、50步＋轮尾评估、最优权重、早停与八卡恢复资格。
+- 后续组的 `PLAN.json`、`LABELS_READY.json`、`checks/LABEL_AUDIT.json`、`checks/CPU_ASSETS.json`：新标定来源、标签一致性及Train-only资产检查。
+
+仍执行八卡“连续2步”与“1步＋保存恢复1步”的逐rank一致性资格检查。完整状态每16 updates及每次Val后保存，包含模型、优化器、调度器、逐rank RNG和抽样进度；安全停止在完成的update后保存，恢复时验证代码、数据和资产绑定。
+
+**状态快照：2026-11-30 23:17，北京时间。** 当前原查表标定组完成10／20／40人三档，80人正在第8个标准epoch，160人待运行；新标定组尚未开训。暂停中的Task83全动作实验仍保留原保存点。阶段best与已完成结果分开展示，最终结果以各组完成收据和SHA为准。
+
+动态曲线分别位于本机同步页[标准epoch](http://127.0.0.1:8765/standard-epoch/)和[新旧标定对照](http://127.0.0.1:8765/q8-low1/)，需要现有SSH连接和本地8765服务。页面展示固定8人Val的MAE／Corr，实心点为完成结果、空心点为训练中的临时最优；当前仅seed42，图中 `n=1` 表示已完成1个seed。
