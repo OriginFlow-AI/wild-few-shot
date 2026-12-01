@@ -157,6 +157,8 @@ W100与独立2秒使用不同上下文，不能将本页MAE/Corr称为W100指标
 
 所有人数档共用原 Ring-RQ 一期最优 **EP6** 父权重，只迁移 Encoder／Decoder backbone，使用新 Task103 输出头与对应人数档的norm／RQ，重新建立下游优化器、调度器和Train面板的辅助损失梯度标定。它与本页v1的随机初始化属于不同实验配置。
 
+父权重来自上游[一期EP6发布清单](https://github.com/OriginFlow-AI/wild-few-shot/blob/b5589a44efbae52ef9909abbaa1e3c194bf3757f/ring_rq/assets/phase1_ep6/MANIFEST.json)和[权重文件](https://github.com/OriginFlow-AI/wild-few-shot/blob/b5589a44efbae52ef9909abbaa1e3c194bf3757f/ring_rq/assets/phase1_ep6/best.pt)。EP6沿用原一期EP1–6中完整regular-stage Val的Kendall τ_b选模结果，所有人数档共用同一份父权重。发布文件为weights-only端点；本次初始化重建下游训练状态。
+
 ```text
 一期父权重  /pub_data/zjl/task103_ring_rq_scaling/pretrained/phase1_ep6/best.pt
 SHA256      0ca19153c97a10e0a16338697e60e92c4801405dc933caf9e5ed59e5a9284310
@@ -232,7 +234,7 @@ global step跨epoch累计，不在轮首归零。例如80人档首轮在50、100
 | 80 | 1 | 100 | 11 | 2,079 | 0.512395 | 0.702121 |
 | 160 | 1 | 406 | 11 | 4,466 | 0.493278 | 0.721124 |
 
-这五档属于一期初始化的标准epoch对照，仓库发布的v1随机初始化权重仍对应第1–6节。暂停中的Task83全动作实验保留在累计505步，保存点SHA与暂停收据一致，八个rank均有安全停止记录。固定Test未用于训练或评分。
+这五档属于一期初始化的标准epoch对照，仓库发布的v1随机初始化权重仍对应第1–6节。暂停中的Task83全动作实验保留在累计505步，保存点SHA与暂停收据一致，八个rank均有安全停止记录。本次下游实验未读取固定Test波形或计算Test指标；原一期的人员独立性核验边界见第8节。
 
 动态曲线分别位于本机同步页[标准epoch](http://127.0.0.1:8765/standard-epoch/)和[新旧标定对照](http://127.0.0.1:8765/q8-low1/)，需要现有SSH连接和本地8765服务。页面展示固定8人Val的MAE／Corr，实心点为完成结果、空心点为训练中的临时最优；当前仅seed42，图中 `n=1` 表示已完成1个seed。
 
@@ -248,6 +250,8 @@ global step跨epoch累计，不在轮首归零。例如80人档首轮在50、100
 | `pretrained_phase1`（可选） | 对齐当前标定对照；比较一期初始化效果 | 仅载入第7.1节EP6的Encoder／Decoder主干，重置输出头，使用本run的Train-only norm／RQ |
 
 一期初始化要求主干张量名称、形状与EP6兼容。修改主干宽度、层数等结构后，通常应选 `scratch`；可选一期方式在不兼容时明确报错，不静默跳过张量。两种方式都重新建立下游AdamW和调度器，并按实际模型重新校准λ。当前原标定／新标定两条scaling curve仍使用一期初始化，未改成随机初始化。
+
+**一期预训练的人员独立性尚未核实。** 现有来源审计未取得原一期的参与人员清单，尚未确认或排除其与当前固定Val／Test人员的重叠。已核对的人员互斥覆盖本次下游Train／Val／Test划分；一期初始化结果按迁移对照单独解释。benchmark主baseline采用默认随机初始化。来源记录保存在 `.1:/pub_data/zjl/task103_ring_rq_scaling/PRETRAINED_PHASE1_VERIFIED.json`。
 
 默认新标定的已审计缓存位于 `.1:/pub_data/zjl/task103_standard_epoch_q8_low1_20261130`。如需在最终比较后改回原查表标签，使用 `--calibration historical`，其他标准epoch配置不变。两种标签选项共用原固定Val参考和封存Test，新标定仅改变Train标签。
 
