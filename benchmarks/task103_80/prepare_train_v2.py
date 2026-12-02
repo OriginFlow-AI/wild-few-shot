@@ -1,4 +1,4 @@
-"""Prepare editable-model standard-epoch runs; default scratch plus q8/low1.
+"""Prepare editable-model standard-epoch runs; default scratch plus historical calibration.
 
 Preparation does not fit GPU assets or launch training. Published v1 verification
 is separate: data stays frozen while model source edits are recorded per run.
@@ -56,7 +56,7 @@ def inputs(calibration,cache):
     assert sha(snapshot/'prepared/paired/dataset.json')==membership['dataset_sha256']
     return snapshot,split,provenance
 
-def prepare(run,calibration='q8-low1',cache=NEW_CACHE,initialization='scratch',pretrained=None,pretrained_sha256=None):
+def prepare(run,calibration='historical',cache=NEW_CACHE,initialization='scratch',pretrained=None,pretrained_sha256=None):
     run=Path(run).resolve()
     if run.exists():raise FileExistsError('Use a new run directory')
     if initialization not in ('scratch','pretrained_phase1'):raise ValueError('Unknown initialization')
@@ -97,7 +97,8 @@ def prepare(run,calibration='q8-low1',cache=NEW_CACHE,initialization='scratch',p
     write(run/'INITIALIZED.json',initialized)
     write(run/'BENCHMARK.json',dict(name=f'task103-80-{initialization}-{calibration}-standard-epoch-seed42-v2',
           initialization=initialization,pretrained_sha256=pretrained_sha256,
-          calibration=calibration,calibration_provisional=True,
+          calibration=calibration,calibration_provisional=False,
+          calibration_decision='historical default after completed seed42 phase1-initialized Val comparison; q8-low1 optional',
           calibration_provenance=provenance,train_people=80,seed=42,
           steps_per_epoch=189,source_manifest_sha256=sha(HERE/'MANIFEST.json'),
           model_source_edits_allowed_before_admission=True,
@@ -110,7 +111,7 @@ def prepare(run,calibration='q8-low1',cache=NEW_CACHE,initialization='scratch',p
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--run',type=Path,required=True)
-    p.add_argument('--calibration',choices=('q8-low1','historical'),default='q8-low1')
+    p.add_argument('--calibration',choices=('q8-low1','historical'),default='historical')
     p.add_argument('--calibration-root',type=Path,default=NEW_CACHE)
     p.add_argument('--initialization',choices=('scratch','pretrained_phase1'),default='scratch')
     p.add_argument('--pretrained',type=Path)

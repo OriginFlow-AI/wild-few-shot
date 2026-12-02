@@ -29,8 +29,8 @@
   },
   "files": {
     "README.md": {
-      "bytes": 27464,
-      "sha256": "c14957841cdddf867b8d11c2fc31842c15e54e60652b8b26dde3d71b8994a9b9"
+      "bytes": 31544,
+      "sha256": "f06a676f9158ba83b1ff936316464bd33f6f8fb0e634dd85fcd2c14782e87f9e"
     },
     "VERIFICATION.json": {
       "bytes": 758,
@@ -341,8 +341,8 @@
       "sha256": "437574c04c8b81c077429c350218cb5ea69d66c58757f6e47cad37792353ca7f"
     },
     "prepare_train_v2.py": {
-      "bytes": 7418,
-      "sha256": "8b191d5a19c2f1c232becea59cc70387128303cc48ff981024074e4f81efe87e"
+      "bytes": 7568,
+      "sha256": "29d694f713947ab723d6887b6f03c44a818829723104ab5b437013bd31ebb473"
     },
     "training_v2/fast_batches.py": {
       "bytes": 1672,
@@ -361,8 +361,24 @@
       "sha256": "e8484f6ed38e0ee15f98a239c7587bf417b00cb4c7d1d5aa9704b3110b09bb88"
     },
     "V2_PREPARATION_VERIFICATION.json": {
-      "bytes": 1213,
-      "sha256": "4600ec766c84b33d603f2e01a6038bde4febb3f35d03877e0435c72ff50f29da"
+      "bytes": 1820,
+      "sha256": "9f1b5c574bf730aab283cca57d8f43a00fa93933ce8ba027eafac110eb766cb2"
+    },
+    "results/calibration_bsq_val_seed42.png": {
+      "bytes": 276883,
+      "sha256": "aee3d586b520bc0dc79f0307304b1f5ca490badb436058209e67063d7de81b6e"
+    },
+    "results/calibration_comparison_seed42.json": {
+      "bytes": 366866,
+      "sha256": "5c5b517674bce5ae056168d2aaa965317181cb3432da86ea6f9d1ce9da375daa"
+    },
+    "results/calibration_test_seed42.png": {
+      "bytes": 149191,
+      "sha256": "25f784efba9a22ffc83cfa2ca2b068555d8c2988e179aeddd33c4654a6a71389"
+    },
+    "results/calibration_val_seed42.png": {
+      "bytes": 169519,
+      "sha256": "62a51eb3917deb344bcd2d904ff68666346450ec4ec4a8de770961bdae89f449"
     }
   },
   "training_recipe_v2": {

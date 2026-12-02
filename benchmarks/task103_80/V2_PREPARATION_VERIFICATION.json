@@ -30,7 +30,7 @@
       "Val_windows": 40538
     }
   ],
-  "prepare_entry_sha256": "8b191d5a19c2f1c232becea59cc70387128303cc48ff981024074e4f81efe87e",
+  "prepare_entry_sha256": "29d694f713947ab723d6887b6f03c44a818829723104ab5b437013bd31ebb473",
   "default_scratch_and_optional_phase1_verified": true,
   "both_calibration_choices_verified": true,
   "edited_model_source_accepted_and_bound": true,
@@ -39,5 +39,18 @@
   "Val_windows": 40538,
   "GPU_asset_fitting_performed": false,
   "model_training_performed": false,
-  "Test_waveform_reads": 0
+  "Test_waveform_reads": 0,
+  "default_update_20261202": {
+    "status": "PASS_CURRENT_DEFAULT_PREPARATION",
+    "run": "/pub_data/zjl/task103_benchmark_v2_20261130/checks/default_historical_20261202",
+    "initialization": "scratch",
+    "calibration": "historical",
+    "steps_per_epoch": 189,
+    "heldout_indices_unchanged": true,
+    "calibration_provisional": false,
+    "entry_sha256": "29d694f713947ab723d6887b6f03c44a818829723104ab5b437013bd31ebb473",
+    "GPU_training_performed": false,
+    "Test_waveform_reads": 0
+  },
+  "previous_prepare_entry_sha256": "8b191d5a19c2f1c232becea59cc70387128303cc48ff981024074e4f81efe87e"
 }

@@ -1,10 +1,10 @@
 # Task103 80 人 benchmark
 
-**当前默认训练配方（v2，标定暂定）**：随机初始化 Encoder、Decoder 和输出头，使用“八段＋1 N低力单独拟合”Train标签、标准epoch和每50步／轮尾选模。可选一期EP6主干初始化。新标定先作为默认，待当前两条标定对照曲线完成后，依据Val及独立BSQ Val确定最终标定方案。入口及完整命令见[第8节](#8-v2训练入口随机初始化默认一期初始化可选)。
+**当前默认训练配方（v2，2026-12-02确定）**：随机初始化 Encoder、Decoder 和输出头，使用原查表标定 Train 标签、标准 epoch 和每50步／轮尾选模。可选一期 EP6 主干初始化，也可选八段＋1 N低力独立拟合。两条一期初始化标定曲线已全部完成；依据共同 CMCU Val 和独立 BSQ Val 保留原查表标定为默认，结论与完整结果见第7.6节。入口及命令见[第8节](#8-v2训练入口随机初始化默认一期初始化可选)。
 
 **已发布的冻结 v1**：`task103-80-scratch-calibrated-seed42-v1`。随机初始化，仅训练 Task103 phase2；RQ 和归一化由本实验 Train 拟合后冻结。标签是原查表 BSQ 标定 CMCU N。仓库现有 `baseline/model.pt`、norm和RQ均属于这份旧标定v1；v2配方尚无新发布权重。
 
-当前进行中的“一期初始化＋标准 epoch”scaling curve 用于标定对照，见[第7节](#7-当前训练修改与后续标定对照2026-11-30)。benchmark默认采用随机初始化，标定对照实验采用一期初始化。第1–6节和仓库模型资产对应上述冻结 v1。
+已完成的“一期初始化＋标准 epoch”scaling curve 用于标定对照，见[第7节](#7-当前训练修改与后续标定对照2026-11-30)。benchmark默认采用随机初始化，标定对照实验采用一期初始化。第1–6节和仓库模型资产对应上述冻结 v1。
 
 ## 1. 服务器与精确划分
 
@@ -153,7 +153,7 @@ W100与独立2秒使用不同上下文，不能将本页MAE/Corr称为W100指标
 
 ### 7.1 实验范围与初始化
 
-`.1` 的 **一期初始化＋原查表标定** 标准epoch scaling curve 已完成，训练人数为冻结嵌套的 **10／20／40／80／160 人**，固定8人Val和8人Test。按最新安排，**暂时仅运行 seed42，共5组**；seed43、44留待以后补充。原查表五组已通过完成审计，现接续“八段＋低力单独拟合”标定的同样五组，两条曲线合计10组。历史多seed结果保留。这两条曲线继续使用一期EP6初始化，完成后据其结果决定benchmark最终标定方案；benchmark目前暂定新标定，默认模型初始化为随机。
+`.1` 的 **一期初始化＋原查表标定** 标准epoch scaling curve 已完成，训练人数为冻结嵌套的 **10／20／40／80／160 人**，固定8人Val和8人Test。按最新安排，**暂时仅运行 seed42，共5组**；seed43、44留待以后补充。原查表与“八段＋低力单独拟合”五组均已完成并通过完成审计，两条曲线合计10组。历史多seed结果保留。这两条曲线使用一期EP6初始化；完成后的Val比较支持benchmark采用原查表标定，默认模型初始化仍为随机。
 
 所有人数档共用原 Ring-RQ 一期最优 **EP6** 父权重，只迁移 Encoder／Decoder backbone，使用新 Task103 输出头与对应人数档的norm／RQ，重新建立下游优化器、调度器和Train面板的辅助损失梯度标定。它与本页v1的随机初始化属于不同实验配置。
 
@@ -206,7 +206,7 @@ global step跨epoch累计，不在轮首归零。例如80人档首轮在50、100
 
 两组共用原固定Val的参考标签、人员、窗口和掩码，报告同一参考下的MAE和Corr；Test不参与训练、选模或标定方案选择。按2026-12-01用户请求，训练完成的权重另作第7.5节的固定Test报告。新标定不会改变Val／Test标签定义。
 
-准备已完成：160人Train的841条历史源录制、7,061个“源录制×手指”模型及7,002条目标录制；其中7,021个模型应用低力补丁，40个按规则回退到八段基线。独立审计逐一核对674,529,833个有效原生标签点，并确认所有窗口、掩码、非标定字段及Val/Test元数据一致。五档CPU归一化已完成并核对与原组相同的Train面板。原查表五组完成后，新组已开始逐档执行GPU RQ拟合、八卡恢复资格检查和正式训练。
+准备已完成：160人Train的841条历史源录制、7,061个“源录制×手指”模型及7,002条目标录制；其中7,021个模型应用低力补丁，40个按规则回退到八段基线。独立审计逐一核对674,529,833个有效原生标签点，并确认所有窗口、掩码、非标定字段及Val/Test元数据一致。五档CPU归一化已完成并核对与原组相同的Train面板。原查表五组完成后，新组已逐档完成GPU RQ拟合、八卡恢复资格检查和正式训练。
 
 ### 7.4 运行位置、恢复与当前状态
 
@@ -224,7 +224,7 @@ global step跨epoch累计，不在轮首归零。例如80人档首轮在50、100
 
 仍执行八卡“连续2步”与“1步＋保存恢复1步”的逐rank一致性资格检查。完整状态每16 updates及每次Val后保存，包含模型、优化器、调度器、逐rank RNG和抽样进度；安全停止在完成的update后保存，恢复时验证代码、数据和资产绑定。
 
-**状态快照：2026-12-01 08:10，北京时间。** 原查表标定五档已全部完成，并通过 `PASS_COMPLETE` 审计；共222次完整固定Val评估。下表为各档整体Val A-loss选中的同一权重的指标，均为seed42。新标定10人档已完成Train-only RQ拟合，开始八卡恢复资格检查；最终标定方案仍待新旧两条曲线完成后比较。
+**完成状态：2026-12-02复核。** 原查表五档和八段＋低力五档均已完成并通过 `PASS_COMPLETE` 全范围审计，分别222次和225次完整固定Val评估。下表为原查表各档整体Val A-loss选中的同一权重，均为seed42；新标定及最终比较见第7.6节。两个训练服务均已正常结束，历史权重和所有Val事件继续保留。
 
 | 训练人数 | 最佳epoch | 最佳累计step | 完成epoch | 总训练step | Val MAE (N) | Val Corr |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -242,17 +242,74 @@ global step跨epoch累计，不在轮首归零。例如80人档首轮在50、100
 
 ### 7.5 固定 Test 曲线（2026-12-01请求后单独评估）
 
-用户请求Test曲线后，新增独立评测通道。只读取**训练已完成、由整体Val A-loss选出的冻结best权重**，各自绑定自己的norm／RQ。评估原查表标准epoch、八段＋低力标准epoch，以及原100-update周期对照，各含五档人数、seed42；训练中的档位在完成后补评。Test不用于选择epoch、超参数、训练子集或最终标定方案。
+用户请求Test曲线后，新增独立评测通道。只读取**训练已完成、由整体Val A-loss选出的冻结best权重**，各自绑定自己的norm／RQ。评估原查表标准epoch、八段＋低力标准epoch，以及原100-update周期对照，各含五档人数、seed42；现15份冻结权重的Test评测均已完成并通过 `PASS_ALL_15_TEST_SCORES` 审计。Test不用于选择epoch、超参数、训练子集或最终标定方案。
 
 共同Test参考仍为原8人：去除重叠尾窗后 **54,610窗、20,619,207个有效手指点**，独立2秒、原生89点，统计口径与Val一致。另给出mix-test-5／mix-test-7的全部共同有效五指点MAE／Corr。独立BSQ Test沿用Val相同的判指、去皮、静息及共同掩码规则：test5覆盖7人、24录制、59,315点；test7覆盖8人、35录制、147,420点，确认拇指—对指共同有效。不同人数档和两种标定均使用这些固定参考，不把各模型对照各自不同的标签。
 
 Test评估在 `.1:/pub_data/zjl/task103_standard_epoch_test_20261201/`：`AUTHORIZATION.json`记录本次请求和固定矩阵，`reference.json`及`targets.npz`冻结窗口、标签和BSQ子集；`scores/`按模型SHA与参考SHA配对，`predictions/`保留原生预测，`code/test_queue.py`只调度已完成模型。参考签名为 `58d0a5db62d1eabeaed7161af583618f9d33db71bdf7ed45b9e529872d3fa603`。正式评估前，新读取通道与原Val读取逐元素一致，32窗GPU推理相对缓存CPU预测最大差 `9.54e-6 N`；独立BSQ聚合在原2,234窗Val预测上核对一致。
 
-[标准epoch Test](http://127.0.0.1:8765/standard-epoch/#fixed-test)与[新旧标定Test对照](http://127.0.0.1:8765/q8-low1/#fixed-test)分别展示整体、分项和独立BSQ Test曲线。未评分的冻结权重明确显示等待，训练未结束的档位不显示临时Test结果。以上属于一期初始化迁移设置，预训练人员独立性仍按第8节的边界解释。
+[标准epoch Test](http://127.0.0.1:8765/standard-epoch/#fixed-test)与[新旧标定Test对照](http://127.0.0.1:8765/q8-low1/#fixed-test)分别展示已齐全的整体、分项和独立BSQ Test曲线。全部15份独立BSQ Val统计也通过 `PASS_ALL_15_BSQ_VAL_SCORES`，包含从缓存预测重算的力段／指角色统计。以上属于一期初始化迁移设置，预训练人员独立性仍按第8节的边界解释。
+
+### 7.6 完整比较与标定选择（2026-12-02）
+
+**决定：benchmark 默认保留原查表标定，随机初始化；八段＋低力与一期 EP6 初始化均保留为显式选项。** 本次比较只用 seed42，全部模型采用同一期 EP6 主干，因此结论限定当前迁移设置；尚未证明随机初始化 v2 下的两种标定排序。没有将 Test 用于标定方案选择，也没有额外训练或发布新的 scratch v2 权重。
+
+共同 CMCU Val 上，原查表的 A-loss 在五档均更低、Corr 在五档均更高。新方法在20、80人的整体 MAE 略低，但没有带来一致改善。独立 BSQ Val 的10个“人数×任务”组合中，原方法7个 MAE更低、9个 Corr更高；新方法在40人的两项MAE、160人的test7 MAE有优势。80人这一benchmark档，新方法虽降低静息误差，两项非静息≤1 N及1–5 N误差均升高，两个任务整体BSQ MAE也升高，故不作为默认。
+
+以下均为完成模型、整体 CMCU Val A-loss 选出的同一冻结权重；不是按分项或 BSQ 重新选模。
+
+| 人数 | 新标定最佳epoch / step | 完成epoch / updates | 原Val MAE / Corr | 新Val MAE / Corr |
+|---:|---|---|---|---|
+| 10 | 5 / 90 | 15 / 270 | 0.573958 / 0.631882 | 0.574856 / 0.586016 |
+| 20 | 3 / 108 | 13 / 468 | 0.547373 / 0.634574 | 0.546113 / 0.632334 |
+| 40 | 2 / 170 | 12 / 1,020 | 0.509737 / 0.669170 | 0.511921 / 0.657179 |
+| 80 | 1 / 100 | 11 / 2,079 | 0.512395 / 0.702121 | 0.508909 / 0.692275 |
+| 160 | 1 / 406 | 11 / 4,466 | 0.493278 / 0.721124 | 0.499589 / 0.703599 |
+
+![共同 CMCU Val 标定对照](results/calibration_val_seed42.png)
+
+独立 BSQ Val，表内均为 **MAE (N) / Corr**：
+
+| 人数 | test5 原标定 | test5 新标定 | test7 原标定 | test7 新标定 |
+|---:|---|---|---|---|
+| 10 | 4.3403 / 0.6657 | 4.7309 / 0.6395 | 3.4646 / 0.6946 | 4.0334 / 0.6154 |
+| 20 | 4.4420 / 0.6704 | 4.7136 / 0.6684 | 3.7698 / 0.6927 | 3.8021 / 0.6730 |
+| 40 | 4.2993 / 0.6854 | 4.1953 / 0.6951 | 3.6700 / 0.7041 | 3.6347 / 0.6986 |
+| 80 | 3.9785 / 0.7364 | 4.2074 / 0.7250 | 3.4871 / 0.7697 | 3.6843 / 0.7684 |
+| 160 | 3.6342 / 0.7667 | 3.6729 / 0.7623 | 3.4669 / 0.7594 | 3.4062 / 0.7224 |
+
+![独立 BSQ Val 标定对照](results/calibration_bsq_val_seed42.png)
+
+80人独立BSQ Val力段MAE (N)，静息与非静息低力分开统计：
+
+| 任务 | 力段 | 原标定 | 新标定 |
+|---|---|---:|---:|
+| mix-test-5 | rest | 0.1363 | 0.0930 |
+| mix-test-5 | active_le1N | 0.4693 | 0.5592 |
+| mix-test-5 | active_1to5N | 1.7827 | 2.1330 |
+| mix-test-5 | active_ge5N | 5.2879 | 5.5759 |
+| mix-test-7 | rest | 0.1350 | 0.0772 |
+| mix-test-7 | active_le1N | 0.4200 | 0.4700 |
+| mix-test-7 | active_1to5N | 1.6230 | 1.8595 |
+| mix-test-7 | active_ge5N | 5.4043 | 5.7068 |
+
+固定 Test **仅作报告**，整体共同 CMCU 指标：
+
+| 人数 | 原Test MAE (N) | 新Test MAE (N) | 原Test Corr | 新Test Corr |
+|---:|---:|---:|---:|---:|
+| 10 | 0.683637 | 0.667425 | 0.650081 | 0.625803 |
+| 20 | 0.655585 | 0.642261 | 0.658869 | 0.656253 |
+| 40 | 0.606291 | 0.607416 | 0.684984 | 0.683372 |
+| 80 | 0.595393 | 0.592667 | 0.712083 | 0.706736 |
+| 160 | 0.592387 | 0.590552 | 0.717294 | 0.711290 |
+
+![固定 Test 标定对照，仅作报告](results/calibration_test_seed42.png)
+
+精确数值、epoch/step、模型／norm／RQ SHA、两任务与各力段统计见 [聚合结果 JSON](results/calibration_comparison_seed42.json)。逐人波形、预测和完整恢复checkpoint继续保留在私有服务器；仓库仅提供聚合数值和图。两条曲线的独立BSQ统计与共同CMCU统计使用不同真值，不可混作同一条MAE。原一期参与人员独立性的边界仍按第8节解释。
 
 ## 8. v2训练入口：随机初始化默认，一期初始化可选
 
-[`prepare_train_v2.py`](prepare_train_v2.py) 建立80人／seed42的独立新run，默认 `--initialization scratch --calibration q8-low1`。模型、优化器和损失沿用本benchmark，训练循环使用 [`training_v2/`](training_v2/) 中与第7节一致的标准epoch实现。准备命令只复制源码、绑定标签并写入配置，norm／RQ拟合和正式训练由后续显式命令执行。
+[`prepare_train_v2.py`](prepare_train_v2.py) 建立80人／seed42的独立新run，默认 `--initialization scratch --calibration historical`。模型、优化器和损失沿用本benchmark，训练循环使用 [`training_v2/`](training_v2/) 中与第7节一致的标准epoch实现。准备命令只复制源码、绑定标签并写入配置，norm／RQ拟合和正式训练由后续显式命令执行。
 
 | 初始化方式 | 适用情况 | 权重处理 |
 |---|---|---|
@@ -263,14 +320,14 @@ Test评估在 `.1:/pub_data/zjl/task103_standard_epoch_test_20261201/`：`AUTHOR
 
 **一期预训练的人员独立性尚未核实。** 现有来源审计未取得原一期的参与人员清单，尚未确认或排除其与当前固定Val／Test人员的重叠。已核对的人员互斥覆盖本次下游Train／Val／Test划分；一期初始化结果按迁移对照单独解释。benchmark主baseline采用默认随机初始化。来源记录保存在 `.1:/pub_data/zjl/task103_ring_rq_scaling/PRETRAINED_PHASE1_VERIFIED.json`。
 
-默认新标定的已审计缓存位于 `.1:/pub_data/zjl/task103_standard_epoch_q8_low1_20261130`。如需在最终Val比较后改回原查表标签，使用 `--calibration historical`，其他标准epoch配置不变。两种标签选项共用原固定Val／Test参考，新标定仅改变Train标签；Test只作单独报告。
+默认原查表标签来自第1节冻结快照。可选新标定使用 `--calibration q8-low1`，已审计缓存位于 `.1:/pub_data/zjl/task103_standard_epoch_q8_low1_20261130`，其他标准epoch配置不变。两种标签选项共用原固定Val／Test参考，新标定仅改变Train标签；Test只作单独报告。
 
 在 `.1` 创建新的随机初始化实验：
 
 ```sh
 B="$PWD/benchmarks/task103_80"
 PY=/data/lr_data/task103_ap304_recalibration_20261105/env/bin/python
-NEW=/pub_data/zjl/benchmark_task103_80/runs/scratch_q8_low1_seed42_v2
+NEW=/pub_data/zjl/benchmark_task103_80/runs/scratch_historical_seed42_v2
 export CUBLAS_WORKSPACE_CONFIG=:4096:8
 export OMP_NUM_THREADS=4
 export OPENBLAS_NUM_THREADS=1
@@ -285,15 +342,15 @@ export OPENBLAS_NUM_THREADS=1
 可选一期初始化的准备命令如下，之后同样显式拟合该run的norm／RQ并执行controller：
 
 ```sh
-NEW=/pub_data/zjl/benchmark_task103_80/runs/phase1_q8_low1_seed42_v2
+NEW=/pub_data/zjl/benchmark_task103_80/runs/phase1_historical_seed42_v2
 "$PY" "$B/prepare_train_v2.py" --run "$NEW" \
   --initialization pretrained_phase1
 ```
 
-默认父权重及SHA为第7.1节所列EP6。自定义父权重须同时指定 `--pretrained /absolute/checkpoint.pt --pretrained-sha256 SHA256`，并满足相同主干接口。原查表标准epoch配方可用新的输出目录和 `--calibration historical` 准备。
+默认父权重及SHA为第7.1节所列EP6。自定义父权重须同时指定 `--pretrained /absolute/checkpoint.pt --pretrained-sha256 SHA256`，并满足相同主干接口。如需八段＋低力对照，使用新的输出目录并显式添加 `--calibration q8-low1`，可与任一初始化选项组合。
 
 **模型修改与校验边界**：v2准备入口校验冻结人员／窗口和标签来源，允许复制已修改的模型源码；实际复制的全部Python源码SHA记录在 `BENCHMARK.json`，每个新run仍须通过八卡资格检查后才能正式训练。通过资格检查后修改源码须另建run、重新资格检查，不能沿用旧的ADMISSION或恢复权重。`verify.py` 继续严格核验已发布v1包，修改其源码后出现哈希不符属于预期；新模型训练应使用v2入口。可训练模型仍需遵守16通道EMG输入和五指原生力／损失接口。
 
-本次发布提供训练配方和可选初始化入口，未额外启动benchmark训练，也未用旧标定v1模型冒充新标定权重。标定默认值仍为暂定，当前对照实验完成后再确定最终采用哪一种。
+本次发布提供训练配方和可选初始化入口，未额外启动benchmark训练，也未用旧标定v1模型冒充新标定权重。标定默认值现为原查表，依据和限制见第7.6节；本次不追加随机初始化v2训练。
 
-[V2_PREPARATION_VERIFICATION.json](V2_PREPARATION_VERIFICATION.json)记录了随机＋新标定、一期＋新标定、随机＋原标定及修改模型源码后准备新run四项实际检查；新Train归一化与已审计缓存的同档参数逐项一致。此检查只验证准备流程，未执行新benchmark的GPU RQ拟合或正式模型训练，也未读取Test波形。
+[V2_PREPARATION_VERIFICATION.json](V2_PREPARATION_VERIFICATION.json)记录了随机＋新标定、一期＋新标定、随机＋原标定及修改模型源码后准备新run四项实际检查；新Train归一化与已审计缓存的同档参数逐项一致。此检查只验证准备流程，未执行新benchmark的GPU RQ拟合或正式模型训练，也未读取Test波形。2026-12-02另以不传初始化／标定参数的实际CLI新建独立run，确认当前默认确为scratch＋historical、189步／轮，所有Train/Val/Test索引与冻结参考逐字节一致，见同文件 `default_update_20261202`。
